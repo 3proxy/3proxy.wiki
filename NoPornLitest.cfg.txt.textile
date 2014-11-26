@@ -1,3 +1,4 @@
+<pre><code>
 log C:\failsafeproxy\3proxy\error.txt
 auth iponly
 
@@ -52,3 +53,4 @@ parent 1000 http 127.0.0.1 5400
 
 proxy -p7003
 
+</code></pre>
