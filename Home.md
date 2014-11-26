@@ -1,5 +1,5 @@
 
-<h2>Download: <A href="http://3proxy.ru/download/">(http://3proxy.ru/download/</A></h2>
+<h2>Download: <A href="http://3proxy.ru/download/">http://3proxy.ru/download/</A></h2>
 
 <h2>3proxy documentation</h2>
 <a href="Security recommendations">Security recommendations</a><br>
