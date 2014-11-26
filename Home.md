@@ -1,3 +1,6 @@
+
+Download: [http://3proxy.ru/download/](http://3proxy.ru/download/)
+
 <html><title>3proxy documentation</title><body><h2>3proxy documentation</h2>
 <a href="Security recommendations">Security recommendations</a><br>
 <a href="How-To-(incomplete)">How To (English, very incomplete)</a><br>
