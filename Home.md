@@ -4,6 +4,28 @@
 <a href="How-To-(русский)">How To (Русский)</a><br>
 <a href="faq">FAQ (English)</a><br>
 <a href="FAQ (русский)">FAQ (Русский)</a>
+ <h4>3proxy plugins:</h4>
+	<ul>
+		<li><A HREF="PCREPlugin">3proxy Perl Compatible Regular Expressions (PCRE) plugin</A>
+		<font class="tiny">This filtering plugin can be used to create matching and replace
+rules with regular expressions for client's request, client and
+servers header and client and server data.
+		</font>
+		<li><A HREF="WindowsAuthentication">Windows authentication plugin</A> (Windows only)
+		<font class="tiny">
+			Performs user authentication using Windows system API.
+			Allows to specify Windows group to allow to use 3proxy.
+		</font>
+		<li><A HREF="TrafficPlugin">Traffic correction plugin</A> (Windows only)
+		<font class="tiny">
+			Attempts to correct 3proxy traffic to count network/link level
+			headers to conform provider's billing system.
+		</font>
+		<li><A HREF="StringsPlugin">Strings substitution plugin</A>
+		<font class="tiny">
+			Allows to change replies of HTTP proxy server
+		</font>
+	</ul>
 <h3>Man pages:</h>
 <br><A HREF="3proxy">3proxy</A>
 <br><A HREF="ftppr">ftppr</A>
