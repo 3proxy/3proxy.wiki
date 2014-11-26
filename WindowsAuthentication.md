@@ -9,7 +9,9 @@ Support for cleartext authentication against Windows domain or local Windows acc
  Active Directory. Every account allowed to use 3proxy must be included in this
  group either directly or through group nesting.
  <li>Configure plugin with 'plugin' command in 3proxy.cfg, e.g.:
-<br>plugin &quot;WindowsAuthentication.dll&quot; WindowsAuthentication &quot;3ProxyAllowedGroup&quot;
+<pre><code>
+plugin &quot;WindowsAuthentication.dll&quot; WindowsAuthentication &quot;3ProxyAllowedGroup&quot;
+</code></pre>
 <br>WindowsAuthentication.dll - location of DLL, if DLL is located in different folder
 from 3proxy.exe you must specify complete path to DLL here. 3ProxyAllowedGroup - Windows
 system group allowed to use 3proxy.
