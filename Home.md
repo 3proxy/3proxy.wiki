@@ -1,5 +1,5 @@
 <html><title>3proxy documentation</title><body><h2>3proxy documentation</h2>
-<a href="securityen.html">Security recommendations</a><br>
+<a href="Security recommendations">Security recommendations</a><br>
 <a href="How-To-(incomplete)">How To (English, very incomplete)</a><br>
 <a href="How-To-(русский)">How To (Русский)</a><br>
 <a href="faq">FAQ (English)</a><br>
