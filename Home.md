@@ -8,15 +8,16 @@
 <a href="faq">FAQ (English)</a><br>
 <a href="FAQ (русский)">FAQ (Русский)</a>
  <h4>3proxy plugins:</h4>
-	<ul>
+<ul>
 
 		<li><A HREF="SSLPlugin">3proxy SSL plugin</A>
-		<font class="tiny">This plugin can be used to decrypt and manupulate SSL/TLS traffic
+		<font class="tiny">
+			This plugin can be used to decrypt and manupulate SSL/TLS traffic
 		</font>
 		<li><A HREF="PCREPlugin">3proxy Perl Compatible Regular Expressions (PCRE) plugin</A>
 		<font class="tiny">This filtering plugin can be used to create matching and replace
-rules with regular expressions for client's request, client and
-servers header and client and server data.
+			rules with regular expressions for client's request, client and
+			servers header and client and server data.
 		</font>
 		<li><A HREF="WindowsAuthentication">Windows authentication plugin</A> (Windows only)
 		<font class="tiny">
@@ -32,8 +33,8 @@ servers header and client and server data.
 		<font class="tiny">
 			Allows to change replies of HTTP proxy server
 		</font>
-	</ul>
-<h3>Man pages:</h>
+</ul>
+<h3>Man pages:</h3>
 <br><A HREF="3proxy">3proxy</A>
 <br><A HREF="ftppr">ftppr</A>
 <br><A HREF="icqpr">icqpr</A>
