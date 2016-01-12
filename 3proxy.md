@@ -1,255 +1,233 @@
+<!-- Creator     : groff version 1.22.3 -->
+<!-- CreationDate: Wed Jan 13 01:39:52 2016 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>3proxy</title>
+
+</head>
+<body>
+
+<h1 align="center">3proxy</h1>
+
+<a href="#NAME">NAME</a><br>
+<a href="#SYNOPSIS">SYNOPSIS</a><br>
+<a href="#DESCRIPTION">DESCRIPTION</a><br>
+<a href="#OPTIONS">OPTIONS</a><br>
+<a href="#SIGNALS">SIGNALS</a><br>
+<a href="#FILES">FILES</a><br>
+<a href="#BUGS">BUGS</a><br>
+<a href="#SEE ALSO">SEE ALSO</a><br>
+<a href="#TRIVIA">TRIVIA</a><br>
+<a href="#AUTHORS">AUTHORS</a><br>
+
+<hr>
+
+
+<h2>NAME
+<a name="NAME"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>3proxy</b>
+&minus; 3[APA3A] tiny proxy server, or trivial proxy server,
+or free proxy server</p>
+
+<h2>SYNOPSIS
+<a name="SYNOPSIS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>3proxy</b>
+[<i>config_file</i>] <b><br>
+3proxy</b> [<i>&minus;&minus;install</i>] <b><br>
+3proxy</b> [<i>&minus;&minus;remove</i>]</p>
+
+<h2>DESCRIPTION
+<a name="DESCRIPTION"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>3proxy</b>
+is universal proxy server. It can be used to provide
+internal users wuth fully controllable access to external
+resources or to provide external users with access to
+internal resources. 3proxy is not developed to replace
+<b>squid</b>(8), but it can extend functionality of existing
+cashing proxy. It can be used to route requests between
+different types of clients and proxy servers. Think about it
+as application level gateway with configuration like
+hardware router has for network layer. It can establish
+multiple gateways with HTTP and HTTPS proxy with FTP over
+HTTP support, SOCKS v4, v4.5 and v5, POP3 proxy, UDP and TCP
+portmappers. Each gateway is started from configuration file
+like independant service <b>proxy</b>(8) <b>socks</b>(8)
+<b>pop3p</b>(8) <b>tcppm</b>(8) <b>udppm</b>(8)
+<b>ftppr</b>(8) <b>dnspr</b> but <b>3proxy</b> is not a kind
+of wrapper or superserver for this daemons. It just has same
+code compiled in, but provides much more functionality.
+SOCKSv5 implementatation allows to use 3proxy with any UDP
+or TCP based client applications designed without proxy
+support (with <i>SocksCAP</i>, <i>FreeCAP</i> or another
+client-side redirector under Windows of with socksification
+library under Unix). So you can play your favourite games,
+listen music, exchange files and messages and even accept
+incoming connections behind proxy server.</p>
+
+<p style="margin-left:11%; margin-top: 1em"><i>dnspr</i>
+does not exist as independant service. It&acute; DNS caching
+proxy (it requires <i>nscache</i> and <i>nserver</i> to be
+set in configuration. Only A-records are cached. Please
+note, the this caching is mostly a &rsquo;hack&rsquo; and
+has nothing to do with real DNS server, but it works
+perfectly for SOHO networks.</p>
+
+<p style="margin-left:11%; margin-top: 1em">3proxy supports
+access control lists (ACL) like network router. Source and
+destination networks and destination port can be specified.
+In addition, usernames and gateway action (for example GET
+or POST) can be used in ACLs. In order to filter request on
+username basis user must be authenticated somehow. There are
+few authentication types including password authentication
+and authentication by NetBIOS name for Windows clients
+(it&acute;s very like ident authentication). Depending on
+ACL action request can be allowed, denied or redirected to
+another host or to another proxy server or even to a chain
+of proxy servers.</p>
 
-<HTML><HEAD><TITLE>Manpage of 3proxy</TITLE>
-</HEAD><BODY>
-<H1>3proxy</H1>
-Section: Universal proxy server (8)<BR>Updated: July 2009<BR><A HREF="#index">Index</A>
+<p style="margin-left:11%; margin-top: 1em">It supports
+different types of logging: to logfiles, <b>syslog</b>(3)
+(only under Unix) or to ODBC database. Logging format is
+turnable to provide compatibility with existing log file
+parsers. It makes it possible to use 3proxy with IIS, ISA,
+Apache or Squid log parsers.</p>
 
-<A NAME="lbAB">&nbsp;</A>
-<H2>NAME</H2>
+<h2>OPTIONS
+<a name="OPTIONS"></a>
+</h2>
 
-<B>3proxy</B>
 
-- 3[APA3A] tiny proxy server, or trivial proxy server, or free proxy
-server
-<A NAME="lbAC">&nbsp;</A>
-<H2>SYNOPSIS</H2>
 
-<B>3proxy</B>
+<p style="margin-left:11%; margin-top: 1em"><b>config_file</b></p>
 
-[<I>config_file</I>]
+<p style="margin-left:22%;">Name of config file. See
+<b>3proxy.cfg</b>(3) for configuration file format. Under
+Windows, if config_file is not specified, <b>3proxy</b>
+looks for file named <i>3proxy.cfg</i> in the default
+location (in same directory with executable file and in
+current directory). Under Unix, if no config file is
+specified, 3proxy reads configuration from stdin. It makes
+it possible to use 3proxy.cfg file as executable script just
+by setting +x mode and adding <br>
+#!/usr/local/3proxy/3proxy <br>
+as a first line in 3proxy.cfg</p>
 
-<BR>
+<p style="margin-left:11%;"><b>--install</b></p>
 
-<B>3proxy</B>
+<p style="margin-left:22%;">(Windows NT family only)
+install <b>3proxy</b> as a system service</p>
 
-[<I>--install</I>]
+<p style="margin-left:11%;"><b>--remove</b></p>
 
-<BR>
+<p style="margin-left:22%;">(Windows NT family only) remove
+<b>3proxy</b> from system services</p>
 
-<B>3proxy</B>
+<h2>SIGNALS
+<a name="SIGNALS"></a>
+</h2>
 
-[<I>--remove</I>]
 
-<A NAME="lbAD">&nbsp;</A>
-<H2>DESCRIPTION</H2>
+<p style="margin-left:11%; margin-top: 1em">Under Unix
+there are few signals <b>3proxy</b> catches. See
+<b>kill</b>(1). <b><br>
+SIGTERM</b></p>
 
-<B>3proxy</B>
+<p style="margin-left:22%;">cleanup connections and
+exit</p>
 
-is universal proxy server. It can be used to provide internal users wuth
-fully controllable access to external resources or to provide external
-users with access to internal resources. 3proxy is not developed to replace
+<p style="margin-left:11%;"><b>SIGPAUSE</b></p>
 
-but it can extend functionality of existing cashing proxy.
-It can be used to route requests between different types of clients and proxy
-servers. Think about it as application level
-gateway with configuration like hardware router has for network layer.
-It can establish multiple
-gateways with HTTP and HTTPS proxy with FTP over HTTP support, SOCKS v4,
-v4.5 and v5, POP3 proxy, UDP and TCP portmappers. Each gateway is started
-from configuration file like independant service 
+<p style="margin-left:22%;">stop to accept new connections,
+on second signal - start and re-read configuration</p>
 
+<p style="margin-left:11%;"><b>SIGCONT</b></p>
 
+<p style="margin-left:22%;">start to accept new
+conenctions</p>
 
+<p style="margin-left:11%;"><b>SIGUSR1</b></p>
 
+<p style="margin-left:22%;">reload configuration</p>
 
+<p style="margin-left:11%; margin-top: 1em">Under Windows,
+if <b>3proxy</b> is installed as service you can standard
+service management to start, stop, pause and continue 3proxy
+service, for example: <b><br>
+net start 3proxy <br>
+net stop 3proxy <br>
+net pause 3proxy <br>
+net continue 3proxy</b></p>
 
-<B>dnspr</B>
+<p style="margin-left:11%; margin-top: 1em">Web admin
+service can also be used to reload configuration. Use wget
+to automate this task.</p>
 
-but
-<B>3proxy</B>
+<h2>FILES
+<a name="FILES"></a>
+</h2>
 
-is not a kind of wrapper or superserver for this daemons. It just has same
-code compiled in, but provides much more functionality. SOCKSv5
-implementatation allows to use 3proxy with any UDP or TCP based client
-applications designed without
-proxy support (with
-<I>SocksCAP</I>,
 
-<I>FreeCAP</I>
 
-or another client-side redirector under Windows of with socksification library
-under Unix). So you can play your favourite games, listen music, exchange
-files and messages and even accept incoming connections behind proxy server.
-<P>
+<p style="margin-left:11%; margin-top: 1em"><i>/usr/local/3proxy/3proxy.cfg
+(3proxy.cfg)</i></p>
 
-<I>dnspr</I>
+<p style="margin-left:22%;"><b>3proxy</b> configuration
+file</p>
 
-does not exist as independant service. It' DNS caching proxy (it requires
-<I>nscache</I>
+<h2>BUGS
+<a name="BUGS"></a>
+</h2>
 
-and
-<I>nserver</I>
 
-to be set in configuration. Only A-records are cached. Please note, the
-this caching is mostly a 'hack' and has nothing to do with real
-DNS server, but it works perfectly for SOHO networks.
-<P>
-<P>
+<p style="margin-left:11%; margin-top: 1em">Report all bugs
+to <b>3proxy@security.nnov.ru</b></p>
 
-3proxy supports access control lists (ACL) like network router. Source
-and destination networks and destination port can be specified. In addition,
-usernames and gateway action (for example GET or POST) can be used in ACLs.
-In order to filter request on username basis user must be authenticated somehow. There are few
-authentication types including password authentication and authentication by
-NetBIOS name for Windows clients (it's very like ident authentication).
-Depending on ACL action request can be allowed, denied or redirected to another
-host or to another proxy server or even to a chain of proxy servers.
-<P>
+<h2>SEE ALSO
+<a name="SEE ALSO"></a>
+</h2>
 
-It supports different types of logging: to logfiles, 
 
-(only under Unix) or to ODBC database. Logging format is turnable to provide
-compatibility with existing log file parsers. It makes it possible to use
-3proxy with IIS, ISA, Apache or Squid log parsers.
-<A NAME="lbAE">&nbsp;</A>
-<H2>OPTIONS</H2>
+<p style="margin-left:11%; margin-top: 1em">3proxy.cfg(3),
+proxy(8), ftppr(8), socks(8), pop3p(8), tcppm(8), udppm(8),
+kill(1), syslogd(8), <br>
+http://3proxy.ru/</p>
 
-<DL COMPACT>
-<DT><B>config_file</B>
+<h2>TRIVIA
+<a name="TRIVIA"></a>
+</h2>
 
-<DD>
-Name of config file. See
 
-for configuration file format. Under Windows, if config_file is not specified,
-<B>3proxy</B>
+<p style="margin-left:11%; margin-top: 1em">3APA3A is
+pronounced as ``zaraza&acute;&acute;.</p>
 
-looks for file named
-<I>3proxy.cfg</I>
+<h2>AUTHORS
+<a name="AUTHORS"></a>
+</h2>
 
-in the default location (in same directory with executable file and in current
-directory). Under Unix, if no config file is specified, 3proxy reads
-configuration from stdin. It makes it possible to use 3proxy.cfg file as
-executable script just by setting +x mode and adding
-<BR>
 
-#!/usr/local/3proxy/3proxy
-<BR>
-
-as a first line in 3proxy.cfg
-<DT><B>--install</B>
-
-<DD>
-(Windows NT family only) install 
-<B>3proxy</B>
-
-as a system service
-<DT><B>--remove</B>
-
-<DD>
-(Windows NT family only) remove
-<B>3proxy</B>
-
-from system services
-</DL>
-<A NAME="lbAF">&nbsp;</A>
-<H2>SIGNALS</H2>
-
-Under Unix there are few signals
-<B>3proxy</B>
-
-catches. See
-
-<DL COMPACT>
-<DT><B>SIGTERM</B>
-
-<DD>
-cleanup connections and exit
-<DT><B>SIGPAUSE</B>
-
-<DD>
-stop to accept new connections, on second signal - start and re-read
-configuration
-<DT><B>SIGCONT</B>
-
-<DD>
-start to accept new conenctions
-<DT><B>SIGUSR1</B>
-
-<DD>
-reload configuration
-</DL>
-<P>
-
-Under Windows, if
-<B>3proxy</B>
-
-is installed as service you can standard service management to start, stop,
-pause and continue 3proxy service, for example:
-<BR>
-
-<B>net start 3proxy</B>
-
-<BR>
-
-<B>net stop 3proxy</B>
-
-<BR>
-
-<B>net pause 3proxy</B>
-
-<BR>
-
-<B>net continue 3proxy</B>
-
-<P>
-
-Web admin service can also be used to reload configuration. Use
-wget to automate this task.
-<A NAME="lbAG">&nbsp;</A>
-<H2>FILES</H2>
-
-<DL COMPACT>
-<DT><I>/usr/local/3proxy/3proxy.cfg (3proxy.cfg)</I>
-
-<DD>
-<B>3proxy</B>
-
-configuration file
-</DL>
-<A NAME="lbAH">&nbsp;</A>
-<H2>BUGS</H2>
-
-Report all bugs to
-<B><A HREF="mailto:3proxy@security.nnov.ru">3proxy@security.nnov.ru</A></B>
-
-<A NAME="lbAI">&nbsp;</A>
-<H2>SEE ALSO</H2>
-
-<BR>
-
-<A HREF="http://3proxy.ru/">http://3proxy.ru/</A>
-<A NAME="lbAJ">&nbsp;</A>
-<H2>TRIVIA</H2>
-
-3APA3A is pronounced as ``zaraza''.
-<A NAME="lbAK">&nbsp;</A>
-<H2>AUTHORS</H2>
-
-3proxy is designed by 3APA3A
-(<I><A HREF="mailto:3APA3A@security.nnov.ru">3APA3A@security.nnov.ru</A></I>),
-
-Vladimir Dubrovin
-(<I><A HREF="mailto:vlad@sandy.ru">vlad@sandy.ru</A></I>)
-
-<P>
-
-<HR>
-<A NAME="index">&nbsp;</A><H2>Index</H2>
-<DL>
-<DT><A HREF="#lbAB">NAME</A><DD>
-<DT><A HREF="#lbAC">SYNOPSIS</A><DD>
-<DT><A HREF="#lbAD">DESCRIPTION</A><DD>
-<DT><A HREF="#lbAE">OPTIONS</A><DD>
-<DT><A HREF="#lbAF">SIGNALS</A><DD>
-<DT><A HREF="#lbAG">FILES</A><DD>
-<DT><A HREF="#lbAH">BUGS</A><DD>
-<DT><A HREF="#lbAI">SEE ALSO</A><DD>
-<DT><A HREF="#lbAJ">TRIVIA</A><DD>
-<DT><A HREF="#lbAK">AUTHORS</A><DD>
-</DL>
-<HR>
-This document was created by
-using the manual pages.<BR>
-Time:  GMT, January 12, 2016
-</BODY>
-</HTML>
+<p style="margin-left:11%; margin-top: 1em">3proxy is
+designed by 3APA3A (<i>3APA3A@security.nnov.ru</i>),
+Vladimir Dubrovin (<i>vlad@sandy.ru</i>)</p>
+<hr>
+</body>
+</html>

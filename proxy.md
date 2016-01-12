@@ -1,144 +1,233 @@
+<!-- Creator     : groff version 1.22.3 -->
+<!-- CreationDate: Wed Jan 13 01:39:57 2016 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>proxy</title>
 
-<HTML><HEAD><TITLE>Manpage of proxy</TITLE>
-</HEAD><BODY>
-<H1>proxy</H1>
-Section: Universal proxy server (8)<BR>Updated: July 2009<BR><A HREF="#index">Index</A>
+</head>
+<body>
 
-<A NAME="lbAB">&nbsp;</A>
-<H2>NAME</H2>
+<h1 align="center">proxy</h1>
 
-<B>proxy</B>
+<a href="#NAME">NAME</a><br>
+<a href="#SYNOPSIS">SYNOPSIS</a><br>
+<a href="#DESCRIPTION">DESCRIPTION</a><br>
+<a href="#OPTIONS">OPTIONS</a><br>
+<a href="#CLIENTS">CLIENTS</a><br>
+<a href="#BUGS">BUGS</a><br>
+<a href="#SEE ALSO">SEE ALSO</a><br>
+<a href="#AUTHORS">AUTHORS</a><br>
 
-- HTTP proxy gateway service
-<A NAME="lbAC">&nbsp;</A>
-<H2>SYNOPSIS</H2>
+<hr>
 
-<B>proxy </B>[<B>-d</B>][<B>-a</B>]
 
-<I></I>[<B>-l</B><I></I>[<B></B>[<I>@</I><B></B>]<I>logfile</I><B></B>]]
+<h2>NAME
+<a name="NAME"></a>
+</h2>
 
-<I></I>[<B>-p</B><I>port</I>]
 
-<I></I>[<B>-i</B><I>internal_ip</I>]
+<p style="margin-left:11%; margin-top: 1em"><b>proxy</b>
+&minus; HTTP proxy gateway service</p>
 
-<I></I>[<B>-e</B><I>external_ip</I>]
+<h2>SYNOPSIS
+<a name="SYNOPSIS"></a>
+</h2>
 
-<A NAME="lbAD">&nbsp;</A>
-<H2>DESCRIPTION</H2>
 
-<B>proxy</B>
+<p style="margin-left:11%; margin-top: 1em"><b>proxy</b>
+[<b>-d</b>][<b>-a</b>] [<b>-l</b>[[<i>@</i>]<i>logfile</i>]]
+[<b>-p</b><i>port</i>] [<b>-i</b><i>internal_ip</i>]
+[<b>-e</b><i>external_ip</i>]</p>
 
-is HTTP gateway service with HTTPS and FTP over HTTPS support.
-<A NAME="lbAE">&nbsp;</A>
-<H2>OPTIONS</H2>
+<h2>DESCRIPTION
+<a name="DESCRIPTION"></a>
+</h2>
 
-<DL COMPACT>
-<DT><B>-I</B>
 
-<DD>
-Inetd mode. Standalone service only.
-<DT><B>-d</B>
+<p style="margin-left:11%; margin-top: 1em"><b>proxy</b> is
+HTTP gateway service with HTTPS and FTP over HTTPS
+support.</p>
 
-<DD>
-Daemonise. Detach service from console and run in the background.
-<DT><B>-t</B>
+<h2>OPTIONS
+<a name="OPTIONS"></a>
+</h2>
 
-<DD>
-Be silenT. Do not log start/stop/accept error records.
-<DT><B>-u</B>
 
-<DD>
-Never ask for username authentication
-<DT><B>-e</B>
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
 
-<DD>
-External address. IP address of interface proxy should initiate connections
-from. 
-By default system will deside which address to use in accordance
-with routing table.
-<DT><B>-i</B>
 
-<DD>
-Internal address. IP address proxy accepts connections to.
-By default connection to any interface is accepted. It's usually unsafe.
-<DT><B>-a</B>
+<p style="margin-top: 1em"><b>-I</b></p></td>
+<td width="7%"></td>
+<td width="78%">
 
-<DD>
-Anonymous. Hide information about client.
-<DT><B>-a1</B>
 
-<DD>
-Anonymous. Show fake information about client.
-<DT><B>-p</B>
+<p style="margin-top: 1em">Inetd mode. Standalone service
+only.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
 
-<DD>
-Port. Port proxy listens for incoming connections. Default is 3128.
-<DT><B>-l</B>
 
-<DD>
-Log. By default logging is to stdout. If
-<I>logfile</I>
+<p><b>-d</b></p></td>
+<td width="7%"></td>
+<td width="78%">
 
+
+<p>Daemonise. Detach service from console and run in the
+background.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-t</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Be silenT. Do not log start/stop/accept error
+records.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-u</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Never ask for username authentication</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-e</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>External address. IP address of interface proxy should
+initiate connections from. By default system will deside
+which address to use in accordance with routing table.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-i</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Internal address. IP address proxy accepts connections
+to. By default connection to any interface is accepted.
+It&acute;s usually unsafe.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-a</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Anonymous. Hide information about client.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-a1</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Anonymous. Show fake information about client.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-p</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Port. Port proxy listens for incoming connections.
+Default is 3128.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="4%">
+
+
+<p><b>-l</b></p></td>
+<td width="7%"></td>
+<td width="78%">
+
+
+<p>Log. By default logging is to stdout. If <i>logfile</i>
 is specified logging is to file. Under Unix, if
-'<I>@</I>'
+&acute;<i>@</i>&acute; preceeds <i>logfile</i>, syslog is
+used for logging.</p></td></tr>
+</table>
 
-preceeds
-<I>logfile</I>,
+<h2>CLIENTS
+<a name="CLIENTS"></a>
+</h2>
 
-syslog is used for logging.
-</DL>
-<A NAME="lbAF">&nbsp;</A>
-<H2>CLIENTS</H2>
 
-You should use client with HTTP proxy support or configure router to redirect
-HTTP traffic to proxy (transparent proxy). Configure client to connect to
-<I>internal_ip</I>
+<p style="margin-left:11%; margin-top: 1em">You should use
+client with HTTP proxy support or configure router to
+redirect HTTP traffic to proxy (transparent proxy).
+Configure client to connect to <i>internal_ip</i> and
+<i>port</i>. HTTPS support allows to use almost any TCP
+based protocol. If you need to limit clients, use
+<b>3proxy</b>(8) instead.</p>
 
-and
-<I>port</I>.
+<h2>BUGS
+<a name="BUGS"></a>
+</h2>
 
-HTTPS support allows to use almost any TCP based protocol. If you need to
-limit clients, use 
 
-instead.
-<A NAME="lbAG">&nbsp;</A>
-<H2>BUGS</H2>
+<p style="margin-left:11%; margin-top: 1em">Report all bugs
+to <b>3proxy@security.nnov.ru</b></p>
 
-Report all bugs to
-<B><A HREF="mailto:3proxy@security.nnov.ru">3proxy@security.nnov.ru</A></B>
+<h2>SEE ALSO
+<a name="SEE ALSO"></a>
+</h2>
 
-<A NAME="lbAH">&nbsp;</A>
-<H2>SEE ALSO</H2>
 
-<BR>
+<p style="margin-left:11%; margin-top: 1em">3proxy(8),
+ftppr(8), socks(8), pop3p(8), tcppm(8), udppm(8),
+syslogd(8), <br>
+http://3proxy.ru/</p>
 
-<A HREF="http://3proxy.ru/">http://3proxy.ru/</A>
-<A NAME="lbAI">&nbsp;</A>
-<H2>AUTHORS</H2>
+<h2>AUTHORS
+<a name="AUTHORS"></a>
+</h2>
 
-3proxy is designed by 3APA3A
-(<I><A HREF="mailto:3APA3A@security.nnov.ru">3APA3A@security.nnov.ru</A></I>),
 
-Vladimir Dubrovin
-(<I><A HREF="mailto:vlad@sandy.ru">vlad@sandy.ru</A></I>)
-
-<P>
-
-<HR>
-<A NAME="index">&nbsp;</A><H2>Index</H2>
-<DL>
-<DT><A HREF="#lbAB">NAME</A><DD>
-<DT><A HREF="#lbAC">SYNOPSIS</A><DD>
-<DT><A HREF="#lbAD">DESCRIPTION</A><DD>
-<DT><A HREF="#lbAE">OPTIONS</A><DD>
-<DT><A HREF="#lbAF">CLIENTS</A><DD>
-<DT><A HREF="#lbAG">BUGS</A><DD>
-<DT><A HREF="#lbAH">SEE ALSO</A><DD>
-<DT><A HREF="#lbAI">AUTHORS</A><DD>
-</DL>
-<HR>
-This document was created by
-using the manual pages.<BR>
-Time:  GMT, January 12, 2016
-</BODY>
-</HTML>
+<p style="margin-left:11%; margin-top: 1em">3proxy is
+designed by 3APA3A (<i>3APA3A@security.nnov.ru</i>),
+Vladimir Dubrovin (<i>vlad@sandy.ru</i>)</p>
+<hr>
+</body>
+</html>

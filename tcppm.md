@@ -1,144 +1,208 @@
+<!-- Creator     : groff version 1.22.3 -->
+<!-- CreationDate: Wed Jan 13 01:40:01 2016 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>tcppm</title>
 
-<HTML><HEAD><TITLE>Manpage of tcppm</TITLE>
-</HEAD><BODY>
-<H1>tcppm</H1>
-Section: Universal proxy server (8)<BR>Updated: July 2009<BR><A HREF="#index">Index</A>
+</head>
+<body>
 
-<A NAME="lbAB">&nbsp;</A>
-<H2>NAME</H2>
+<h1 align="center">tcppm</h1>
 
-<B>tcppm</B>
+<a href="#NAME">NAME</a><br>
+<a href="#SYNOPSIS">SYNOPSIS</a><br>
+<a href="#DESCRIPTION">DESCRIPTION</a><br>
+<a href="#OPTIONS">OPTIONS</a><br>
+<a href="#ARGUMENTS">ARGUMENTS</a><br>
+<a href="#CLIENTS">CLIENTS</a><br>
+<a href="#BUGS">BUGS</a><br>
+<a href="#SEE ALSO">SEE ALSO</a><br>
+<a href="#AUTHORS">AUTHORS</a><br>
 
-- TCP port mapper
-<A NAME="lbAC">&nbsp;</A>
-<H2>SYNOPSIS</H2>
+<hr>
 
-<B>tcppm </B>[<B>-d</B>]
 
-<I></I>[<B>-l</B><I></I>[<B></B>[<I>@</I><B></B>]<I>logfile</I><B></B>]]
+<h2>NAME
+<a name="NAME"></a>
+</h2>
 
-<I></I>[<B>-i</B><I>internal_ip</I>]
 
-<I></I>[<B>-e</B><I>external_ip</I>]
+<p style="margin-left:11%; margin-top: 1em"><b>tcppm</b>
+&minus; TCP port mapper</p>
 
-<I>local_port remote_host remote_port</I>
+<h2>SYNOPSIS
+<a name="SYNOPSIS"></a>
+</h2>
 
-<A NAME="lbAD">&nbsp;</A>
-<H2>DESCRIPTION</H2>
 
-<B>tcppm</B>
+<p style="margin-left:11%; margin-top: 1em"><b>tcppm</b>
+[<b>-d</b>] [<b>-l</b>[[<i>@</i>]<i>logfile</i>]]
+[<b>-i</b><i>internal_ip</i>] [<b>-e</b><i>external_ip</i>]
+<i>local_port remote_host remote_port</i></p>
 
-forwards connections from local to remote TCP port
-<A NAME="lbAE">&nbsp;</A>
-<H2>OPTIONS</H2>
+<h2>DESCRIPTION
+<a name="DESCRIPTION"></a>
+</h2>
 
-<DL COMPACT>
-<DT><B>-I</B>
 
-<DD>
-Inetd mode. Standalone service only.
-<DT><B>-d</B>
 
-<DD>
-Daemonise. Detach service from console and run in the background.
-<DT><B>-t</B>
+<p style="margin-left:11%; margin-top: 1em"><i><b>tcppm</b></i>
+forwards connections from local to remote TCP port</p>
 
-<DD>
-Be silenT. Do not log start/stop/accept error records.
-<DT><B>-e</B>
+<h2>OPTIONS
+<a name="OPTIONS"></a>
+</h2>
 
-<DD>
-External address. IP address of interface proxy should initiate connections
-from. 
-By default system will deside which address to use in accordance
-with routing table.
-<DT><B>-i</B>
 
-<DD>
-Internal address. IP address proxy accepts connections to.
-By default connection to any interface is accepted. It's usually unsafe.
-<DT><B>-l</B>
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
 
-<DD>
-Log. By default logging is to stdout. If
-<I>logfile</I>
 
+<p style="margin-top: 1em"><b>-I</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p style="margin-top: 1em">Inetd mode. Standalone service
+only.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-d</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>Daemonise. Detach service from console and run in the
+background.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-t</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>Be silenT. Do not log start/stop/accept error
+records.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-e</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>External address. IP address of interface proxy should
+initiate connections from. By default system will deside
+which address to use in accordance with routing table.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-i</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>Internal address. IP address proxy accepts connections
+to. By default connection to any interface is accepted.
+It&acute;s usually unsafe.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-l</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>Log. By default logging is to stdout. If <i>logfile</i>
 is specified logging is to file. Under Unix, if
-'<I>@</I>'
+&acute;<i>@</i>&acute; preceeds <i>logfile</i>, syslog is
+used for logging.</p></td></tr>
+</table>
 
-preceeds
-<I>logfile</I>,
+<h2>ARGUMENTS
+<a name="ARGUMENTS"></a>
+</h2>
 
-syslog is used for logging.
-</DL>
-<A NAME="lbAF">&nbsp;</A>
-<H2>ARGUMENTS</H2>
 
-<DL COMPACT>
-<DT><I>local_port</I>
 
-<DD>
-- port tcppm accepts connection
-<DT><I>remote_host</I>
+<p style="margin-left:11%; margin-top: 1em"><i>local_port</i></p>
 
-<DD>
-- IP address of the host connection is forwarded to
-<DT><I>remote_port</I>
+<p style="margin-left:22%;">- port tcppm accepts
+connection</p>
 
-<DD>
-- remote port connection is forwarded to
-</DL>
-<A NAME="lbAG">&nbsp;</A>
-<H2>CLIENTS</H2>
+<p style="margin-left:11%;"><i>remote_host</i></p>
 
-Any TCP based application can be used as a client. Use
-<I>internal_ip</I>
+<p style="margin-left:22%;">- IP address of the host
+connection is forwarded to</p>
 
-and
-<I>local_port</I>
+<p style="margin-left:11%;"><i>remote_port</i></p>
 
-as a destination in client application. Connection is forwarded to
-<I>remote_host</I>:<I>remote_port</I>
+<p style="margin-left:22%;">- remote port connection is
+forwarded to</p>
 
-<A NAME="lbAH">&nbsp;</A>
-<H2>BUGS</H2>
+<h2>CLIENTS
+<a name="CLIENTS"></a>
+</h2>
 
-Report all bugs to
-<B><A HREF="mailto:3proxy@security.nnov.ru">3proxy@security.nnov.ru</A></B>
 
-<A NAME="lbAI">&nbsp;</A>
-<H2>SEE ALSO</H2>
+<p style="margin-left:11%; margin-top: 1em">Any TCP based
+application can be used as a client. Use <i>internal_ip</i>
+and <i>local_port</i> as a destination in client
+application. Connection is forwarded to
+<i>remote_host</i>:<i>remote_port</i></p>
 
-<BR>
+<h2>BUGS
+<a name="BUGS"></a>
+</h2>
 
-<A HREF="http://3proxy.ru/">http://3proxy.ru/</A>
-<A NAME="lbAJ">&nbsp;</A>
-<H2>AUTHORS</H2>
 
-3proxy is designed by 3APA3A
-(<I><A HREF="mailto:3APA3A@security.nnov.ru">3APA3A@security.nnov.ru</A></I>),
+<p style="margin-left:11%; margin-top: 1em">Report all bugs
+to <b>3proxy@security.nnov.ru</b></p>
 
-Vladimir Dubrovin
-(<I><A HREF="mailto:vlad@sandy.ru">vlad@sandy.ru</A></I>)
+<h2>SEE ALSO
+<a name="SEE ALSO"></a>
+</h2>
 
-<P>
 
-<HR>
-<A NAME="index">&nbsp;</A><H2>Index</H2>
-<DL>
-<DT><A HREF="#lbAB">NAME</A><DD>
-<DT><A HREF="#lbAC">SYNOPSIS</A><DD>
-<DT><A HREF="#lbAD">DESCRIPTION</A><DD>
-<DT><A HREF="#lbAE">OPTIONS</A><DD>
-<DT><A HREF="#lbAF">ARGUMENTS</A><DD>
-<DT><A HREF="#lbAG">CLIENTS</A><DD>
-<DT><A HREF="#lbAH">BUGS</A><DD>
-<DT><A HREF="#lbAI">SEE ALSO</A><DD>
-<DT><A HREF="#lbAJ">AUTHORS</A><DD>
-</DL>
-<HR>
-This document was created by
-using the manual pages.<BR>
-Time:  GMT, January 12, 2016
-</BODY>
-</HTML>
+<p style="margin-left:11%; margin-top: 1em">3proxy(8),
+proxy(8), ftppr(8), socks(8), pop3p(8), udppm(8),
+syslogd(8), <br>
+http://3proxy.ru/</p>
+
+<h2>AUTHORS
+<a name="AUTHORS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em">3proxy is
+designed by 3APA3A (<i>3APA3A@security.nnov.ru</i>),
+Vladimir Dubrovin (<i>vlad@sandy.ru</i>)</p>
+<hr>
+</body>
+</html>
