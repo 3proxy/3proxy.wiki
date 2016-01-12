@@ -160,12 +160,21 @@ change default server port to NUMBER
 disable NTLM authentication (required if passwords are stored in Unix crypt format.
 <BR>
 
+<B>-n1</B>
+
+enable NTLMv1 authentication.
+<BR>
+
 <B>-s</B>
 
-(for admin) - allow only secure operations (currently only traffic counters
+(for admin) - secure, allow only secure operations (currently only traffic counters
 view without ability to reset).
 <BR>
 
+(for dnspr) - simple, do not use 'resolver' and 3proxy cache, always use external DNS server.
+<BR>
+
+(for udppm) - singlepacket, expect only one packet from both client and server
 <B>-a</B>
 
 (for proxy) - anonymous proxy (no information about client reported)
@@ -174,6 +183,18 @@ view without ability to reset).
 <B>-a1</B>
 
 (for proxy) - anonymous proxy (random client information reported)
+<B>-6</B>
+
+Only resolve IPv6 addresses
+<B>-4</B>
+
+Only resolve IPv4 addresses
+<B>-46</B>
+
+Resolve IPv6 addresses if IPv4 address is not resolvable
+<B>-64</B>
+
+Resolve IPv4 addresses if IPv6 address is not resolvable
 <BR>
 
 <BR>&nbsp;Also,&nbsp;all&nbsp;options&nbsp;mentioned&nbsp;for&nbsp;
@@ -196,7 +217,9 @@ specify username as proxy_username:proxy_password:<A HREF="mailto:POP3_username@
 <BR>
 
 <BR>&nbsp;DNS&nbsp;proxy&nbsp;resolves&nbsp;any&nbsp;types&nbsp;of&nbsp;records&nbsp;but&nbsp;only&nbsp;hostnames&nbsp;are&nbsp;cached.&nbsp;It
-requires nserver/nscache to be configured.
+requires nserver/nscache to be configured. If nserver is configured as TCP,
+redirections are applied on connection, so parent proxy may be used to resolve
+names to IP.
 <BR>
 
 <BR>&nbsp;FTP&nbsp;proxy&nbsp;can&nbsp;be&nbsp;used&nbsp;as&nbsp;FTP&nbsp;server&nbsp;in&nbsp;any&nbsp;FTP&nbsp;client&nbsp;or&nbsp;configured&nbsp;as&nbsp;FTP
@@ -480,24 +503,30 @@ Sets timeout values
 
 <B>nserver</B>
 
-<BR>&nbsp;&lt;ipaddr&gt;
+<BR>&nbsp;&lt;ipaddr&gt;[:port][/tcp]
 <BR>
 
-Nameserver to use for name resolutions. If none spcified system
+Nameserver to use for name resolutions. If none specified 
 or name server fails system routines for name resolution will be
 used. It's better to specify nserver because gethostbyname() may
-be thread unsafe.
+be thread unsafe. Optional port number may be specified.
+If optional /tcp is added to IP address, name resolution will be
+performed over TCP.
 <P>
 <BR>
 
 <B>nscache</B>
 
 &lt;cachesize&gt;
+<B>nscache6</B>
+
+&lt;cachesize&gt;
 <BR>
 
 <P>
-Cache &lt;cachesize&gt; records for name resolution. Cachesize usually
-should be large enougth (for example 65536).
+Cache &lt;cachesize&gt; records for name resolution (nscache for IPv4,
+nscache6 for IPv6). Cachesize usually should be large enougth
+(for example 65536).
 <P>
 <BR>
 
@@ -542,7 +571,7 @@ be resolved through cache. In this case you can use something like
 
 sets ip address of internal interface. This IP address will be used
 to bind gateways. Alternatively you can use -i option for individual
-gateways
+gateways. Since 0.8 version, IPv6 address may be used.
 <P>
 <BR>
 
@@ -553,7 +582,8 @@ gateways
 
 sets ip address of external interface. This IP address will be source
 address for all connections made by proxy. Alternatively you can use
--e option to specify individual address for gateway.
+-e option to specify individual address for gateway. Since 0.8 version
+External or -e can be given twice: once with IPv4 and once with IPv6 address.
 <BR>&nbsp;&nbsp;&nbsp;
 <BR>
 
@@ -692,8 +722,9 @@ Use auth type 'cache' for cached authentication
 Access control entries. All lists are comma-separated, no spaces are
 allowed. Usernames are case sensitive (if used with authtype nbname
 username must be in uppercase). Source and target lists may contain
-IP addresses (W.X.Y.Z) or CIDRs (W.X.Y.Z/L). Since 0.6, targetlist may also
-contain host names, instead of addresses. It's possible to use wildmask in
+IP addresses (W.X.Y.Z), ranges A.B.C.D - W.X.Y.Z (since 0.8) or CIDRs
+(W.X.Y.Z/L). Since 0.6, targetlist may also contain host names,
+instead of addresses. It's possible to use wildmask in
 the begginning and in the the end of hostname, e.g. *badsite.com or
 *badcontent*. Hostname is only checked if hostname presents in request.
 Targetportlist may contain ports (X) or port ranges lists (X-Y). For any field
@@ -1285,6 +1316,6 @@ Vladimir Dubrovin
 <HR>
 This document was created by
 using the manual pages.<BR>
-Time:  GMT, November 25, 2014
+Time:  GMT, January 12, 2016
 </BODY>
 </HTML>

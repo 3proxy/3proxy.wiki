@@ -1,5 +1,5 @@
 3APA3A 3proxy tiny proxy server HowTo
-<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <br>В стадии разработки
 <ul>
   <li><a href="#COMPILE">Компиляция</a>
@@ -1026,6 +1026,3 @@
 Только не пытайтесь задавать какие-либо вопросы, если вы просто не поняли этот
 HowTo.
 </ul> 
-<pre>
-$Id: howtor.html,v 1.40 2010/01/21 13:34:20 v.dubrovin Exp $
-</pre>

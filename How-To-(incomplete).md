@@ -206,7 +206,7 @@ Also, you must specify logformat to build SQL query, to insert recod into
 log, see <A HREF="#LOGFORMAT">How to setup logging format</A>
 </p>
 <p>
-Rotation and archiving may be set up with log, rotate Â¨ archiver commands
+Rotation and archiving may be set up with log, rotate ¨ archiver commands
 <pre>
 	log filename LOGTYPE
 </pre>
@@ -216,7 +216,7 @@ sets rotation type. LOGTYPE may be:
 	<li>W, weekly
 	<li>D, daily
 	<li>H, hourly
-	<li>â€˜, minutely
+	<li>‘, minutely
 </ul>
 <pre>
 	rotate NUMBER
@@ -832,4 +832,3 @@ You can control 3proxy service via "Services" administration ot via "net" comman
 
 </ul>
 
-<pre>$Id: howtoe.html,v 1.41 2009/02/02 10:04:49 vlad Exp $</pre>

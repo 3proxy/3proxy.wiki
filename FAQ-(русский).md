@@ -1,4 +1,4 @@
-<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 3APA3A 3proxy tiny proxy server Frequently Asked Questions (FAQ)
 <ul>
   <li><a href="#TROUBLE">Почему не работает...</a></li>
@@ -278,6 +278,3 @@
   пугать.
   </p>
 </ul>
-<pre>
-$Id: faqr.html,v 1.28 2007/09/25 09:47:13 vlad Exp $
-</pre>

@@ -9,6 +9,10 @@
 <a href="FAQ (русский)">FAQ (Русский)</a>
  <h4>3proxy plugins:</h4>
 	<ul>
+
+		<li><A HREF="SSLPlugin">3proxy SSL plugin</A>
+		<font class="tiny">This plugin can be used to decrypt and manupulate SSL/TLS traffic
+		</font>
 		<li><A HREF="PCREPlugin">3proxy Perl Compatible Regular Expressions (PCRE) plugin</A>
 		<font class="tiny">This filtering plugin can be used to create matching and replace
 rules with regular expressions for client's request, client and
