@@ -1,6 +1,4 @@
 <!-- Creator     : groff version 1.22.3 -->
-<!-- CreationDate: Wed Jan 13 02:01:46 2016 -->
-"http://www.w3.org/TR/html4/loose.dtd">
 <html>
 <head>
 <meta name="generator" content="groff -Thtml, see www.gnu.org">
@@ -830,8 +828,8 @@ pronounced as ``zaraza&acute;&acute;.</p>
 
 
 <p style="margin-left:11%; margin-top: 1em">3proxy is
-designed by 3APA3A (<i>3APA3A@security.nnov.ru</i>),
-Vladimir Dubrovin (<i>vlad@sandy.ru</i>)</p>
+designed by Vladimir 3APA3A Dubrovin
+(<i>3proxy@3proxy.ru</i>)</p>
 <hr>
 </body>
 </html>
