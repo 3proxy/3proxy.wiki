@@ -20,6 +20,7 @@
 <a href="#NAME">NAME</a><br>
 <a href="#DESCRIPTION">DESCRIPTION</a><br>
 <a href="#PLUGINS">PLUGINS</a><br>
+<a href="#BUGS">BUGS</a><br>
 <a href="#SEE ALSO">SEE ALSO</a><br>
 <a href="#TRIVIA">TRIVIA</a><br>
 <a href="#AUTHORS">AUTHORS</a><br>
@@ -803,6 +804,14 @@ If Content-length (or another data length) is greater than
 given value, no data filtering will be performed thorugh
 filtering plugins to avoid data corruption and/or
 Content-Length chaging. Default is 1MB (1048576).</p>
+
+<h2>BUGS
+<a name="BUGS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em">Report all bugs
+to <b>3proxy@3proxy.ru</b></p>
 
 <h2>SEE ALSO
 <a name="SEE ALSO"></a>

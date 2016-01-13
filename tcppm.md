@@ -180,7 +180,7 @@ application. Connection is forwarded to
 
 
 <p style="margin-left:11%; margin-top: 1em">Report all bugs
-to <b>3proxy@security.nnov.ru</b></p>
+to <b>3proxy@3proxy.ru</b></p>
 
 <h2>SEE ALSO
 <a name="SEE ALSO"></a>
