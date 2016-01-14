@@ -115,14 +115,29 @@ reset). <br>
 (for dnspr) - simple, do not use &rsquo;resolver&rsquo; and
 3proxy cache, always use external DNS server. <br>
 (for udppm) - singlepacket, expect only one packet from both
-client and server <b>-a</b> (for proxy) - anonymous proxy
-(no information about client reported) <b><br>
+client and server <b><br>
+-a</b> (for proxy) - anonymous proxy (no information about
+client reported) <b><br>
 -a1</b> (for proxy) - anonymous proxy (random client
-information reported) <b>-6</b> Only resolve IPv6 addresses
-<b>-4</b> Only resolve IPv4 addresses <b>-46</b> Resolve
-IPv6 addresses if IPv4 address is not resolvable <b>-64</b>
-Resolve IPv4 addresses if IPv6 address is not resolvable
-<br>
+information reported) <b><br>
+-6</b> Only resolve IPv6 addresses <b><br>
+-4</b> Only resolve IPv4 addresses <b><br>
+-46</b> Resolve IPv6 addresses if IPv4 address is not
+resolvable <b><br>
+-64</b> Resolve IPv4 addresses if IPv6 address is not
+resolvable <b><br>
+-RHOST:port</b> listen on given local HOST:port for incoming
+connections instead of making remote outgoing connection.
+Can be used with another 3proxy service running -r option
+for connect back functionality. Most commonly used with
+tcppm. HOST can be given as IP or hostname, useful in case
+of dynamic DNS. <b><br>
+-rHOST:port</b> connect to given remote HOST:port instead of
+listening local connection on -p or default port. Can be
+used with another 3proxy service running -R option for
+connect back functionality. Most commonly used with proxy or
+socks. HOST can be given as IP or hostname, useful in case
+of dynamic DNS. <br>
 Also, all options mentioned for <b>proxy</b>(8)
 <b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
 <b>udppm</b>(8) <b>ftppr</b>(8) <br>
@@ -144,25 +159,12 @@ configured as FTP proxy on a client with FTP proxy support.
 Username format is one of <br>
 FTPuser@FTPServer <br>
 FTPuser:FTPpassword@FTPserver <br>
-proxyuser:proxypassword:FTPuser:FTPpassword@FTPserver</p>
-
-<table width="100%" border="0" rules="none" frame="void"
-       cellspacing="0" cellpadding="0">
-<tr valign="top" align="left">
-<td width="11%"></td>
-<td width="-3%">
-
-
-<p>Please note, if you use FTP client interface for FTP
-proxy do not add FTPpassword and FTPServer to username,
-because FTP client does it for you. That is, if you use
-3proxy with authentication use
-proxyuser:proxypassword:FTPuser as FTP username, otherwise
-do not change original FTP user name</p></td>
-<td width="100%"></td>
-<td width="-8%">
-</td></tr>
-</table>
+proxyuser:proxypassword:FTPuser:FTPpassword@FTPserver <br>
+Please note, if you use FTP client interface for FTP proxy
+do not add FTPpassword and FTPServer to username, because
+FTP client does it for you. That is, if you use 3proxy with
+authentication use proxyuser:proxypassword:FTPuser as FTP
+username, otherwise do not change original FTP user name</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>include</b>
 &lt;path&gt; <br>
@@ -432,8 +434,11 @@ required in ACL. It&rsquo;s usefull to protect access to
 some resources with password allowing passwordless access to
 another resources, or to use IP-based authentication for
 dedicated laptops and request username/password for shared
-ones. <b><br>
-authcache</b> &lt;cachtype&gt; &lt;cachtime&gt; <br>
+ones.</p>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>authcache</b>
+&lt;cachtype&gt; &lt;cachtime&gt; <br>
 Cache authentication information to given amount of time
 (cachetime) in seconds. Cahtype is one of: <br>
 ip - after successful authentication all connections during
@@ -445,12 +450,13 @@ authentication. <br>
 user - same as above, but IP is not checked. <br>
 user,password - both username and password are checked
 against cached ones. <br>
-Use auth type &rsquo;cache&rsquo; for cached authentication
-<b><br>
-allow</b> &lt;userlist&gt; &lt;sourcelist&gt;
-&lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; &lt;weekdayslist&gt;
-&lt;timeperiodslist&gt; <b><br>
+Use auth type &rsquo;cache&rsquo; for cached
+authentication</p>
+
+<p style="margin-left:11%; margin-top: 1em"><b>allow</b>
+&lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt;
+&lt;targetportlist&gt; &lt;operationlist&gt;
+&lt;weekdayslist&gt; &lt;timeperiodslist&gt; <b><br>
 deny</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
 &lt;operationlist&gt; &lt;weekdayslist&gt;
@@ -507,15 +513,21 @@ ADMIN - access to administration interface</p>
 week days numbers or periods (0 or 7 means Sunday, 1 is
 Monday, 1-5 means Monday through Friday). Timeperiodlists is
 a list of time periods in HH:MM:SS-HH:MM:SS format. For
-example,</p>
+example, <br>
+00:00:00-08:00:00,17:00:00-24:00:00</p>
 
 <table width="100%" border="0" rules="none" frame="void"
        cellspacing="0" cellpadding="0">
 <tr valign="top" align="left">
+<td width="11%"></td>
+<td width="-3%"></td>
+<td width="7%">
 
 
-<p>00:00:00-08:00:00,17:00:00-24:00:00 lists non-working
-hours.</p> </table>
+<p>lists non-working hours.</p></td>
+<td width="85%">
+</td></tr>
+</table>
 
 <p style="margin-left:11%;"><b>parent</b> &lt;weight&gt;
 &lt;type&gt; &lt;ip&gt; &lt;port&gt; &lt;username&gt;
@@ -633,9 +645,10 @@ Weight may be used for different purposes.</p>
 &lt;operationlist&gt; <b><br>
 nobandlimin</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <b>bandlimout</b> &lt;rate&gt;
-&lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt;
-&lt;targetportlist&gt; &lt;operationlist&gt; <b><br>
+&lt;operationlist&gt; <b><br>
+bandlimout</b> &lt;rate&gt; &lt;userlist&gt;
+&lt;sourcelist&gt; &lt;targetlist&gt; &lt;targetportlist&gt;
+&lt;operationlist&gt; <b><br>
 nobandlimout</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
 &lt;operationlist&gt; <br>
@@ -652,25 +665,10 @@ have to specify 4 rules like <br>
 bandlimin 57600 * 192.168.10.16 <br>
 bandlimin 57600 * 192.168.10.17 <br>
 bandlimin 57600 * 192.168.10.18 <br>
-bandlimin 57600 * 192.168.10.19</p>
-
-<table width="100%" border="0" rules="none" frame="void"
-       cellspacing="0" cellpadding="0">
-<tr valign="top" align="left">
-
-
-<p>and every of you clients will have 56K channel.</p><td width="12%"></td>
-<td width="-4%"></td>
-<td width="69%"></td>
-<td width="8%"></td>
-<td width="15%">
-
-
-<p>if you specify</p></td></tr>
-</table>
-
-<p style="margin-left:11%;">bandlimin 57600 *
-192.168.10.16/30 <br>
+bandlimin 57600 * 192.168.10.19 <br>
+and every of you clients will have 56K channel. If you
+specify <br>
+bandlimin 57600 * 192.168.10.16/30 <br>
 you will have 56K channel shared between all clients. if you
 want, for example, to limit all speed ecept access to POP3
 you can use <br>
@@ -703,6 +701,7 @@ information on this counter is saved in file (that is if
 proxy restarted all information is loosed) overwise it
 should be unique sequential number. Type specifies a type of
 counter. Type is one of: <br>
+H - counter is resetted hourly <br>
 D - counter is resetted daily <br>
 W - counter is resetted weekly <br>
 M - counter is resetted monthely <br>
@@ -710,7 +709,7 @@ reporttype/repotname may be used to generate traffic
 reports. Reporttype is one of D,W,M,H(hourly) and repotname
 specifies filename template for reports. Report is text file
 with counter values in format: <br>
-&lt;COUNTERNUMBER&gt; &lt;TRAF*4GB&gt; &lt;TRAF&gt; <br>
+&lt;COUNTERNUMBER&gt; &lt;TRAF&gt; <br>
 The rest of parameters is identical to
 bandlim/nobandlim.</p>
 
@@ -733,8 +732,8 @@ users test3:NT:BD7DFBF29A93F93C63CB84790DA00E63</p>
 <td width="-3%">
 
 
-<p>(note: double quotes are requiered because password
-contains $ sign).</p></td>
+<p>Note: double quotes are requiered because password
+contains $ sign.</p></td>
 <td width="100%"></td>
 <td width="-8%">
 </td></tr>
