@@ -123,10 +123,15 @@ reset). <br>
 3proxy cache, always use external DNS server. <br>
 (for udppm) - singlepacket, expect only one packet from both
 client and server <b><br>
+-u</b> Never ask for username/password <b><br>
+-u2</b> (socks) require username/password in authentication
+methods <b><br>
 -a</b> (for proxy) - anonymous proxy (no information about
 client reported) <b><br>
 -a1</b> (for proxy) - anonymous proxy (random client
 information reported) <b><br>
+-a2</b> (for proxy) - generate Via: and X-Forwared-For:
+instead of Forwarded: <b><br>
 -6</b> Only resolve IPv6 addresses <b><br>
 -4</b> Only resolve IPv4 addresses <b><br>
 -46</b> Resolve IPv6 addresses if IPv4 address is not
@@ -500,8 +505,8 @@ FTP_GET - FTP get request <br>
 FTP_PUT - FTP put request <br>
 FTP_LIST - FTP list request <br>
 FTP_DATA - FTP data connection. Note: FTP_DATA requires
-access to dynamic <br>
-non-ptivileged (1024-65535) ports on remote side. <br>
+access to dynamic non-ptivileged (1024-65535) ports on
+remote side. <br>
 FTP - matches any FTP/FTP Data request <br>
 ADMIN - access to administration interface</p>
 
