@@ -52,8 +52,9 @@ script for 3proxy executable. Each line of the file is
 treated as a blank (space or tab) separated command line.
 Additional space characters are ignored. Think about 3proxy
 as &quot;application level router&quot; with console
-interface. <br>
-Comments: <br>
+interface.</p>
+
+<p style="margin-left:11%; margin-top: 1em">Comments: <br>
 Any string beginning with space character or &acute;#&acute;
 character is comment. It&acute;s ignored. &lt;LF&gt;s are
 ignored. &lt;CR&gt; is end of command.</p>
@@ -65,8 +66,10 @@ use quotation character inside quotation character must be
 dubbed (BASIC convention). For example to use HELLO
 &quot;WORLD&quot; as an argument you should use it as
 &quot;HELLO &quot;&quot;WORLD&quot;&quot;&quot;. Good
-practice is to quote any argument you use. <br>
-File inclusion: <br>
+practice is to quote any argument you use.</p>
+
+<p style="margin-left:11%; margin-top: 1em">File inclusion:
+<br>
 You can include file by using $FILENAME macro (replace
 FILENAME with a path to file, for example
 $/usr/local/etc/3proxy/conf.incl or <br>
@@ -78,9 +81,13 @@ delimiter instead of end of command delimiter). Thus,
 include files are only useful to store long signle-line
 commands (like userlist, network lists, etc). To use dollar
 sign somewhere in argument it must be quoted. Recursion is
-not allowed. <br>
-Next commands start gateway services: <b><br>
-proxy</b> [options] <b><br>
+not allowed.</p>
+
+<p style="margin-left:11%; margin-top: 1em">Next commands
+start gateway services:</p>
+
+<p style="margin-left:11%; margin-top: 1em"><b>proxy</b>
+[options] <b><br>
 socks</b> [options] <b><br>
 pop3p</b> [options] <b><br>
 ftppr</b> [options] <b><br>
@@ -212,21 +219,20 @@ Grinwitch time zone for all time-based format
 specificators.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>rotate</b>
-&lt;n&gt; how many archived log files to keep</p>
+&lt;n&gt; <br>
+how many archived log files to keep</p>
 
 
 <p style="margin-left:11%; margin-top: 1em"><b>logformat</b>
-&lt;format&gt;</p>
-
-<p style="margin-left:11%; margin-top: 1em">Format for log
-record. First symbol in format must be L (local time) or G
-(absolute Grinwitch time). It can be preceeded with -XXX+Y
-where XXX is list of characters to be filtered in user input
-(any non-printable characters are filtered too in this case)
-and Y is replacement character. For example, &quot;-,%+
-L&quot; in the beginning of logformat means comma and
-percent are replaced with space and all time based elemnts
-are in local time zone. <br>
+&lt;format&gt; <br>
+Format for log record. First symbol in format must be L
+(local time) or G (absolute Grinwitch time). It can be
+preceeded with -XXX+Y where XXX is list of characters to be
+filtered in user input (any non-printable characters are
+filtered too in this case) and Y is replacement character.
+For example, &quot;-,%+ L&quot; in the beginning of
+logformat means comma and percent are replaced with space
+and all time based elemnts are in local time zone. <br>
 You can use:</p>
 
 <p style="margin-left:11%; margin-top: 1em">%y - Year in 2
@@ -313,7 +319,6 @@ DNS - timeout for DNS request before requesting next server
 CHAIN - timeout for reading data from chained connection</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nserver</b>
-<br>
 &lt;ipaddr&gt;[:port][/tcp] <br>
 Nameserver to use for name resolutions. If none specified or
 name server fails system routines for name resolution will
@@ -323,23 +328,22 @@ may be specified. If optional /tcp is added to IP address,
 name resolution will be performed over TCP.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nscache</b>
-&lt;cachesize&gt; <b>nscache6</b> &lt;cachesize&gt;</p>
-
-<p style="margin-left:11%; margin-top: 1em">Cache
-&lt;cachesize&gt; records for name resolution (nscache for
-IPv4, nscache6 for IPv6). Cachesize usually should be large
-enougth (for example 65536).</p>
+&lt;cachesize&gt; <b>nscache6</b> &lt;cachesize&gt; <br>
+Cache &lt;cachesize&gt; records for name resolution (nscache
+for IPv4, nscache6 for IPv6). Cachesize usually should be
+large enougth (for example 65536).</p>
 
 
 <p style="margin-left:11%; margin-top: 1em"><b>nsrecord</b>
-&lt;hostname&gt; &lt;hostaddr&gt; Adds static record to
-nscache. nscache must be enabled. If 0.0.0.0 is used as a
-hostaddr host will never resolve, it can be used to
-blacklist something or together with <b>dialer</b> command
-to set up UDL for dialing.</p>
+&lt;hostname&gt; &lt;hostaddr&gt; <br>
+Adds static record to nscache. nscache must be enabled. If
+0.0.0.0 is used as a hostaddr host will never resolve, it
+can be used to blacklist something or together with
+<b>dialer</b> command to set up UDL for dialing.</p>
 
 
 <p style="margin-left:11%; margin-top: 1em"><b>fakeresolve</b>
+<br>
 All names are resolved to 127.0.0.2 address. Usefull if all
 requests are redirected to parent proxy with http, socks4+,
 connect+ or socks5+.</p>
@@ -395,8 +399,7 @@ place it in the beginning of the configuration file.</p>
 Type of user authorization. Currently supported: <br>
 none - no authentication or authorization required. <br>
 Note: is auth is none any ip based limitation, redirection,
-etc will not work. <br>
-This is default authentication type <br>
+etc will not work. This is default authentication type <br>
 iponly - authentication by access control list with username
 ignored. <br>
 Appropriate for most cases <br>
@@ -408,13 +411,6 @@ dnsname - authentication by DNS hostnname with authorization
 by ACLs. DNS hostname is resolved via PTR (reverse) record
 and validated (resolved name must resolve to same IP
 address). It&rsquo;s recommended to use authcache by ip for
-this authentication. NB: there is no any password check,
-name may be spoofed. <br>
-nbname - authentication by NetBIOS name with authorization
-by ACLs. Messanger service should be started on user&rsquo;s
-machine. Note, that Windows 95/98 hosts do not have
-messanger service by default, WinPopup program need to be
-started. It&rsquo;s recommended to use authcache by ip for
 this authentication. NB: there is no any password check,
 name may be spoofed. <br>
 strong - username/password authentication required. It will
@@ -509,13 +505,6 @@ non-ptivileged (1024-65535) ports on remote side. <br>
 FTP - matches any FTP/FTP Data request <br>
 ADMIN - access to administration interface</p>
 
-<p style="margin-left:11%; margin-top: 1em">Weeksdays are
-week days numbers or periods (0 or 7 means Sunday, 1 is
-Monday, 1-5 means Monday through Friday). Timeperiodlists is
-a list of time periods in HH:MM:SS-HH:MM:SS format. For
-example, <br>
-00:00:00-08:00:00,17:00:00-24:00:00</p>
-
 <table width="100%" border="0" rules="none" frame="void"
        cellspacing="0" cellpadding="0">
 <tr valign="top" align="left">
@@ -524,7 +513,12 @@ example, <br>
 <td width="7%">
 
 
-<p>lists non-working hours.</p></td>
+<p>Weeksdays are week days numbers or periods, 0 or 7 means
+Sunday, 1 is Monday, 1-5 means Monday through Friday.
+Timeperiodlists is a list of time periods in
+HH:MM:SS-HH:MM:SS format. For example,
+00:00:00-08:00:00,17:00:00-24:00:00 lists non-working
+hours.</p> </td>
 <td width="85%">
 </td></tr>
 </table>
@@ -618,22 +612,22 @@ HTTP proxy, local HTTP proxy parses requests and allows only
 GET and POST requests. <br>
 parent 1000 http 1.2.3.4 0 <br>
 Changes external address for given connection to 1.2.3.4 (an
-equivalent to -e1.2.3.4)</p>
-
-<p style="margin-left:11%; margin-top: 1em">Optional
-username and password are used to authenticate on parent
-proxy. Username of &rsquo;*&rsquo; means username must be
-supplied by user.</p>
+equivalent to -e1.2.3.4) <br>
+Optional username and password are used to authenticate on
+parent proxy. Username of &rsquo;*&rsquo; means username
+must be supplied by user.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nolog</b>
-&lt;n&gt; extends last allow or deny command to prevent
-logging, e.g. <br>
+&lt;n&gt; <br>
+extends last allow or deny command to prevent logging, e.g.
+<br>
 allow * * 192.168.1.1 <br>
 nolog</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>weight</b>
-&lt;n&gt; extends last allow or deny command to set weight
-for this request <br>
+&lt;n&gt; <br>
+extends last allow or deny command to set weight for this
+request <br>
 allow * * 192.168.1.1 <br>
 weight 100 <br>
 Weight may be used for different purposes.</p>
@@ -728,16 +722,10 @@ users test3:NT:BD7DFBF29A93F93C63CB84790DA00E63</p>
 <table width="100%" border="0" rules="none" frame="void"
        cellspacing="0" cellpadding="0">
 <tr valign="top" align="left">
-<td width="11%"></td>
-<td width="-3%">
 
 
 <p>Note: double quotes are requiered because password
-contains $ sign.</p></td>
-<td width="100%"></td>
-<td width="-8%">
-</td></tr>
-</table>
+contains $ sign.</p></table>
 
 <p style="margin-left:11%; margin-top: 1em"><b>flush</b>
 <br>
@@ -752,7 +740,7 @@ socks <br>
 sets different ACLs for <b>pop3p</b> and <b>socks</b></p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>system</b>
-<br>
+&lt;command&gt; <br>
 execute system command</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>pidfile</b>
