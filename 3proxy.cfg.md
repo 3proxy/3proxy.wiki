@@ -132,7 +132,8 @@ client reported) <b><br>
 information reported) <b><br>
 -a2</b> (for proxy) - generate Via: and X-Forwared-For:
 instead of Forwarded: <b><br>
--6</b> Only resolve IPv6 addresses <b><br>
+-6</b> Only resolve IPv6 addresses. IPv4 addresses are
+packed in IPv6 in IPV6_V6ONLY compatible way. <b><br>
 -4</b> Only resolve IPv4 addresses <b><br>
 -46</b> Resolve IPv6 addresses if IPv4 address is not
 resolvable <b><br>
