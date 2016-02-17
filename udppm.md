@@ -154,9 +154,19 @@ used for logging.</p></td></tr>
 service, but if -s is specified only one packet will be
 forwarded between client and server. It allows to share
 service between multiple clients for single packet services
-(for example name lookups). <b>-S</b> Increase or decrease
-stack size. You may want to try something like -S8192 if you
-experience 3proxy crashes.</p></td></tr>
+(for example name lookups).</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-S</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>Increase or decrease stack size. You may want to try
+something like -S8192 if you experience 3proxy crashes.</p></td></tr>
 </table>
 
 <h2>ARGUMENTS

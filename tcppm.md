@@ -139,9 +139,19 @@ It&acute;s usually unsafe.</p></td></tr>
 <p>Log. By default logging is to stdout. If <i>logfile</i>
 is specified logging is to file. Under Unix, if
 &acute;<i>@</i>&acute; preceeds <i>logfile</i>, syslog is
-used for logging. <b>-S</b> Increase or decrease stack size.
-You may want to try something like -S8192 if you experience
-3proxy crashes.</p></td></tr>
+used for logging.</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
+<p><b>-S</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>Increase or decrease stack size. You may want to try
+something like -S8192 if you experience 3proxy crashes.</p></td></tr>
 </table>
 
 <h2>ARGUMENTS

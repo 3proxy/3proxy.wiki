@@ -775,21 +775,6 @@ calls setgid(gid), gid must be numeric. Unix only.</p>
 &lt;path&gt; <br>
 calls chroot(path). Unix only.</p>
 
-<h2>PLUGINS
-<a name="PLUGINS"></a>
-</h2>
-
-
-<p style="margin-left:11%; margin-top: 1em"><b>plugin</b>
-&lt;path_to_shared_library&gt; &lt;function_to_call&gt;
-[&lt;arg1&gt; ...] <br>
-Loads specified library and calls given export function with
-given arguments, as <br>
-int functions_to_call(struct pluginlink * pl, int argc, char
-* argv[]); <br>
-function_to_call must return 0 in case of success, value
-&gt; 0 to indicate error.</p>
-
 
 <p style="margin-left:11%; margin-top: 1em"><b>stacksize</b>
 &lt;value_to_add_to_default_stack_size&gt; <br>
@@ -809,6 +794,21 @@ and then find the minimal value for service to work. If you
 experience <br>
 memory shortage, you can try to experiment with negative
 values.</p>
+
+<h2>PLUGINS
+<a name="PLUGINS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>plugin</b>
+&lt;path_to_shared_library&gt; &lt;function_to_call&gt;
+[&lt;arg1&gt; ...] <br>
+Loads specified library and calls given export function with
+given arguments, as <br>
+int functions_to_call(struct pluginlink * pl, int argc, char
+* argv[]); <br>
+function_to_call must return 0 in case of success, value
+&gt; 0 to indicate error.</p>
 
 
 <p style="margin-left:11%; margin-top: 1em"><b>filtermaxsize</b>
