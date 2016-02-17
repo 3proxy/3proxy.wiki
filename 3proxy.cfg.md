@@ -791,6 +791,26 @@ function_to_call must return 0 in case of success, value
 &gt; 0 to indicate error.</p>
 
 
+<p style="margin-left:11%; margin-top: 1em"><b>stacksize</b>
+&lt;value_to_add_to_default_stack_size&gt; <br>
+Change default size for threads stack. May be required in
+some situation, <br>
+e.g. with non-default plugins, on on some platforms (some
+FreeBSD version <br>
+may require adjusting stack size due to invalid defined
+value in system <br>
+header files, this value is also oftent reqruied to be
+changed for ODBC and <br>
+PAM support on Linux. If you experience 3proxy <br>
+crash on request processing, try to set some positive value.
+You may start with <br>
+stacksize 65536 <br>
+and then find the minimal value for service to work. If you
+experience <br>
+memory shortage, you can try to experiment with negative
+values.</p>
+
+
 <p style="margin-left:11%; margin-top: 1em"><b>filtermaxsize</b>
 &lt;max_size_of_data_to_filter&gt; <br>
 If Content-length (or another data length) is greater than

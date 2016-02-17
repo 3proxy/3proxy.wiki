@@ -183,7 +183,9 @@ Default is 3128.</p></td></tr>
 <p>Log. By default logging is to stdout. If <i>logfile</i>
 is specified logging is to file. Under Unix, if
 &acute;<i>@</i>&acute; preceeds <i>logfile</i>, syslog is
-used for logging.</p></td></tr>
+used for logging. <b>-S</b> Increase or decrease stack size.
+You may want to try something like -S8192 if you experience
+3proxy crashes.</p></td></tr>
 </table>
 
 <h2>CLIENTS
