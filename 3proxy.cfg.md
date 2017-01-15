@@ -404,7 +404,7 @@ place it in the beginning of the configuration file.</p>
 &lt;authtype&gt; [...] <br>
 Type of user authorization. Currently supported: <br>
 none - no authentication or authorization required. <br>
-Note: is auth is none any ip based limitation, redirection,
+Note: if auth is none any ip based limitation, redirection,
 etc will not work. This is default authentication type <br>
 iponly - authentication by access control list with username
 ignored. <br>
