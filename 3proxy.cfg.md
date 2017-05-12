@@ -268,6 +268,7 @@ download manager. <br>
 %c - Client port <br>
 %R - Remote IP <br>
 %r - Remote port <br>
+%i - Internal IP used to accept client connection <br>
 %e - External IP used to establish connection <br>
 %Q - Requested IP <br>
 %q - Requested port <br>
