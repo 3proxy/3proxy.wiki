@@ -150,7 +150,17 @@ listening local connection on -p or default port. Can be
 used with another 3proxy service running -R option for
 connect back functionality. Most commonly used with proxy or
 socks. HOST can be given as IP or hostname, useful in case
-of dynamic DNS. <br>
+of dynamic DNS. <b><br>
+-ocOPTIONS, -osOPTIONS, -olOPTIONS</b> options for client
+(oc), server (os) or listening (ol) socket. Options like
+TCP_CORK, TCP_NODELAY, TCP_DEFER_ACCEPT, TCP_QUICKACK,
+TCP_TIMESTAMPS, USE_TCP_FASTOPEN, SO_REUSEADDR,
+SO_REUSEPORT, SO_PORT_SCALABILITY, SO_REUSE_UNICASTPORT,
+SO_KEEPALIVE, SO_DONTROUTE may be supported depending on OS.
+<b><br>
+-DiINTERFACE, -DoINTERFACE</b> bind incoming connection /
+outgoing connection to given INTERFACE (e.g. eth0) if
+SO_BINDTODEVICE supported by system <br>
 Also, all options mentioned for <b>proxy</b>(8)
 <b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
 <b>udppm</b>(8) <b>ftppr</b>(8) <br>
@@ -405,7 +415,7 @@ place it in the beginning of the configuration file.</p>
 &lt;authtype&gt; [...] <br>
 Type of user authorization. Currently supported: <br>
 none - no authentication or authorization required. <br>
-Note: if auth is none any ip based limitation, redirection,
+Note: is auth is none any ip based limitation, redirection,
 etc will not work. This is default authentication type <br>
 iponly - authentication by access control list with username
 ignored. <br>
