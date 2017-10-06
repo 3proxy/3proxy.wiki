@@ -158,8 +158,8 @@ TCP_TIMESTAMPS, USE_TCP_FASTOPEN, SO_REUSEADDR,
 SO_REUSEPORT, SO_PORT_SCALABILITY, SO_REUSE_UNICASTPORT,
 SO_KEEPALIVE, SO_DONTROUTE may be supported depending on OS.
 <b><br>
--DiINTERFACE, -DoINTERFACE</b> bind incoming connection /
-outgoing connection to given INTERFACE (e.g. eth0) if
+-DiINTERFACE, -DeINTERFACE</b> bind internal interface /
+external inteface to given INTERFACE (e.g. eth0) if
 SO_BINDTODEVICE supported by system <br>
 Also, all options mentioned for <b>proxy</b>(8)
 <b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
