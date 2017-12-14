@@ -649,6 +649,16 @@ allow * * 192.168.1.1 <br>
 weight 100 <br>
 Weight may be used for different purposes.</p>
 
+<p style="margin-left:11%; margin-top: 1em"><b>force <br>
+noforce</b> <br>
+If force is specified for service, configuration reload will
+require all current sessions of this service to be
+re-authenticated. If ACL is changed or user account is
+removed, old connections which do not match current are
+closed. <br>
+noforce allows to keep previously authenticated
+connections.</p>
+
 
 <p style="margin-left:11%; margin-top: 1em"><b>bandlimin</b>
 &lt;rate&gt; &lt;userlist&gt; &lt;sourcelist&gt;
