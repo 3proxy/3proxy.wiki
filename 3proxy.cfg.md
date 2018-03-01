@@ -696,6 +696,25 @@ you can use <br>
 nobandlimin * * * 110 <br>
 before the rest of bandlim rules.</p>
 
+<p style="margin-left:11%; margin-top: 1em"><b>connlim</b>
+&lt;rate&gt; &lt;period&gt; &lt;userlist&gt;
+&lt;sourcelist&gt; &lt;targetlist&gt; &lt;targetportlist&gt;
+&lt;operationlist&gt; <b><br>
+noconnlim</b> &lt;userlist&gt; &lt;sourcelist&gt;
+&lt;targetlist&gt; &lt;targetportlist&gt;
+&lt;operationlist&gt; <br>
+connlim sets connections rate limit per time period for
+traffic pattern controlled by ACL. Period is in seconds. If
+period is 0, connlim limits a number of parallel
+connections. <br>
+connlim 100 60 * 127.0.0.1 <br>
+allows 100 connections per minute for 127.0.0.1. <br>
+connlim 20 0 * 127.0.0.1 <br>
+allows 20 simulationeous connections for 127.0.0.1. <br>
+Like with bandlimin, if individual limit is required per
+client, separate rule mustbe added for every client. Like
+with nobanlimin, noconnlim adds an exception.</p>
+
 <p style="margin-left:11%; margin-top: 1em"><b>counter</b>
 &lt;filename&gt; &lt;reporttype&gt; &lt;repotname&gt;
 <b><br>
