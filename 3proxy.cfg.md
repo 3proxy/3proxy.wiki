@@ -803,17 +803,21 @@ of files may be monitored.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>setuid</b>
 &lt;uid&gt; <br>
-calls setuid(uid), uid must be numeric. Unix only. Warning:
-under some Linux kernels setuid() works onle for current
-thread. It makes it impossible to suid for all threads.</p>
+calls setuid(uid), uid can be numeric or since 0.9 username.
+Unix only. Warning: under some Linux kernels setuid() works
+for current thread only. It makes it impossible to suid for
+all threads.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>setgid</b>
 &lt;gid&gt; <br>
-calls setgid(gid), gid must be numeric. Unix only.</p>
+calls setgid(gid), gid can be numeric or since 0.9
+groupname. Unix only.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>chroot</b>
-&lt;path&gt; <br>
-calls chroot(path). Unix only.</p>
+&lt;path&gt; [&lt;uid&gt;] [&lt;gid&gt;] <br>
+calls chroot(path) and sets gid/uid. Unix only. uid/gid
+supported since 0.9, can be numeric or
+username/groupname</p>
 
 
 <p style="margin-left:11%; margin-top: 1em"><b>stacksize</b>
