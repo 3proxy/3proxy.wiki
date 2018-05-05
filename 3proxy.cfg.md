@@ -151,9 +151,11 @@ used with another 3proxy service running -R option for
 connect back functionality. Most commonly used with proxy or
 socks. HOST can be given as IP or hostname, useful in case
 of dynamic DNS. <b><br>
--ocOPTIONS, -osOPTIONS, -olOPTIONS</b> options for client
-(oc), server (os) or listening (ol) socket. Options like
-TCP_CORK, TCP_NODELAY, TCP_DEFER_ACCEPT, TCP_QUICKACK,
+-ocOPTIONS, -osOPTIONS, -olOPTIONS, -orOPTIONS,
+-oROPTIONS</b> options for proxy-to-client (oc),
+proxy-to-server (os), proxy listening (ol), connect back
+client (or), connect back listening (oR) sockets. Options
+like TCP_CORK, TCP_NODELAY, TCP_DEFER_ACCEPT, TCP_QUICKACK,
 TCP_TIMESTAMPS, USE_TCP_FASTOPEN, SO_REUSEADDR,
 SO_REUSEPORT, SO_PORT_SCALABILITY, SO_REUSE_UNICASTPORT,
 SO_KEEPALIVE, SO_DONTROUTE may be supported depending on OS.
@@ -316,8 +318,10 @@ and %F as filename.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>timeouts</b>
 &lt;BYTE_SHORT&gt; &lt;BYTE_LONG&gt; &lt;STRING_SHORT&gt;
 &lt;STRING_LONG&gt; &lt;CONNECTION_SHORT&gt;
-&lt;CONNECTION_LONG&gt; &lt;DNS&gt; &lt;CHAIN&gt; <br>
-Sets timeout values <br>
+&lt;CONNECTION_LONG&gt; &lt;DNS&gt; &lt;CHAIN&gt;
+&lt;CONNECT&gt; &lt;CONNECTBACK&gt; <br>
+Sets timeout values, defaults 1, 5, 30, 60, 180, 1800, 15,
+60, 15, 5. <br>
 BYTE_SHORT - short timeout for single byte, is usually used
 for receiving single byte from stream. <br>
 BYTE_LONG - long timeout for single byte, is usually used
