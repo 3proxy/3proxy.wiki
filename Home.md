@@ -2,13 +2,13 @@
 <h2>Download: <A href="http://3proxy.org/download/">http://3proxy.org/download/</A></h2>
 
 <h2>3proxy documentation</h2>
-<a href="Security recommendations">Security recommendations</a><br>
-<a href="How-To-(incomplete)">How To (English, very incomplete)</a><br>
-<a href="How-To-(русский)">How To (Русский)</a><br>
-<a href="faq">FAQ (English)</a><br>
+<a href="Security recommendations">Security recommendations</a><br />
+<a href="How-To-(incomplete)">How To (English, very incomplete)</a><br />
+<a href="How-To-(русский)">How To (Русский)</a><br />
+<a href="faq">FAQ (English)</a><br />
 <a href="FAQ (русский)">FAQ (Русский)</a>
 <h4>3proxy plugins:</h4>
-<ul>
+	<ul>
 
 		<li><A HREF="SSLPlugin">3proxy SSL plugin</A>
 		<font class="tiny">
@@ -38,18 +38,18 @@
 			Allows to change replies of HTTP proxy server
 		</font>
 		</li>
-</ul>
+	</ul>
 <h3>Man pages:</h3>
-<br><A HREF="3proxy">3proxy</A>
-<br><A HREF="ftppr">ftppr</A>
-<br><A HREF="icqpr">icqpr</A>
-<br><A HREF="pop3p">pop3p</A>
-<br><A HREF="proxy">proxy</A>
-<br><A HREF="smtpp">smtpp</A>
-<br><A HREF="socks">socks</A>
-<br><A HREF="tcppm">tcppm</A>
-<br><A HREF="udppm">udppm</A>
-<br><A HREF="3proxy.cfg">3proxy.cfg</A>
+<br /><A HREF="3proxy">3proxy</A>
+<br /><A HREF="ftppr">ftppr</A>
+<br /><A HREF="icqpr">icqpr</A>
+<br /><A HREF="pop3p">pop3p</A>
+<br /><A HREF="proxy">proxy</A>
+<br /><A HREF="smtpp">smtpp</A>
+<br /><A HREF="socks">socks</A>
+<br /><A HREF="tcppm">tcppm</A>
+<br /><A HREF="udppm">udppm</A>
+<br /><A HREF="3proxy.cfg">3proxy.cfg</A>
 
   <h4>3proxy unsupported 3rd parties addons/software:</h4>
 	<ul>
