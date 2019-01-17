@@ -1,124 +1,117 @@
-<h3>Why ... doesn't work?</h3>
+<h3>Porquê ... não funciona?</h3>
 
-<p><i>Q: Why does nothing work?</i></p>
-A: Valid configuration file is required.
+<p><i>P: Porque é que nada funciona?</i></p>
+R: Um ficheiro de configuração é necessário.
 
-<p><i>Q: Why restrictions (redirections, limits, etc) do not work?</i></p>
-A: Most probable reasons: 'auth none' or no auth is used. For any ACL based feature one of 'iponly', 'nbname' or 'strong' auths required. Sequence of commands may be invalid. Commands are executed one-by-one and 'proxy', 'tcppm', 'socks' or another service commands must follow valid configuration. Invalid sequence of ACLs. First matching ACL is used (except of internal redirections, see below). If ACL contains at least one records last record is assumed to be 'deny *'.
+<p><i>P: Porquê restricções (redirecionamentos, limites, etc) não funcionam?</i></p>
+R: Muito provávelmente: 'auth none' ou não auth está ser usado. Para qualquer função básica ACL de 'iponly', 'nbname' ou 'strong' auths são necessárias. A sequencia de comandos pode ser invalida. Commandos são executados um de cada vez e 'proxy', 'tcppm', 'socks' ou qualquer outro comando têm de seguir um ficheiro valido de configuração. Invalidas sequencias de ACLs. Primeiro confirme que ACL é igual ao usado (excepto redirecionamentos internos, Ver Abaixo). Se o ACL contem pelo menos um registo o programa assumerá 'deny *'.
 
-<p><i>Q: Why doesn't 3proxy work as service under Windows?</i></p>
-Possible reasons:
+<p><i>P: Porquê que o 3proxy funciona como um serviço no Windows?</i></p>
+Razões possíveis:
 <ul>
-<li>'service' command absents in configuration file. Command is required for
-3proxy.exe to behave as system service in 3proxy 0.5.2 and prior.
-<li>there are relative paths in configuration file for included files,
-log files, etc. Always use absolute paths. For example
-$"c:\3proxy\networks.local" instead of  $networks.local. For debugging remove
-'service' and 'daemon', log to stdout an try to execute 3proxy from command
-line from some different directory (for example from disk root).
-<li>SYSTEM account doesn't have access to executable file, configuration files,
-log files, etc.
-<li>configuration files is not located in default path (3proxy.cfg in same
-location with 3proxy.exe). For alternative configuration file location use
+<li>A ausência do ficheiro de configuração no comando 'service'. O comando é necessário para que o 3proxy.exe se torne num serviço de sistema nas versões superiores à 3proxy 0.5.2.
+<li>Existe alguns caminhos relativos no ficheiro de configuração que incluí por exemplo ficheiros incluídos, ficheiros de registo (log), etc. Sempre utilize caminhos absolutos. Por exemplo $"c:\3proxy\networks.local" em vez de $networks.local. Para depuração remova 'service' e 'daemon', registe em stdout e tente executar o 3proxy apartir da linha de comandos
+<li>A conta de SYSTEM poderá não ter previlégios de execução ou acesso aos ficheiros de configuração ou ficheiros de registo (log), etc.
+<li>O ficheiro de configuração não está localizado no caminho normal (3proxy.cfg no mesmo directório 3proxy.exe). Para usar um ficheiro de configuração alternativo use
 <pre>
 3proxy --install full_path_to_configuration_file
 </pre>
-<li>user has no rights to install or start service
-<li>service is already installed and/or started
+<li>o utilizador não têm direitos para instalar ou começar o serviço
+<li>O serviço está instalado ou iniciado
 
 </ul>
 
-<p><A NAME="INTEXT"><i>Q: Why doesn't internal and external commands work as expected</i></A></li></p>
-A: Check your expectations first.
-Both internal and external IPs are IPs of the host running 3proxy itself.
-This configuration option is usefull in situation 3proxy is running on the
-border host with 2 (or more) connections: e.g. LAN and WAN with different IPs
+<p><A NAME="INTEXT"><i>P: Porquê é que os comandos internos ou externos não funcionam como expectável</i></A></li></p>
+R: Verifique as suas expectativas primeiro.
+Ambos os IPs internos e externos do são executados pelo 3proxy.
+Esta é a opção de configuração na situação que o 3proxy está a correr com duas ou mais ligações: exemplo: LAN e WAN com diferentes IPs
 <pre>
-     LAN connection +-------------+ Internet connection
+     Conneção LAN  +-------------+ Conneção Internet
 LAN <-------------->| 3proxy host |<-------------------> INTERNET
                    ^+-------------+^
 	           |               |
-              Internal IP       External IP
+              IP Interno       IP Externo
 </pre>
-If 3proxy is used on the host with single connection, both internal and
-external are usually same IP.
-<br>Internal should exist and be UP on the moment 3proxy is started and
-should never be disconnected/DOWN. If this interface is periodically
-disconnected (e.g. direct link between 2 hosts), do not specify internal
-address or use 0.0.0.0 instead. In this case, if you have 2 or more
-interfaces you must use firewall (preferably) or 3proxy ACLs to avoid open
-proxy situation. 
+Se o 3proxy for usado no host com conexão única, tanto interno quanto
+externos são geralmente mesmo IP.
+<br> Interna deve existir e ser UP no momento em que o 3proxy é iniciado e
+nunca deve ser desconectado / DOWN. Se esta interface é periodicamente
+desconectado (por exemplo, link direto entre dois hosts), não especificar
+endereço ou use 0.0.0.0 em vez disso. Nesse caso, se você tiver 2 ou mais
+interfaces você deve usar firewall (preferencialmente) ou ACLs 3proxy para evitar
+situação de proxy.
 <br>
-External IP (if specified) must exist in the momet 3proxy
-serves client request. If external interface is no specified (or 0.0.0.0),
-system select external IP. It may be possible to access resources of internal
-network, to prevent this use ACLs. In addition, SOCKSv5 will not support BIND
-operation, required for incoming connections (this operation is quite rarely
-implemented in SOCKSv5 clients and usually is not required). In case of
-dynamic address, do not specify external or use external 0.0.0.0 or, if
-external address is required, create a script to determine current external
-IP and save it to file, and use external "$path_to_file" with "monitor" command
-to automatically reload configuration on address change.
+IP externo (se especificado) deve existir no momet 3proxy
+serve solicitação do cliente. Se a interface externa não for especificada (ou 0.0.0.0),
+sistema selecione IP externo. Pode ser possível acessar recursos internos
+rede, para evitar isso use as ACLs. Além disso, o SOCKSv5 não suportará o BIND
+operação, necessária para conexões de entrada (esta operação é muito raramente
+implementado em clientes SOCKSv5 e geralmente não é necessário). No caso de
+endereço dinâmico, não especificar externo ou usar externo 0.0.0.0 ou, se
+endereço externo é necessário, crie um script para determinar
+IP e salve-o no arquivo, e use "$ path_to_file" externo com o comando "monitor"
+para recarregar automaticamente a configuração na mudança de endereço.
 
-<p><i>Q: Why doesn't ODBC loggind work?</i></p>
-A: Check you use system DSN. 
-Check SQL request is valid. 
-The best way to check is to make file or stdout logging, get SQL request from log file or console and execute this request manually.
-Under Unix, you may also want to adjust 'stacksize' parameter.
+<p><i>P: Por que o log de ODBC não funciona?</i></p>
+R: Verifique se você usa DSN do sistema.
+Verifique se a solicitação da SQL é válida.
+A melhor maneira de verificar é fazer log de arquivo ou stdout, obter solicitação SQL do arquivo de log ou console e executar essa solicitação manualmente.
+No Unix, você também pode querer ajustar o parâmetro 'stacksize'.
 
-<p><i>Q: Why doesn't IPv6 work?</i></p>
-A: Proxy can not access destination directly over IPv6 if client requests IPv4 address.
-To access IPv6 destination, either IPv6 address or hostname  must be used in request.
-Best solution is to enable option to resolve hostnames via proxy on client side.
-<p><i>Q: Why proxy crash on request processing?</a></i></p>
-<i>A:</i> default stacksize may be insufficient, if some non-default plugins
-  are used (e.g. PAM and ODBC on Linux) or if compiled on some platforms with
-  invalid system defined values (few versionds of FreeBSD on amd64).
-  Problem can be resolved with 'stacksize' command or '-S' option starting 3proxy 0.8.4.
+<p> <i> P: Por que o IPv6 não funciona? </ i> </ p>
+R: O proxy não pode acessar o destino diretamente pelo IPv6 se o cliente solicitar o endereço IPv4.
+Para acessar o destino IPv6, o endereço IPv6 ou o nome do host deve ser usado na solicitação.
+A melhor solução é habilitar a opção para resolver nomes de host via proxy no lado do cliente.
+<p> <i> P: Por que o proxy falha no processamento de solicitações? </a> </ i> </ p>
+<i> A: </ i> o tamanho padrão de stacksize pode ser insuficiente, se alguns plugins não padrão
+  são usados ​​(por exemplo, PAM e ODBC no Linux) ou se compilados em algumas plataformas com
+  valores definidos pelo sistema inválido (poucos versionds do FreeBSD em amd64).
+  O problema pode ser resolvido com o comando 'stacksize' ou com a opção '-S' iniciando o 3proxy 0.8.4.
 
 
-<p><i>Q: Why doesn't APOP/CRAM-MD5 authentication work with POP3 proxy?</i></p>
-A: Any Challenge-response authentication require challenge to be transmitted from server. Pop3p doesn't know which server to use before authentication, it makes it impossible to obtain challenge. You can encrypt your POP3 communications with TLS (i.e. stunnel) or IPSec.
+<p> <i> P: Por que a autenticação APOP / CRAM-MD5 não funciona com o proxy POP3? </ i> </ p>
+R: Qualquer autenticação de desafio-resposta exige que o desafio seja transmitido do servidor. Pop3p não sabe qual servidor usar antes da autenticação, isso torna impossível obter desafio. Você pode criptografar suas comunicações POP3 com TLS (ou seja, stunnel) ou IPSec.
 
-<h3>Redirection to local proxy</h3>
+<h3> Redirecionamento para proxy local </ h3>
 
-<p><i>Q: What is it for?</i></p>
-A: To have control based on request and to have URLs and another protocol specific parameters to be logged.
+<p> <i> Q: O que é isso? </ i> </ p>
+R: Ter controle baseado em solicitação e ter URLs e outros parâmetros específicos do protocolo a serem registrados.
 
-<p><i>Q: What are restrictions?</i></p>
-A: It's hard to redirect services for non-default ports; Internet Explorer supports only SOCKSv4 with no password authentication (Internet Explorer sends username, but not password), for SOCKSv5 only cleartext password authentication is supported.
+<p> <i> Q: Quais são as restrições? </ i> </ p>
+R: É difícil redirecionar serviços para portas não padrão; O Internet Explorer suporta somente o SOCKSv4 sem autenticação de senha (o Internet Explorer envia o nome de usuário, mas não a senha), pois somente a autenticação de senha em texto puro do SOCKSv5 é suportada.
 
-<p><i>Q: What are advantages?</i></p>
-A: You need only to setup SOCKS proxy in browser settings. You can use socksifier, i.e. FreeCAP or SocksCAP with application which is not proxy aware.
+<p> <i> Q: Quais são as vantagens? </ i> </ p>
+R: Você precisa apenas configurar o proxy SOCKS nas configurações do navegador. Você pode usar o socksifier, ou seja, FreeCAP ou SocksCAP com o aplicativo que não reconhece o proxy.
 
-<p><i>Q: How to setup?</i></p>
-A: You should specify parent proxy with IP of 0.0.0.0 and port 0. Examples:
+<p> <i> Q: Como configurar? </ i> </ p>
+R: Você deve especificar o proxy pai com o IP de 0.0.0.0 e a porta 0. Exemplos:
 <pre>
 auth iponly
-allow * * * 80,8080-8088
-parent 1000 http 0.0.0.0 0
-allow * * * 80,8080-8088
-#redirect ports 80 and 8080-8088 to local HTTP proxy
-#Second allow is required, because ACLs are checked
-#twice: first time by socks and second by http proxy.
+permitir * * * 80,8080-8088
+pai 1000 http 0.0.0.0 0
+permitir * * * 80,8080-8088
+#redirect portas 80 e 8080-8088 para o proxy HTTP local
+A segunda permissão é necessária, porque as ACLs são verificadas
+# duas vezes: primeira vez por meias e segundo por proxy HTTP.
 
-allow * * * 21,2121
-parent 1000 ftp 0.0.0.0 0
-allow * * * 21,2121
-#redirect ports 21 and 2121 to local 
+permitir * * * 21,2121
+pai 1000 ftp 0.0.0.0 0
+permitir * * * 21,2121
+#redirect portas 21 e 2121 para local
 #ftp proxy
 
 
-allow *
-#allow rest of connections directly
+permitir *
+#allow rest of connections diretamente
 
-socks
-#now let socks server to start
-</pre>
+meias
+#now deixa o servidor de meias para começar
+</ pre>
 
-<p><i>Q: How it affects different ACL rules?</i></p>
-A: After local redirections rules are applied again to protocol-level request. Redirection rule itself is skipped. It makes it possible to redirect request again on the external proxy depending on request itself.
+<p> <i> P: Como isso afeta as diferentes regras da ACL? </ i> </ p>
+R: Depois que as regras de redirecionamento locais são aplicadas novamente à solicitação em nível de protocolo. A regra de redirecionamento é ignorada. Isso torna possível redirecionar a solicitação novamente no proxy externo, dependendo da própria solicitação.
 <pre>
+<<<<<<< HEAD
 allow * * * 80,8080-8088
 parent 1000 http 0.0.0.0 0
 #redirect http traffic to internal proxy
@@ -140,28 +133,48 @@ allow *
 A: Yes, use 'proxy', 'connect+', 'socks4+' or 'socks5+' as parent proxy type.
 3proxy itself requires name resolutions for ACL checks, so, if it's impossible
 to resolve names from 3proxy host, use
+=======
+permitir * * * 80,8080-8088
+pai 1000 http 0.0.0.0 0
+#redirect http tráfego para proxy interno
+
+permitir * * $ c: \ 3proxy \ local.nets 80,8080-8088
+#permite acesso direto a redes locais.nets
+permitir * * * 80,8080-8088
+pai 1000 http proxy.3proxy.ru 3128
+# use proxy de cache pai para o resto das redes
+
+permitir *
+#permite conexões diretas para o resto das meias
+#solicitações de
+</ pre>
+
+<h3> Posso ...? </ h3>
+
+<p> <i> P: É possível resolver nomes através de proxy pai? </ i> </ p>
+R: Sim, use 'proxy', 'connect +', 'socks4 +' ou 'socks5 +' como tipo de proxy pai.
+3proxy em si requer resoluções de nomes para verificações de ACL, portanto, se for impossível
+para resolver nomes do host 3proxy, use
+>>>>>>> origin/master
 <pre>
 fakeresolve
-</pre>
-command. Fakeresolve resolves any name to 127.0.0.2.
+</ pre>
+comando. O Fakeresolve resolve qualquer nome para 127.0.0.2.
 
 
-<p><i>Q: Can I use 3proxy as FTP proxy?</i></p>
-A: There are two kinds of FTP proxy supported: FTP over HTTP support (known as FTP proxy inside Internet Explorer, Mozilla and another browsers) and real FTP proxy (usable in Far and different FTP clients). Both are supported in 3proxy: first one as a part of HTTP 'proxy' and second one as 'ftppr'.
+<p> <i> P: Posso usar o 3proxy como proxy FTP? </ i> </ p>
+R: Existem dois tipos de proxy FTP suportados: suporte FTP sobre HTTP (conhecido como proxy FTP dentro do Internet Explorer, Mozilla e outros navegadores) e proxy FTP real (utilizável em clientes FTP distantes e diferentes). Ambos são suportados no 3proxy: primeiro um como parte do 'proxy' HTTP e o segundo como 'ftppr'.
 
-<p><i>Q: Can I bind any 3proxy service to non-default port?</i></p>
+<p> <i> P: Posso vincular qualquer serviço 3proxy a uma porta não padrão? </ i> </ p>
 A: proxy -p8080
 
-<h3>Why so ...?</h3>
+<h3> Por que então ...? </ h3>
 
-<p><i>Q: Why traffic accounting is incomplete? It differs for what my provider (or another accounting application) shows to me?</i></p>
-A: 3proxy accounts protocol level traffic. Provider counts channel or IP-level traffic with network and transport headers. In additions, 3proxy doesn't counts DNS resolutions, pings, floods, scans, etc. It makes approx. 10% of difference. That's why you should have 15% reserve if you use 3proxy to limit your traffic. If difference with your provider is significantly above 10% you should look for traffic avoiding proxy server, for example connections through NAT, traffic originated from the host with proxy installed, traffic from server applications, etc.
+<p> <i> P: Por que a contabilidade de tráfego está incompleta? É diferente para o que meu provedor (ou outro aplicativo de contabilidade) mostra para mim? </ I> </ p>
+A: 3proxy contabiliza o tráfego em nível de protocolo. O provedor conta o canal ou o tráfego em nível de IP com cabeçalhos de rede e transporte. Além disso, o 3proxy não conta com resoluções, pings, floods, scans, etc. do DNS. 10% de diferença. É por isso que você deve ter 15% de reserva se usar o 3proxy para limitar seu tráfego. Se a diferença com o seu provedor estiver significativamente acima de 10%, você deve procurar tráfego evitando o servidor proxy, por exemplo, conexões através de NAT, tráfego originado do host com proxy instalado, tráfego de aplicativos de servidor, etc.
 
-<p><i>Q: Why configuration is so difficult and non-intuitive?</i></p>
-A: Configuration format is created in a way it's easy to parse and matches to internal 3proxy structures. In addition, there are some older things left for compatibility to be cleaned in 3proxy release. And last, I think it's easy and intuitive.
+<p> <i> P: Por que a configuração é tão difícil e não intuitiva? </ i> </ p>
+R: O formato de configuração é criado de uma maneira que é fácil de analisar e corresponde às estruturas internas do 3proxy. Além disso, há algumas coisas mais antigas para que a compatibilidade seja limpa na versão 3proxy. E por fim, acho que é fácil e intuitivo.
 
-<p><i>Q: Why the code is so difficult and non-intuitive?</i></p>
-A: First, I'm not programmer. Second, 3proxy was 'proof of concept' in reply for some conference post. Request was to write proxy server in 100 lines of code. First version of 3proxy had less, with HTTP and SOCKS support and portmappers. Third, there are peoples who want to use 3proxy code in trojans. I don't want to help them.  Fourth, the aim is to support different platforms. It's well known - the worse code is, the better it compiles.
-
-<p><i>Q: Why do you use insecure strcpy, sprintf, etc?</i></p>
-A: Why not? I try to use insecure function in secure manner. You're welcome to look for vulnerabilities.
+<p> <i> P: Por que o código é tão difícil e não intuitivo? </ i> </ p>
+A: Primeiro, não sou programador. Em segundo lugar, o 3proxy foi 'prova de conceito' em resposta a algum post da conferência. A solicitação foi para escrever o servidor proxy em 100 linhas de código. A primeira versão do 3proxy tinha menos, com HTTP e
