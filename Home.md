@@ -7,6 +7,7 @@
 <a href="How-To-(русский)">How To (Русский)</a><br />
 <a href="faq">FAQ (English)</a><br />
 <a href="FAQ (русский)">FAQ (Русский)</a>
+<a href="High Load">Recommendations for high load</a><br />
 <h4>3proxy plugins:</h4>
 	<ul>
 		<li><a href="SSLPlugin">3proxy SSL plugin</a>
