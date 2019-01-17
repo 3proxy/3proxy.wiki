@@ -14,22 +14,21 @@
 		</li>
 		<li><a href="PCREPlugin">3proxy Perl Compatible Regular Expressions (PCRE) plugin</a>
 		This filtering plugin can be used to create matching and replace
-			rules with regular expressions for client's request, client and
+			rules with regular expressions for client request, client and
 			servers header and client and server data.
-		
 		</li>
-	</ul>
 		<li><a href="WindowsAuthentication">Windows authentication plugin</a> (Windows only)
 			Performs user authentication using Windows system API.
 			Allows to specify Windows group to allow to use 3proxy.
 		</li>
 		<li><a href="TrafficPlugin">Traffic correction plugin</a> (Windows only)
 			Attempts to correct 3proxy traffic to count network/link level
-			headers to conform provider's billing system.
+			headers to conform billing system.
 		</li>
 		<li><a href="StringsPlugin">Strings substitution plugin</a>
 			Allows to change replies of HTTP proxy server
 		</li>
+	</ul>
 <h3>Man pages:</h3>
 <br /><a href="3proxy">3proxy</a>
 <br /><a href="ftppr">ftppr</a>
