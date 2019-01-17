@@ -507,7 +507,9 @@ FTP_DATA FTP data connection. Note: FTP_DATA requires access
 to dynamic non-ptivileged (1024-65535) ports on remote side.
 <br>
 FTP matches any FTP/FTP Data request <br>
-ADMIN access to administration interface</p>
+ADMIN access to administration interface <br>
+Weeksdays are week days numbers or periods, 0 or 7 means
+Sunday, 1 is Monday, 1-5 means Monday through Friday.</p>
 
 <table width="100%" border="0" rules="none" frame="void"
        cellspacing="0" cellpadding="0">
@@ -517,9 +519,7 @@ ADMIN access to administration interface</p>
 <td width="7%">
 
 
-<p>Weeksdays are week days numbers or periods, 0 or 7 means
-Sunday, 1 is Monday, 1-5 means Monday through Friday.
-Timeperiodlists is a list of time periods in
+<p>Timeperiodlists is a list of time periods in
 HH:MM:SS-HH:MM:SS format. For example,
 00:00:00-08:00:00,17:00:00-24:00:00 lists non-working
 hours.</p> </td>
