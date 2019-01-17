@@ -11,32 +11,29 @@
 	<ul>
 
 		<li><A HREF="SSLPlugin">3proxy SSL plugin</A>
-		<font class="tiny">
 			This plugin can be used to decrypt and manupulate SSL/TLS traffic
-		</font>
 		</li>
 		<li><A HREF="PCREPlugin">3proxy Perl Compatible Regular Expressions (PCRE) plugin</A>
-		<font class="tiny">This filtering plugin can be used to create matching and replace
+		This filtering plugin can be used to create matching and replace
 			rules with regular expressions for client's request, client and
 			servers header and client and server data.
-		</font>
+		
 		</li>
 		<li><A HREF="WindowsAuthentication">Windows authentication plugin</A> (Windows only)
-		<font class="tiny">
+		
 			Performs user authentication using Windows system API.
 			Allows to specify Windows group to allow to use 3proxy.
-		</font>
+		
 		</li>
 		<li><A HREF="TrafficPlugin">Traffic correction plugin</A> (Windows only)
-		<font class="tiny">
+		
 			Attempts to correct 3proxy traffic to count network/link level
 			headers to conform provider's billing system.
-		</font>
+		
 		</li>
 		<li><A HREF="StringsPlugin">Strings substitution plugin</A>
-		<font class="tiny">
+		
 			Allows to change replies of HTTP proxy server
-		</font>
 		</li>
 	</ul>
 <h3>Man pages:</h3>
