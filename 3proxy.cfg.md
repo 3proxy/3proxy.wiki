@@ -35,7 +35,7 @@
 
 
 <p style="margin-left:11%; margin-top: 1em"><b>3proxy.cfg</b>
-&minus; 3proxy configuration file</p>
+3proxy configuration file</p>
 
 <h2>DESCRIPTION
 <a name="DESCRIPTION"></a>
@@ -51,8 +51,7 @@ commands is important. Configuration file as actually a
 script for 3proxy executable. Each line of the file is
 treated as a blank (space or tab) separated command line.
 Additional space characters are ignored. Think about 3proxy
-as &quot;application level router&quot; with console
-interface.</p>
+as</p>
 
 <p style="margin-left:11%; margin-top: 1em">Comments: <br>
 Any string beginning with space character or &acute;#&acute;
@@ -60,12 +59,9 @@ character is comment. It&acute;s ignored. &lt;LF&gt;s are
 ignored. &lt;CR&gt; is end of command.</p>
 
 <p style="margin-left:11%; margin-top: 1em">Quotation: <br>
-Quotation character is &quot; (double quote). Quotation must
-be used to quote spaces or another special characters. To
-use quotation character inside quotation character must be
-dubbed (BASIC convention). For example to use HELLO
-&quot;WORLD&quot; as an argument you should use it as
-&quot;HELLO &quot;&quot;WORLD&quot;&quot;&quot;. Good
+Quotation character is spaces or another special characters.
+To use quotation character inside quotation character must
+be dubbed (BASIC convention). For example to use HELLO Good
 practice is to quote any argument you use.</p>
 
 <p style="margin-left:11%; margin-top: 1em">File inclusion:
@@ -73,8 +69,7 @@ practice is to quote any argument you use.</p>
 You can include file by using $FILENAME macro (replace
 FILENAME with a path to file, for example
 $/usr/local/etc/3proxy/conf.incl or <br>
-$&quot;c:\Program Files\3proxy\include.cfg&quot; Quotation
-is required in last example because path contains space
+$ required in last example because path contains space
 character. For included file &lt;CR&gt; (end of line
 characters) is treated as space character (arguments
 delimiter instead of end of command delimiter). Thus,
@@ -98,39 +93,36 @@ tcppm</b> [options] &lt;SRCPORT&gt; &lt;DSTADDR&gt;
 udppm</b> [options] &lt;SRCPORT&gt; &lt;DSTADDR&gt;
 &lt;DSTPORT&gt; <br>
 Descriptions: <b><br>
-proxy</b> &minus; HTTP/HTTPS proxy (default port 3128)
-<b><br>
-socks</b> &minus; SOCKS 4/4.5/5 proxy (default port 1080)
-<b><br>
-pop3p</b> &minus; POP3 proxy (default port 110) <b><br>
-ftppr</b> &minus; FTP proxy (default port 21) <b><br>
-admin</b> &minus; Web interface (default port 80) <b><br>
-dnspr</b> &minus; caching DNS proxy (default port 53)
-<b><br>
-tcppm</b> &minus; TCP portmapper <b><br>
-udppm</b> &minus; UDP portmapper</p>
+proxy</b> HTTP/HTTPS proxy (default port 3128) <b><br>
+socks</b> SOCKS 4/4.5/5 proxy (default port 1080) <b><br>
+pop3p</b> POP3 proxy (default port 110) <b><br>
+ftppr</b> FTP proxy (default port 21) <b><br>
+admin</b> Web interface (default port 80) <b><br>
+dnspr</b> caching DNS proxy (default port 53) <b><br>
+tcppm</b> TCP portmapper <b><br>
+udppm</b> UDP portmapper</p>
 
 <p style="margin-left:11%; margin-top: 1em">Options:
 <b><br>
 -pNUMBER</b> change default server port to NUMBER <b><br>
 -n</b> disable NTLM authentication (required if passwords
-are stored in Unix crypt format. <b><br>
+are stored in Unix crypt format). <b><br>
 -n1</b> enable NTLMv1 authentication. <b><br>
--s</b> (for admin) - secure, allow only secure operations
-(currently only traffic counters view without ability to
-reset). <br>
-(for dnspr) - simple, do not use &rsquo;resolver&rsquo; and
-3proxy cache, always use external DNS server. <br>
-(for udppm) - singlepacket, expect only one packet from both
+-s</b> <br>
+(for admin) secure, allow only secure operations, currently
+only traffic counters view without ability to reset. <br>
+(for dnspr) simple, do not use resolver and 3proxy cache,
+always use external DNS server. <br>
+(for udppm) singlepacket, expect only one packet from both
 client and server <b><br>
 -u</b> Never ask for username/password <b><br>
--u2</b> (socks) require username/password in authentication
-methods <b><br>
--a</b> (for proxy) - anonymous proxy (no information about
+-u2</b> (for socks) require username/password in
+authentication methods <b><br>
+-a</b> (for proxy) anonymous proxy (no information about
 client reported) <b><br>
--a1</b> (for proxy) - anonymous proxy (random client
+-a1</b> (for proxy) anonymous proxy (random client
 information reported) <b><br>
--a2</b> (for proxy) - generate Via: and X-Forwared-For:
+-a2</b> (for proxy) generate Via: and X-Forwared-For:
 instead of Forwarded: <b><br>
 -6</b> Only resolve IPv6 addresses. IPv4 addresses are
 packed in IPv6 in IPV6_V6ONLY compatible way. <b><br>
@@ -204,10 +196,10 @@ save configuration.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>writable</b>
 <br>
 ReOpens configuration file for write access via Web
-interface, and re-reads it. Usually should be first command
-on config file but in combination with &quot;config&quot; it
-can be used anywhere to open alternate config file. Think
-twice before using it.</p>
+interface, and rereads it. Usually should be first command
+on config file but in combination with config it can be used
+anywhere to open alternate config file. Think twice before
+using it.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>end</b> <br>
 End of configuration</p>
@@ -215,26 +207,21 @@ End of configuration</p>
 <p style="margin-left:11%; margin-top: 1em"><b>log</b>
 [[@|&amp;]logfile] [&lt;LOGTYPE&gt;] <br>
 sets logfile for all gateways <br>
-@ - (for Unix) use syslog, filename is used as ident name
-<br>
-&amp; - use ODBC, filename consists of comma-delimited
+@ (for Unix) use syslog, filename is used as ident name <br>
+&amp; use ODBC, filename consists of comma-delimited
 datasource,username,password (username and password are
 optional) <br>
 LOGTYPE is one of: <br>
-M - Monthly <br>
-W - Weekly (starting from Sunday) <br>
-D - Daily <br>
-H - Hourly <br>
+M Monthly <br>
+W Weekly (starting from Sunday) <br>
+D Daily <br>
+H Hourly <br>
 if logfile is not specified logging goes to stdout. You can
 specify individual logging options for gateway by using -l
 option in gateway configuration. <br>
-&quot;log&quot; command supports same format specifications
-for filename template as &quot;logformat&quot; (if filename
-contains &rsquo;%&rsquo; sign it&rsquo;s believed to be
-template). As with &quot;logformat&quot; filename must begin
-with &rsquo;L&rsquo; or &rsquo;G&rsquo; to specify Local or
-Grinwitch time zone for all time-based format
-specificators.</p>
+log command supports same format specifications for filename
+template as As with Grinwitch time zone for all time-based
+format specificators.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>rotate</b>
 &lt;n&gt; <br>
@@ -248,55 +235,52 @@ Format for log record. First symbol in format must be L
 preceeded with -XXX+Y where XXX is list of characters to be
 filtered in user input (any non-printable characters are
 filtered too in this case) and Y is replacement character.
-For example, &quot;-,%+ L&quot; in the beginning of
-logformat means comma and percent are replaced with space
-and all time based elemnts are in local time zone. <br>
+For example, the beginning of logformat means comma and
+percent are replaced with space and all time based elemnts
+are in local time zone. <br>
 You can use:</p>
 
-<p style="margin-left:11%; margin-top: 1em">%y - Year in 2
+<p style="margin-left:11%; margin-top: 1em">%y Year in 2
 digit format <br>
-%Y - Year in 4 digit format <br>
-%m - Month number <br>
-%o - Month abbriviature <br>
-%d - Day <br>
-%H - Hour <br>
-%M - Minute <br>
-%S - Second <br>
-%t - Timstamp (in seconds since 01-Jan-1970) <br>
-%. - milliseconds <br>
-%z - timeZone (from Grinvitch) <br>
-%D - request duration (in milliseconds) <br>
-%b - average send rate per request (in Bytes per second)
+%Y Year in 4 digit format <br>
+%m Month number <br>
+%o Month abbriviature <br>
+%d Day <br>
+%H Hour <br>
+%M Minute <br>
+%S Second <br>
+%t Timstamp (in seconds since 01-Jan-1970) <br>
+%. milliseconds <br>
+%z timeZone (from Grinvitch) <br>
+%D request duration (in milliseconds) <br>
+%b average send rate per request (in Bytes per second) this
+speed is typically below connection speed shown by download
+manager. <br>
+%B average receive rate per request (in Bytes per second)
 this speed is typically below connection speed shown by
 download manager. <br>
-%B - average receive rate per request (in Bytes per second)
-this speed is typically below connection speed shown by
-download manager. <br>
-%U - Username <br>
-%N - service Name <br>
-%p - service Port <br>
-%E - Error code <br>
-%C - Client IP <br>
-%c - Client port <br>
-%R - Remote IP <br>
-%r - Remote port <br>
-%i - Internal IP used to accept client connection <br>
-%e - External IP used to establish connection <br>
-%Q - Requested IP <br>
-%q - Requested port <br>
-%n - requested hostname <br>
-%I - bytes In <br>
-%O - bytes Out <br>
-%h - Hops (redirections) count <br>
-%T - service specific Text <br>
-%N1-N2T - (N1 and N2 are positive numbers) - log only fields
+%U Username <br>
+%N service Name <br>
+%p service Port <br>
+%E Error code <br>
+%C Client IP <br>
+%c Client port <br>
+%R Remote IP <br>
+%r Remote port <br>
+%i Internal IP used to accept client connection <br>
+%e External IP used to establish connection <br>
+%Q Requested IP <br>
+%q Requested port <br>
+%n requested hostname <br>
+%I bytes In <br>
+%O bytes Out <br>
+%h Hops (redirections) count <br>
+%T service specific Text <br>
+%N1-N2T (N1 and N2 are positive numbers) log only fields
 from N1 thorugh N2 of service specific text <br>
-in case of ODBC logging logformat specifies SQL statement,
-for exmample: <br>
-logformat &quot;-&rsquo;+_Linsert into log (l_date, l_user,
-l_service, l_in, l_out, l_descr) values (&rsquo;%d-%m-%Y
-%H:%M:%S&rsquo;, &rsquo;%U&rsquo;, &rsquo;%N&rsquo;, %I, %O,
-&rsquo;%T&rsquo;)&quot;</p>
+in the case of ODBC logging logformat specifies SQL
+statement, for exmample: <br>
+logformat</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>logdump</b>
 &lt;in_traffic_limit&gt; &lt;out_traffic_limit&gt; <br>
@@ -322,28 +306,28 @@ and %F as filename.</p>
 &lt;CONNECT&gt; &lt;CONNECTBACK&gt; <br>
 Sets timeout values, defaults 1, 5, 30, 60, 180, 1800, 15,
 60, 15, 5. <br>
-BYTE_SHORT - short timeout for single byte, is usually used
+BYTE_SHORT short timeout for single byte, is usually used
 for receiving single byte from stream. <br>
-BYTE_LONG - long timeout for single byte, is usually used
-for receiving first byte in frame (for example first byte in
+BYTE_LONG long timeout for single byte, is usually used for
+receiving first byte in frame (for example first byte in
 socks request). <br>
-STRING_SHORT - short timeout, for character string within
+STRING_SHORT short timeout, for character string within
 stream (for example to wait between 2 HTTP headers) <br>
-STRING_LONG - long timeout, for first string in stream (for
+STRING_LONG long timeout, for first string in stream (for
 example to wait for HTTP request). <br>
-CONNECTION_SHORT - inactivity timeout for short connections
+CONNECTION_SHORT inactivity timeout for short connections
 (HTTP, POP3, etc). <br>
-CONNECTION_LONG - inactivity timeout for long connection
+CONNECTION_LONG inactivity timeout for long connection
 (SOCKS, portmappers, etc). <br>
-DNS - timeout for DNS request before requesting next server
+DNS timeout for DNS request before requesting next server
 <br>
-CHAIN - timeout for reading data from chained connection</p>
+CHAIN timeout for reading data from chained connection</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nserver</b>
 &lt;ipaddr&gt;[:port][/tcp] <br>
 Nameserver to use for name resolutions. If none specified or
 name server fails system routines for name resolution will
-be used. It&rsquo;s better to specify nserver because
+be used. It&acute;s better to specify nserver because
 gethostbyname() may be thread unsafe. Optional port number
 may be specified. If optional /tcp is added to IP address,
 name resolution will be performed over TCP.</p>
@@ -371,7 +355,7 @@ connect+ or socks5+.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>dialer</b>
 &lt;progname&gt; <br>
-Execute progname if external name can&rsquo;t be resolved.
+Execute progname if external name can&acute;t be resolved.
 Hint: if you use nscache, dialer may not work, because names
 will be resolved through cache. In this case you can use
 something like http://dial.right.now/ from browser to set up
@@ -410,8 +394,8 @@ service.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>daemon</b>
 <br>
 Should be specified to close console. Do not use
-&rsquo;daemon&rsquo; with &rsquo;service&rsquo;. At least
-under FreeBSD &rsquo;daemon&rsquo; should preceed any proxy
+&acute;daemon&acute; with &acute;service&acute;. At least
+under FreeBSD &acute;daemon&acute; should preceed any proxy
 service and log commands to avoid sockets problem. Always
 place it in the beginning of the configuration file.</p>
 
@@ -431,23 +415,23 @@ a username) <br>
 dnsname - authentication by DNS hostnname with authorization
 by ACLs. DNS hostname is resolved via PTR (reverse) record
 and validated (resolved name must resolve to same IP
-address). It&rsquo;s recommended to use authcache by ip for
+address). It&acute;s recommended to use authcache by ip for
 this authentication. NB: there is no any password check,
 name may be spoofed. <br>
 strong - username/password authentication required. It will
 work with SOCKSv5, FTP, POP3 and HTTP proxy. <br>
 cache - cached authentication, may be used with
-&rsquo;authcache&rsquo;. <br>
+&acute;authcache&acute;. <br>
 Plugins may add additional authentication types.</p>
 
-<p style="margin-left:11%; margin-top: 1em">It&rsquo;s
+<p style="margin-left:11%; margin-top: 1em">It&acute;s
 possible to use few authentication types in the same
 commands. E.g. <br>
 auth iponly strong <br>
-In this case &rsquo;strong&rsquo; authentication will be
+In this case &acute;strong&acute; authentication will be
 used only in case resource access can not be performed with
-&rsquo;iponly&rsquo; authentication, that is username is
-required in ACL. It&rsquo;s usefull to protect access to
+&acute;iponly&acute; authentication, that is username is
+required in ACL. It&acute;s usefull to protect access to
 some resources with password allowing passwordless access to
 another resources, or to use IP-based authentication for
 dedicated laptops and request username/password for shared
@@ -467,7 +451,7 @@ authentication. <br>
 user - same as above, but IP is not checked. <br>
 user,password - both username and password are checked
 against cached ones. <br>
-Use auth type &rsquo;cache&rsquo; for cached
+Use auth type &acute;cache&acute; for cached
 authentication</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>allow</b>
@@ -484,47 +468,46 @@ with authtype nbname username must be in uppercase). Source
 and target lists may contain IP addresses (W.X.Y.Z), ranges
 A.B.C.D - W.X.Y.Z (since 0.8) or CIDRs (W.X.Y.Z/L). Since
 0.6, targetlist may also contain host names, instead of
-addresses. It&rsquo;s possible to use wildmask in the
+addresses. It&acute;s possible to use wildmask in the
 begginning and in the the end of hostname, e.g. *badsite.com
 or *badcontent*. Hostname is only checked if hostname
 presents in request. Targetportlist may contain ports (X) or
-port ranges lists (X-Y). For any field * sign means
-&quot;ANY&quot; If access list is empty it&rsquo;s assumed
-to be <br>
+port ranges lists (X-Y). For any field * sign means ANY. If
+access list is empty it&acute;s assumed to be <br>
 allow * <br>
 If access list is not empty last item in access list is
 assumed to be <br>
 deny * <br>
-You may want explicitly add &quot;deny *&quot; to the end of
-access list to prevent HTTP proxy from requesting
-user&rsquo;s password. Access lists are checked after user
-have requested any resource. If you want 3proxy to reject
-connections from specific addresses immediately without any
-conditions you should either bind proxy to appropriate
-interface only or to use ip filters.</p>
+You may want explicitly add deny * to the end of access list
+to prevent HTTP proxy from requesting user&acute;s password.
+Access lists are checked after user have requested any
+resource. If you want 3proxy to reject connections from
+specific addresses immediately without any conditions you
+should either bind proxy to appropriate interface only or to
+use ip filters.</p>
 
 <p style="margin-left:11%; margin-top: 1em">Operation is
 one of: <br>
-CONNECT - establish outgoing TCP connection <br>
-BIND - bind TCP port for listening <br>
-UDPASSOC - make UDP association <br>
-ICMPASSOC - make ICMP association (for future use) <br>
-HTTP_GET - HTTP GET request <br>
-HTTP_PUT - HTTP PUT request <br>
-HTTP_POST - HTTP POST request <br>
-HTTP_HEAD - HTTP HEAD request <br>
-HTTP_CONNECT - HTTP CONNECT request <br>
-HTTP_OTHER - over HTTP request <br>
-HTTP - matches any HTTP request except HTTP_CONNECT <br>
-HTTPS - same as HTTP_CONNECT <br>
-FTP_GET - FTP get request <br>
-FTP_PUT - FTP put request <br>
-FTP_LIST - FTP list request <br>
-FTP_DATA - FTP data connection. Note: FTP_DATA requires
-access to dynamic non-ptivileged (1024-65535) ports on
-remote side. <br>
-FTP - matches any FTP/FTP Data request <br>
-ADMIN - access to administration interface</p>
+CONNECT establish outgoing TCP connection <br>
+BIND bind TCP port for listening <br>
+UDPASSOC make UDP association <br>
+ICMPASSOC make ICMP association (for future use) <br>
+HTTP_GET HTTP GET request <br>
+HTTP_PUT HTTP PUT request <br>
+HTTP_POST HTTP POST request <br>
+HTTP_HEAD HTTP HEAD request <br>
+HTTP_CONNECT HTTP CONNECT request <br>
+HTTP_OTHER over HTTP request <br>
+HTTP matches any HTTP request except HTTP_CONNECT <br>
+HTTPS same as HTTP_CONNECT <br>
+FTP_GET FTP get request <br>
+FTP_PUT FTP put request <br>
+FTP_LIST FTP list request <br>
+FTP_DATA FTP data connection. Note: FTP_DATA requires access
+to dynamic non-ptivileged (1024-65535) ports on remote side.
+<br>
+FTP matches any FTP/FTP Data request <br>
+ADMIN access to administration interface</p>
 
 <table width="100%" border="0" rules="none" frame="void"
        cellspacing="0" cellpadding="0">
@@ -547,8 +530,7 @@ hours.</p> </td>
 <p style="margin-left:11%;"><b>parent</b> &lt;weight&gt;
 &lt;type&gt; &lt;ip&gt; &lt;port&gt; &lt;username&gt;
 &lt;password&gt; <br>
-this command must follow &quot;allow&quot; rule. It extends
-last allow rule to build proxy chain. Proxies may be
+this command must follow build proxy chain. Proxies may be
 grouped. Proxy inside the group is selected randomly. If few
 groups are specified one proxy is randomly picked from each
 group and chain of proxies is created (that is second proxy
@@ -574,41 +556,39 @@ connections.</p>
 
 <p style="margin-left:11%; margin-top: 1em">type is one of:
 <br>
-tcp - simply redirect connection. TCP is always last in
-chain. <br>
-http - redirect to HTTP proxy. HTTP is always last chain.
+tcp simply redirect connection. TCP is always last in chain.
 <br>
-pop3 - redirect to POP3 proxy (only local redirection is
+http redirect to HTTP proxy. HTTP is always last chain. <br>
+pop3 redirect to POP3 proxy (only local redirection is
 supported, can not be used for chaining) <br>
-ftp - redirect to FTP proxy (only local redirection is
+ftp redirect to FTP proxy (only local redirection is
 supported, can not be used for chaining) <br>
-connect - parent is HTTP CONNECT method proxy <br>
-connect+ - parent is HTTP CONNECT proxy with name resolution
+connect parent is HTTP CONNECT method proxy <br>
+connect+ parent is HTTP CONNECT proxy with name resolution
 <br>
-socks4 - parent is SOCKSv4 proxy <br>
-socks4+ - parent is SOCKSv4 proxy with name resolution
+socks4 parent is SOCKSv4 proxy <br>
+socks4+ parent is SOCKSv4 proxy with name resolution
 (SOCKSv4a) <br>
-socks5 - parent is SOCKSv5 proxy <br>
-socks5+ - parent is SOCKSv5 proxy with name resolution <br>
-socks4b - parent is SOCKS4b (broken SOCKSv4 implementation
+socks5 parent is SOCKSv5 proxy <br>
+socks5+ parent is SOCKSv5 proxy with name resolution <br>
+socks4b parent is SOCKS4b (broken SOCKSv4 implementation
 with shortened server reply. I never saw this kind ofservers
 byt they say there are). Normally you should not use this
 option. Do not mess this option with SOCKSv4a (socks4+).
 <br>
-socks5b - parent is SOCKS5b (broken SOCKSv5 implementation
+socks5b parent is SOCKS5b (broken SOCKSv5 implementation
 with shortened server reply. I think you will never find it
 useful). Never use this option unless you know exactly you
 need it. <br>
-admin - redirect request to local &rsquo;admin&rsquo;
-service (with -s parameter). <br>
-Use &quot;+&quot; proxy only with &quot;fakeresolve&quot;
-option</p>
+admin redirect request to local &acute;admin&acute; service
+(with -s parameter). <br>
+Use</p>
 
 <p style="margin-left:11%; margin-top: 1em">IP and port are
 ip addres and port of parent proxy server. If IP is zero, ip
 is taken from original request, only port is changed. If
-port is zero, it&rsquo;s taken from original request, only
-IP is changed. If both IP and port are zero - it&rsquo;s a
+port is zero, it&acute;s taken from original request, only
+IP is changed. If both IP and port are zero - it&acute;s a
 special case of local redirection, it works only with
 <b>socks</b> proxy. In case of local redirection request is
 redirected to different service, <b>ftp</b> locally
@@ -620,10 +600,11 @@ redirects to admin -s service.</p>
 local redirections is to have requested resource (URL or
 POP3 username) logged and protocol-specific filters to be
 applied. In case of local redirection ACLs are revied twice:
-first, by SOCKS proxy up to redirected (HTTP, FTP or POP3)
-after &rsquo;parent&rsquo; command. It means, additional
-&rsquo;allow&rsquo; command is required for redirected
-requests, for example: <br>
+first, by SOCKS proxy up to &acute;parent&acute; command and
+then with gateway service connection is redirected (HTTP,
+FTP or POP3) after &acute;parent&acute; command. It means,
+additional &acute;allow&acute; command is required for
+redirected requests, for example: <br>
 allow * * * 80 <br>
 parent 1000 http 0.0.0.0 0 <br>
 allow * * * 80 HTTP_GET,HTTP_POST <br>
@@ -635,7 +616,7 @@ parent 1000 http 1.2.3.4 0 <br>
 Changes external address for given connection to 1.2.3.4 (an
 equivalent to -e1.2.3.4) <br>
 Optional username and password are used to authenticate on
-parent proxy. Username of &rsquo;*&rsquo; means username
+parent proxy. Username of &acute;*&acute; means username
 must be supplied by user.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nolog</b>
@@ -659,8 +640,7 @@ If force is specified for service, configuration reload will
 require all current sessions of this service to be
 re-authenticated. If ACL is changed or user account is
 removed, old connections which do not match current are
-closed. <br>
-noforce allows to keep previously authenticated
+closed. noforce allows to keep previously authenticated
 connections.</p>
 
 
@@ -678,15 +658,15 @@ nobandlimout</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
 &lt;operationlist&gt; <br>
 bandlim sets bandwith limitation filter to &lt;rate&gt; bps
-(bits per second) (if you want to specife bytes per second -
-multiply your value to 8). bandlim rules act in a same
-manner as allow/deny rules except one thing: bandwidth
-limiting is applied to all services, not to some specific
-service. bandlimin and nobandlimin applies to incoming
-traffic bandlimout and nobandlimout applies to outgoing
-traffic If tou want to ratelimit your clients with
-ip&rsquo;s 192.168.10.16/30 (4 addresses) to 57600 bps you
-have to specify 4 rules like <br>
+(bits per second) If you want to specife bytes per second -
+multiply your value to 8. bandlim rules act in a same manner
+as allow/deny rules except one thing: bandwidth limiting is
+applied to all services, not to some specific service.
+bandlimin and nobandlimin applies to incoming traffic
+bandlimout and nobandlimout applies to outgoing traffic If
+tou want to ratelimit your clients with IPs 192.168.10.16/30
+(4 addresses) to 57600 bps you have to specify 4 rules like
+<br>
 bandlimin 57600 * 192.168.10.16 <br>
 bandlimin 57600 * 192.168.10.17 <br>
 bandlimin 57600 * 192.168.10.18 <br>
@@ -765,8 +745,7 @@ CL - password is cleartext <br>
 CR - password is crypt-style password <br>
 NT - password is NT password (in hex) <br>
 example: <br>
-users test1:CL:password1
-&quot;test2:CR:$1$lFDGlder$pLRb4cU2D7GAT58YQvY49.&quot; <br>
+users test1:CL:password1 <br>
 users test3:NT:BD7DFBF29A93F93C63CB84790DA00E63</p>
 
 <table width="100%" border="0" rules="none" frame="void"
@@ -827,21 +806,15 @@ username/groupname</p>
 <p style="margin-left:11%; margin-top: 1em"><b>stacksize</b>
 &lt;value_to_add_to_default_stack_size&gt; <br>
 Change default size for threads stack. May be required in
-some situation, <br>
-e.g. with non-default plugins, on on some platforms (some
-FreeBSD version <br>
-may require adjusting stack size due to invalid defined
-value in system <br>
-header files, this value is also oftent reqruied to be
-changed for ODBC and <br>
-PAM support on Linux. If you experience 3proxy <br>
-crash on request processing, try to set some positive value.
-You may start with <br>
-stacksize 65536 <br>
-and then find the minimal value for service to work. If you
-experience <br>
-memory shortage, you can try to experiment with negative
-values.</p>
+some situation, e.g. with non-default plugins, on on some
+platforms (some FreeBSD version may require adjusting stack
+size due to invalid defined value in system header files,
+this value is also oftent reqruied to be changed for ODBC
+and PAM support on Linux. If you experience 3proxy crash on
+request processing, try to set some positive value. You may
+start with stacksize 65536 and then find the minimal value
+for service to work. If you experience memory shortage, you
+can try to experiment with negative values.</p>
 
 <h2>PLUGINS
 <a name="PLUGINS"></a>
@@ -882,7 +855,7 @@ to <b>3proxy@3proxy.ru</b></p>
 <p style="margin-left:11%; margin-top: 1em">3proxy(8),
 proxy(8), ftppr(8), socks(8), pop3p(8), tcppm(8), udppm(8),
 syslogd(8), <br>
-http://3proxy.ru/</p>
+https://3proxy.org/</p>
 
 <h2>TRIVIA
 <a name="TRIVIA"></a>

@@ -34,8 +34,8 @@
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em"><b>socks</b>
-&minus; SOCKS 4/4.5/5 gateway service</p>
+<p style="margin-left:11%; margin-top: 1em"><b>socks</b> -
+SOCKS 4/4.5/5 gateway service</p>
 
 <h2>SYNOPSIS
 <a name="SYNOPSIS"></a>
@@ -210,7 +210,7 @@ to <b>3proxy@3proxy.ru</b></p>
 <p style="margin-left:11%; margin-top: 1em">3proxy(8),
 proxy(8), ftppr(8), pop3p(8), tcppm(8), udppm(8),
 syslogd(8), <br>
-http://3proxy.ru/</p>
+https://3proxy.org/</p>
 
 <h2>AUTHORS
 <a name="AUTHORS"></a>

@@ -36,9 +36,9 @@
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em"><b>3proxy</b>
-&minus; 3[APA3A] tiny proxy server, or trivial proxy server,
-or free proxy server</p>
+<p style="margin-left:11%; margin-top: 1em"><b>3proxy</b> -
+3[APA3A] tiny proxy server, or trivial proxy server, or free
+proxy server</p>
 
 <h2>SYNOPSIS
 <a name="SYNOPSIS"></a>
@@ -47,8 +47,8 @@ or free proxy server</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>3proxy</b>
 [<i>config_file</i>] <b><br>
-3proxy</b> [<i>&minus;&minus;install</i>] <b><br>
-3proxy</b> [<i>&minus;&minus;remove</i>]</p>
+3proxy</b> [<i>--install</i>] <b><br>
+3proxy</b> [<i>--remove</i>]</p>
 
 <h2>DESCRIPTION
 <a name="DESCRIPTION"></a>
@@ -207,7 +207,7 @@ to <b>3proxy@3proxy.ru</b></p>
 <p style="margin-left:11%; margin-top: 1em">3proxy.cfg(3),
 proxy(8), ftppr(8), socks(8), pop3p(8), tcppm(8), udppm(8),
 kill(1), syslogd(8), <br>
-http://3proxy.ru/</p>
+https://3proxy.org/</p>
 
 <h2>TRIVIA
 <a name="TRIVIA"></a>
