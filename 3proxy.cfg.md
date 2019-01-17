@@ -41,7 +41,8 @@ commands is important. Configuration file as actually a
 script for 3proxy executable. Each line of the file is
 treated as a blank (space or tab) separated command line.
 Additional space characters are ignored. Think about 3proxy
-as</p>
+as &quot;application level router&quot; with console
+interface.</p>
 
 <p style="margin-left:11%; margin-top: 1em">Comments: <br>
 Any string beginning with space character or &acute;#&acute;
@@ -49,9 +50,12 @@ character is comment. It&acute;s ignored. &lt;LF&gt;s are
 ignored. &lt;CR&gt; is end of command.</p>
 
 <p style="margin-left:11%; margin-top: 1em">Quotation: <br>
-Quotation character is spaces or another special characters.
-To use quotation character inside quotation character must
-be dubbed (BASIC convention). For example to use HELLO Good
+Quotation character is &quot; (double quote). Quotation must
+be used to quote spaces or another special characters. To
+use quotation character inside quotation character must be
+dubbed (BASIC convention). For example to use HELLO
+&quot;WORLD&quot; as an argument you should use it as
+&quot;HELLO &quot;&quot;WORLD&quot;&quot;&quot;. Good
 practice is to quote any argument you use.</p>
 
 <p style="margin-left:11%; margin-top: 1em">File inclusion:
@@ -59,7 +63,8 @@ practice is to quote any argument you use.</p>
 You can include file by using $FILENAME macro (replace
 FILENAME with a path to file, for example
 $/usr/local/etc/3proxy/conf.incl or <br>
-$ required in last example because path contains space
+$&quot;c:\\Program Files\3proxy\include.cfg&quot; Quotation
+is required in last example because path contains space
 character. For included file &lt;CR&gt; (end of line
 characters) is treated as space character (arguments
 delimiter instead of end of command delimiter). Thus,
@@ -210,8 +215,12 @@ if logfile is not specified logging goes to stdout. You can
 specify individual logging options for gateway by using -l
 option in gateway configuration. <br>
 log command supports same format specifications for filename
-template as As with Grinwitch time zone for all time-based
-format specificators.</p>
+template as &quot;logformat&quot; (if filename contains
+&acute;%&acute; sign it&acute;s believed to be template). As
+with &quot;logformat&quot; filename must begin with
+&acute;L&acute; or &acute;G&acute; to specify Local or
+Grinwitch time zone for all time-based format
+specificators.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>rotate</b>
 &lt;n&gt; <br>
@@ -225,9 +234,9 @@ Format for log record. First symbol in format must be L
 preceeded with -XXX+Y where XXX is list of characters to be
 filtered in user input (any non-printable characters are
 filtered too in this case) and Y is replacement character.
-For example, the beginning of logformat means comma and
-percent are replaced with space and all time based elemnts
-are in local time zone. <br>
+For example, &quot;-,%+ L&quot; in the beginning of
+logformat means comma and percent are replaced with space
+and all time based elemnts are in local time zone. <br>
 You can use:</p>
 
 <p style="margin-left:11%; margin-top: 1em">%y Year in 2
@@ -270,7 +279,10 @@ download manager. <br>
 from N1 thorugh N2 of service specific text <br>
 in the case of ODBC logging logformat specifies SQL
 statement, for exmample: <br>
-logformat</p>
+logformat &quot;-&acute;+_Linsert into log (l_date, l_user,
+l_service, l_in, l_out, l_descr) values (&acute;%d-%m-%Y
+%H:%M:%S&acute;, &acute;%U&acute;, &acute;%N&acute;, %I, %O,
+&acute;%T&acute;)&quot;</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>logdump</b>
 &lt;in_traffic_limit&gt; &lt;out_traffic_limit&gt; <br>
@@ -510,7 +522,8 @@ hours.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>parent</b>
 &lt;weight&gt; &lt;type&gt; &lt;ip&gt; &lt;port&gt;
 &lt;username&gt; &lt;password&gt; <br>
-this command must follow build proxy chain. Proxies may be
+this command must follow &quot;allow&quot; rule. It extends
+last allow rule to build proxy chain. Proxies may be
 grouped. Proxy inside the group is selected randomly. If few
 groups are specified one proxy is randomly picked from each
 group and chain of proxies is created (that is second proxy
@@ -562,7 +575,8 @@ useful). Never use this option unless you know exactly you
 need it. <br>
 admin redirect request to local &acute;admin&acute; service
 (with -s parameter). <br>
-Use</p>
+Use &quot;+&quot; proxy only with &quot;fakeresolve&quot;
+option</p>
 
 <p style="margin-left:11%; margin-top: 1em">IP and port are
 ip addres and port of parent proxy server. If IP is zero, ip
@@ -725,7 +739,8 @@ CL - password is cleartext <br>
 CR - password is crypt-style password <br>
 NT - password is NT password (in hex) <br>
 example: <br>
-users test1:CL:password1 <br>
+users test1:CL:password1
+&quot;test2:CR:$1$lFDGlder$pLRb4cU2D7GAT58YQvY49.&quot; <br>
 users test3:NT:BD7DFBF29A93F93C63CB84790DA00E63</p>
 
 <table width="100%" border="0" rules="none" frame="void"
