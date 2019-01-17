@@ -3,8 +3,6 @@
 <head>
 <meta name="generator" content="groff -Thtml, see www.gnu.org">
 <meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
-<meta name="Content-Style" content="text/css">
-<style type="text/css">
        p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
        pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
        table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
@@ -507,29 +505,19 @@ FTP_DATA FTP data connection. Note: FTP_DATA requires access
 to dynamic non-ptivileged (1024-65535) ports on remote side.
 <br>
 FTP matches any FTP/FTP Data request <br>
-ADMIN access to administration interface <br>
-Weeksdays are week days numbers or periods, 0 or 7 means
-Sunday, 1 is Monday, 1-5 means Monday through Friday.</p>
+ADMIN access to administration interface</p>
 
-<table width="100%" border="0" rules="none" frame="void"
-       cellspacing="0" cellpadding="0">
-<tr valign="top" align="left">
-<td width="11%"></td>
-<td width="-3%"></td>
-<td width="7%">
-
-
-<p>Timeperiodlists is a list of time periods in
+<p style="margin-left:11%; margin-top: 1em">Weeksdays are
+week days numbers or periods, 0 or 7 means Sunday, 1 is
+Monday, 1-5 means Monday through Friday. <br>
+Timeperiodlists is a list of time periods in
 HH:MM:SS-HH:MM:SS format. For example,
 00:00:00-08:00:00,17:00:00-24:00:00 lists non-working
-hours.</p> </td>
-<td width="85%">
-</td></tr>
-</table>
+hours.</p>
 
-<p style="margin-left:11%;"><b>parent</b> &lt;weight&gt;
-&lt;type&gt; &lt;ip&gt; &lt;port&gt; &lt;username&gt;
-&lt;password&gt; <br>
+<p style="margin-left:11%; margin-top: 1em"><b>parent</b>
+&lt;weight&gt; &lt;type&gt; &lt;ip&gt; &lt;port&gt;
+&lt;username&gt; &lt;password&gt; <br>
 this command must follow build proxy chain. Proxies may be
 grouped. Proxy inside the group is selected randomly. If few
 groups are specified one proxy is randomly picked from each
