@@ -1,7 +1,6 @@
 <!-- Creator     : groff version 1.22.3 -->
 <html>
 <head>
-<title>pop3p</title>
 
 </head>
 <body>

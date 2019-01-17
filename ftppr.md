@@ -1,7 +1,6 @@
 <!-- Creator     : groff version 1.22.3 -->
 <html>
 <head>
-<title>ftppr</title>
 
 </head>
 <body>

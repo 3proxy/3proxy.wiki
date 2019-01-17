@@ -1,7 +1,6 @@
 <!-- Creator     : groff version 1.22.3 -->
 <html>
 <head>
-<title>3proxy</title>
 
 </head>
 <body>

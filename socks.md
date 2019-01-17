@@ -1,7 +1,6 @@
 <!-- Creator     : groff version 1.22.3 -->
 <html>
 <head>
-<title>socks</title>
 
 </head>
 <body>
