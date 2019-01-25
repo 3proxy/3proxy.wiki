@@ -149,7 +149,9 @@ SO_KEEPALIVE, SO_DONTROUTE may be supported depending on OS.
 <b><br>
 -DiINTERFACE, -DeINTERFACE</b> bind internal interface /
 external inteface to given INTERFACE (e.g. eth0) if
-SO_BINDTODEVICE supported by system <br>
+SO_BINDTODEVICE supported by system. You may need to run as
+root or to have CAP_NET_RAW capability in order to bind to
+interface, depending on system. <br>
 Also, all options mentioned for <b>proxy</b>(8)
 <b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
 <b>udppm</b>(8) <b>ftppr</b>(8) <br>
