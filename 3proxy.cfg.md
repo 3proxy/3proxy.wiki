@@ -325,7 +325,8 @@ CONNECTION_LONG inactivity timeout for long connection
 (SOCKS, portmappers, etc). <br>
 DNS timeout for DNS request before requesting next server
 <br>
-CHAIN timeout for reading data from chained connection</p>
+CHAIN timeout for reading data from chained connection <br>
+default timeouts 1 5 30 60 180 1800 15 60 15 5</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nserver</b>
 &lt;ipaddr&gt;[:port][/tcp] <br>
