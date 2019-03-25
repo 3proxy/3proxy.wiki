@@ -553,15 +553,18 @@ connections.</p>
 <p style="margin-left:11%; margin-top: 1em">type is one of:
 <br>
 tcp simply redirect connection. TCP is always last in chain.
-<br>
-http redirect to HTTP proxy. HTTP is always last chain. <br>
+This type of proxy is a simple TCP redirection, it does not
+support parent authentication. <br>
+http redirect to HTTP proxy. HTTP is always last chain. It
+should only be used with http (proxy) service, if used with
+different service, it works as tcp redirection. <br>
 pop3 redirect to POP3 proxy (only local redirection is
-supported, can not be used for chaining) <br>
+supported, can only be used as a first hop in chaining) <br>
 ftp redirect to FTP proxy (only local redirection is
-supported, can not be used for chaining) <br>
+supported, can only be used as a first hop in chaining) <br>
 connect parent is HTTP CONNECT method proxy <br>
 connect+ parent is HTTP CONNECT proxy with name resolution
-<br>
+(hostname is used instead of IP if available) <br>
 socks4 parent is SOCKSv4 proxy <br>
 socks4+ parent is SOCKSv4 proxy with name resolution
 (SOCKSv4a) <br>
@@ -644,16 +647,20 @@ connections.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>bandlimin</b>
 &lt;rate&gt; &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <b><br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
 nobandlimin</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <b><br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
 bandlimout</b> &lt;rate&gt; &lt;userlist&gt;
 &lt;sourcelist&gt; &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <b><br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
 nobandlimout</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <br>
 bandlim sets bandwith limitation filter to &lt;rate&gt; bps
 (bits per second) If you want to specife bytes per second -
 multiply your value to 8. bandlim rules act in a same manner
@@ -680,10 +687,12 @@ before the rest of bandlim rules.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>connlim</b>
 &lt;rate&gt; &lt;period&gt; &lt;userlist&gt;
 &lt;sourcelist&gt; &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <b><br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
 noconnlim</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <br>
 connlim sets connections rate limit per time period for
 traffic pattern controlled by ACL. Period is in seconds. If
 period is 0, connlim limits a number of parallel
@@ -701,16 +710,20 @@ with nobanlimin, noconnlim adds an exception.</p>
 <b><br>
 countin</b> &lt;number&gt; &lt;type&gt; &lt;limit&gt;
 &lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt;
-&lt;targetportlist&gt; &lt;operationlist&gt; <b><br>
+&lt;targetportlist&gt; &lt;operationlist&gt;
+&lt;weekdayslist&gt; &lt;timeperiodslist&gt; <b><br>
 nocountin</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt; <b><br>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
 countout</b> &lt;number&gt; &lt;type&gt; &lt;limit&gt;
 &lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt;
-&lt;targetportlist&gt; &lt;operationlist&gt; <b><br>
+&lt;targetportlist&gt; &lt;operationlist&gt;
+&lt;weekdayslist&gt; &lt;timeperiodslist&gt; <b><br>
 nocountout</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
-&lt;operationlist&gt;</p>
+&lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt;</p>
 
 <p style="margin-left:11%; margin-top: 1em">counter,
 countin, nocountin, countout, noucountout commands are used
