@@ -151,7 +151,10 @@ SO_KEEPALIVE, SO_DONTROUTE may be supported depending on OS.
 external inteface to given INTERFACE (e.g. eth0) if
 SO_BINDTODEVICE supported by system. You may need to run as
 root or to have CAP_NET_RAW capability in order to bind to
-interface, depending on system. <br>
+interface, depending on system, so this option may require
+root privileges and can be incompatible with some
+configuraton commands like chroot and setuid (and daemon if
+setcap is used). <br>
 Also, all options mentioned for <b>proxy</b>(8)
 <b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
 <b>udppm</b>(8) <b>ftppr</b>(8) <br>
@@ -330,12 +333,10 @@ default timeouts 1 5 30 60 180 1800 15 60 15 5</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nserver</b>
 &lt;ipaddr&gt;[:port][/tcp] <br>
-Nameserver to use for name resolutions. If none specified or
-name server fails system routines for name resolution will
-be used. It&acute;s better to specify nserver because
-gethostbyname() may be thread unsafe. Optional port number
-may be specified. If optional /tcp is added to IP address,
-name resolution will be performed over TCP.</p>
+Nameserver to use for name resolutions. If none specified
+system routines for name resolution is used. Optional port
+number may be specified. If optional /tcp is added to IP
+address, name resolution is performed over TCP.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>nscache</b>
 &lt;cachesize&gt; <b>nscache6</b> &lt;cachesize&gt; <br>
