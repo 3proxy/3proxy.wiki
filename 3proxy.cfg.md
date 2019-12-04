@@ -457,6 +457,8 @@ authentication. <br>
 user - same as above, but IP is not checked. <br>
 user,password - both username and password are checked
 against cached ones. <br>
+limit - limit user to use only one ip, &acute;ip&acute; and
+&acute;user&acute; are required <br>
 Use auth type &acute;cache&acute; for cached
 authentication</p>
 
