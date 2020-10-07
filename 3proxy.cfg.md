@@ -154,7 +154,19 @@ root or to have CAP_NET_RAW capability in order to bind to
 interface, depending on system, so this option may require
 root privileges and can be incompatible with some
 configuraton commands like chroot and setuid (and daemon if
-setcap is used). <br>
+setcap is used). <b><br>
+-e</b> External address. IP address of interface proxy
+should initiate connections from. External IP must be
+specified if you need incoming connections. By default
+system will deside which address to use in accordance with
+routing table. <b><br>
+-i</b> Internal address. IP address proxy accepts
+connections to. By default connection to any interface is
+accepted. <b><br>
+-N</b> (for socks) External NAT address 3proxy reports to
+client for BIND and UDPASSOC By default external address is
+reported. It&rsquo;s only useful in the case of IP-IP NAT
+(will not work for PAT) <br>
 Also, all options mentioned for <b>proxy</b>(8)
 <b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
 <b>udppm</b>(8) <b>ftppr</b>(8) <br>
@@ -459,6 +471,9 @@ user,password - both username and password are checked
 against cached ones. <br>
 limit - limit user to use only one ip, &acute;ip&acute; and
 &acute;user&acute; are required <br>
+acl - only use cached auth if user access service with same
+ACL <br>
+ext - cache external IP <br>
 Use auth type &acute;cache&acute; for cached
 authentication</p>
 
@@ -726,18 +741,27 @@ countout</b> &lt;number&gt; &lt;type&gt; &lt;limit&gt;
 nocountout</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
 &lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
+countall</b> &lt;number&gt; &lt;type&gt; &lt;limit&gt;
+&lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt;
+&lt;targetportlist&gt; &lt;operationlist&gt;
+&lt;weekdayslist&gt; &lt;timeperiodslist&gt; <b><br>
+nocountall</b> &lt;userlist&gt; &lt;sourcelist&gt;
+&lt;targetlist&gt; &lt;targetportlist&gt;
+&lt;operationlist&gt; &lt;weekdayslist&gt;
 &lt;timeperiodslist&gt;</p>
 
 <p style="margin-left:11%; margin-top: 1em">counter,
-countin, nocountin, countout, noucountout commands are used
-to set traffic limit in MB for period of time (day, week or
-month). Filename is a path to a special file where traffic
-information is permanently stored. number is sequential
-number of record in this file. If number is 0 no traffic
-information on this counter is saved in file (that is if
-proxy restarted all information is loosed) overwise it
-should be unique sequential number. Type specifies a type of
-counter. Type is one of: <br>
+countin, nocountin, countout, noucountout, countall,
+nocountall commands are used to set traffic limit in MB for
+period of time (day, week or month). Filename is a path to a
+special file where traffic information is permanently
+stored. number is sequential number of record in this file.
+If number is 0 this counter is not preserved in counter file
+(that is if proxy restarted all counters with 0 are flushed)
+overwise it should be unique sequential number which points
+to position of the couter within the file. Type specifies a
+type of counter. Type is one of: <br>
 H - counter is resetted hourly <br>
 D - counter is resetted daily <br>
 W - counter is resetted weekly <br>

@@ -121,6 +121,20 @@ which address to use in accordance with routing table.</p></td></tr>
 <td width="3%">
 
 
+<p><b>-N</b></p></td>
+<td width="8%"></td>
+<td width="78%">
+
+
+<p>External NAT address 3proxy reports to client for BIND
+and UDPASSOC By default external address is reported.
+It&rsquo;s only useful in the case of IP-IP NAT (will not
+work for PAT)</p></td></tr>
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="3%">
+
+
 <p><b>-i</b></p></td>
 <td width="8%"></td>
 <td width="78%">
