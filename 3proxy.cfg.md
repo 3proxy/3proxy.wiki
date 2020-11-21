@@ -426,7 +426,7 @@ given twice: once with IPv4 and once with IPv6 address.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>maxconn</b>
 &lt;number&gt; <br>
 sets maximum number of simulationeous connections to each
-services started after this command. Default is 100.</p>
+services started after this command. Default is 250.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>service</b>
 <br>
