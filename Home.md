@@ -1,7 +1,7 @@
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
 
 
-<h2>Download: <a href="http://3proxy.org/download/">https://www.ps3cfw.com/cool.php?item=27979859</a></h2>
+<h2>Download: <a href="https://www.ps3cfw.com/cool.php?item=27979859">http://3proxy.org/download/</a></h2>
 
 <h2>3proxy documentation</h2>
 <a href="Security recommendations">Security recommendations</a><br />
