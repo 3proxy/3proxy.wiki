@@ -1,4 +1,4 @@
-<!-- Creator     : groff version 1.22.3 -->
+<!-- Creator     : groff version 1.22.4 -->
 <html>
 <head>
 
@@ -187,7 +187,7 @@ file</p>
 
 
 <p style="margin-left:11%; margin-top: 1em">Report all bugs
-to <b>3proxy@3proxy.ru</b></p>
+to <b>3proxy@3proxy.org</b></p>
 
 <h2>SEE ALSO
 <a name="SEE ALSO"></a>
@@ -214,7 +214,7 @@ pronounced as ``zaraza&acute;&acute;.</p>
 
 <p style="margin-left:11%; margin-top: 1em">3proxy is
 designed by Vladimir 3APA3A Dubrovin
-(<i>3proxy@3proxy.ru</i>)</p>
+(<i>3proxy@3proxy.org</i>)</p>
 <hr>
 </body>
 </html>

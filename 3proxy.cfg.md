@@ -1,4 +1,4 @@
-<!-- Creator     : groff version 1.22.3 -->
+<!-- Creator     : groff version 1.22.4 -->
 <html>
 <head>
 
@@ -90,7 +90,13 @@ udppm</b> [options] &lt;SRCPORT&gt; &lt;DSTADDR&gt;
 Descriptions: <b><br>
 proxy</b> HTTP/HTTPS proxy (default port 3128) <b><br>
 socks</b> SOCKS 4/4.5/5 proxy (default port 1080) <b><br>
+tlspr</b> SNI proxy (destination address is taken from TLS
+handshake), may be used to redirect any TLS-based traffic
+<b><br>
+auto</b> Proxy with protocol autoselection between proxy /
+socks / tlspr <b><br>
 pop3p</b> POP3 proxy (default port 110) <b><br>
+smtpp</b> SMTP proxy (default port 25) <b><br>
 ftppr</b> FTP proxy (default port 21) <b><br>
 admin</b> Web interface (default port 80) <b><br>
 dnspr</b> caching DNS proxy (default port 53) <b><br>
@@ -103,7 +109,11 @@ udppm</b> UDP portmapper</p>
 -n</b> disable NTLM authentication (required if passwords
 are stored in Unix crypt format). <b><br>
 -n1</b> enable NTLMv1 authentication. <b><br>
--s</b> <br>
+-g(GRACE_TRAFF,GRACE_NUM,GRACE_DELAY)</b> delay GRACE_DELAY
+milliseconds before polling if average polling size below
+GRACE_TRAFF bytes and GRACE_NUM read operations in single
+directions are detected within 1 second. Useful to minimize
+polling <b>-s</b> <br>
 (for admin) secure, allow only secure operations, currently
 only traffic counters view without ability to reset. <br>
 (for dnspr) simple, do not use resolver and 3proxy cache,
@@ -426,7 +436,17 @@ given twice: once with IPv4 and once with IPv6 address.</p>
 <p style="margin-left:11%; margin-top: 1em"><b>maxconn</b>
 &lt;number&gt; <br>
 sets maximum number of simulationeous connections to each
-services started after this command. Default is 250.</p>
+service started after this command on network level. Default
+is 100. <br>
+To limit clients, use connlim instead. maxconn will silently
+ignore new connections, while connlim will report back to
+the client that the connection limit has been reached.</p>
+
+<p style="margin-left:11%; margin-top: 1em"><b>backlog</b>
+<br>
+sets the listening socket backlog of new connections.
+Default is 1 + maxconn/8. Maximum value is capped by kernel
+tunable somaxconn.</p>
 
 <p style="margin-left:11%; margin-top: 1em"><b>service</b>
 <br>
@@ -917,7 +937,7 @@ Content-Length chaging. Default is 1MB (1048576).</p>
 
 
 <p style="margin-left:11%; margin-top: 1em">Report all bugs
-to <b>3proxy@3proxy.ru</b></p>
+to <b>3proxy@3proxy.org</b></p>
 
 <h2>SEE ALSO
 <a name="SEE ALSO"></a>
@@ -944,7 +964,7 @@ pronounced as ``zaraza&acute;&acute;.</p>
 
 <p style="margin-left:11%; margin-top: 1em">3proxy is
 designed by Vladimir 3APA3A Dubrovin
-(<i>3proxy@3proxy.ru</i>)</p>
+(<i>3proxy@3proxy.org</i>)</p>
 <hr>
 </body>
 </html>
