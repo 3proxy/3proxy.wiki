@@ -1,6 +1,3 @@
-
-<h2>Download: <a href="https://www.ps3cfw.com/cool.php?item=27979859">http://3proxy.org/download/</a></h2>
-
 <h2>3proxy documentation</h2>
 <a href="Security recommendations">Security recommendations</a><br />
 <a href="How-To-(incomplete)">How To (English, very incomplete)</a><br />
