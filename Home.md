@@ -37,6 +37,7 @@
 <br /><a href="socks">socks</a>
 <br /><a href="tcppm">tcppm</a>
 <br /><a href="udppm">udppm</a>
+<br /><a href="tlspr">tlspr</a>
 <br /><a href="3proxy.cfg">3proxy.cfg</a>
 
   <h4>3proxy unsupported 3rd parties addons/software:</h4>
