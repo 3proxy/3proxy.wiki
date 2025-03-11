@@ -3,7 +3,7 @@
 <a href="How-To-(incomplete)">How To (English, very incomplete)</a><br />
 <a href="How-To-(русский)">How To (Русский)</a><br />
 <a href="faq">FAQ (English)</a><br />
-<a href="FAQ (русский)">FAQ (Русский)</a>
+<a href="FAQ (русский)">FAQ (Русский)</a><br />
 <a href="High Load">Recommendations for high load</a><br />
 <h4>3proxy plugins:</h4>
 	<ul>
