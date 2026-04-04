@@ -526,6 +526,10 @@ authentication</p>
 deny</b> &lt;userlist&gt; &lt;sourcelist&gt;
 &lt;targetlist&gt; &lt;targetportlist&gt;
 &lt;operationlist&gt; &lt;weekdayslist&gt;
+&lt;timeperiodslist&gt; <b><br>
+redirect</b> &lt;ip&gt; &lt;port&gt; &lt;userlist&gt;
+&lt;sourcelist&gt; &lt;targetlist&gt; &lt;targetportlist&gt;
+&lt;operationlist&gt; &lt;weekdayslist&gt;
 &lt;timeperiodslist&gt; <br>
 Access control entries. All lists are comma-separated, no
 spaces are allowed. Usernames are case sensitive (if used
@@ -549,7 +553,12 @@ Access lists are checked after user have requested any
 resource. If you want 3proxy to reject connections from
 specific addresses immediately without any conditions you
 should either bind proxy to appropriate interface only or to
-use ip filters.</p>
+use ip filters. <b><br>
+redirect</b> is an alternative to <b>allow</b> with a
+built-in parent. It&acute;s equivalent to <b>allow</b>
+followed by <b>parent 1000 http &lt;ip&gt; &lt;port&gt;</b>
+It can be used for simple HTTP redirections without ACL
+logic.</p>
 
 <p style="margin-left:6%; margin-top: 1em">Operation is one
 of: <br>
