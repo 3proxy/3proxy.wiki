@@ -1,4 +1,4 @@
-<!-- Creator     : groff version 1.22.4 -->
+<!-- Creator     : groff version 1.24.1 -->
 <html>
 <head>
 
@@ -24,7 +24,7 @@
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em"><b>ftppr</b> -
+<p style="margin-left:6%; margin-top: 1em"><b>ftppr</b> -
 FTP proxy gateway service</p>
 
 <h2>SYNOPSIS
@@ -32,7 +32,7 @@ FTP proxy gateway service</p>
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em"><b>ftppr</b>
+<p style="margin-left:6%; margin-top: 1em"><b>ftppr</b>
 [<b>-d</b>] [<b>-l</b>[[<i>@</i>]<i>logfile</i>]]
 [<b>-p</b><i>port</i>] [<b>-i</b><i>internal_ip</i>]
 [<b>-e</b><i>external_ip</i>]
@@ -43,7 +43,7 @@ FTP proxy gateway service</p>
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em"><b>ftppr</b> is
+<p style="margin-left:6%; margin-top: 1em"><b>ftppr</b> is
 FTP gateway service to allow internal users to access
 external FTP servers.</p>
 
@@ -55,128 +55,131 @@ external FTP servers.</p>
 <table width="100%" border="0" rules="none" frame="void"
        cellspacing="0" cellpadding="0">
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
 <p style="margin-top: 1em"><b>-I</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<td width="6%"></td>
+<td width="85%">
 
 
 <p style="margin-top: 1em">Inetd mode. Standalone service
 only.</p> </td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-d</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-d</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Daemonise. Detach service from console and run in the
-background.</p> </td></tr>
+<p style="margin-top: 1em">Daemonize. Detach service from
+console and run in the background.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-t</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-t</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Be silenT. Do not log start/stop/accept error
-records.</p> </td></tr>
+<p style="margin-top: 1em">Be silenT. Do not log
+start/stop/accept error records.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-u</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-u</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Never look for username authentication.</p></td></tr>
+<p style="margin-top: 1em">Never look for username
+authentication.</p> </td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-e</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-e</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>External address. IP address of interface proxy should
-initiate connections from. By default system will deside
-which address to use in accordance with routing table.</p></td></tr>
+<p style="margin-top: 1em">External address. IP address of
+the interface the proxy should initiate connections from. By
+default, the system will decide which address to use in
+accordance with the routing table.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-i</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-i</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Internal address. IP address proxy accepts connections
-to. By default connection to any interface is accepted.
-It&acute;s usually unsafe.</p></td></tr>
+<p style="margin-top: 1em">Internal address. IP address the
+proxy accepts connections to. By default, connections to any
+interface are accepted. It&acute;s usually unsafe.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-h</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-h</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Default destination. It&rsquo;s used if targed address
-is not specified by user.</p></td></tr>
+<p style="margin-top: 1em">Default destination. It&rsquo;s
+used if the target address is not specified by the user.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-p</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-p</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Port. Port proxy listens for incoming connections.
-Default is 21.</p></td></tr>
+<p style="margin-top: 1em">Port. Port proxy listens for
+incoming connections. Default is 21.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-l</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-l</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Log. By default logging is to stdout. If <i>logfile</i>
-is specified logging is to file. Under Unix, if
-&acute;<i>@</i>&acute; preceeds <i>logfile</i>, syslog is
-used for logging.</p></td></tr>
+<p style="margin-top: 1em">Log. By default logging is to
+stdout. If <i>logfile</i> is specified logging is to file.
+Under Unix, if &acute;<i>@</i>&acute; precedes
+<i>logfile</i>, syslog is used for logging.</p></td></tr>
 <tr valign="top" align="left">
-<td width="11%"></td>
+<td width="6%"></td>
 <td width="3%">
 
 
-<p><b>-S</b></p></td>
-<td width="8%"></td>
-<td width="78%">
+<p style="margin-top: 1em"><b>-S</b></p></td>
+<td width="6%"></td>
+<td width="85%">
 
 
-<p>Increase or decrease stack size. You may want to try
-something like -S8192 if you experience 3proxy crashes.</p></td></tr>
+<p style="margin-top: 1em">Increase or decrease stack size.
+You may want to try something like -S8192 if you experience
+3proxy crashes.</p></td></tr>
 </table>
 
 <h2>CLIENTS
@@ -184,25 +187,26 @@ something like -S8192 if you experience 3proxy crashes.</p></td></tr>
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">You can use any
-FTP client, regardless of FTP proxy support. For client with
-FTP proxy support configure <i>internal_ip</i> and
-<i>port</i> in FTP proxy parameters. For clients without FTP
-proxy support use <i>internal_ip</i> and <i>port</i> as FTP
-server. Address of real FTP server must be configured as a
-part of FTP username. Format for username is
-<i>username</i><b>@</b><i>server</i>, where <i>server</i> is
-address of FTP server and <i>username</i> is user&acute;s
-login on this FTP server. Login itself may contain
-&acute;@&acute; sign. Only cleartext authentication is
-currently supported.</p>
+<p style="margin-left:6%; margin-top: 1em">You can use any
+FTP client, regardless of FTP proxy support. For a client
+with FTP proxy support, configure <i>internal_ip</i> and
+<i>port</i> in the FTP proxy parameters. For clients without
+FTP proxy support, use <i>internal_ip</i> and <i>port</i> as
+the FTP server. The address of the real FTP server must be
+configured as a part of the FTP username. The format for the
+username is <i>username</i><b>@</b><i>server</i>, where
+<i>server</i> is the address of the FTP server and
+<i>username</i> is the user&acute;s login on this FTP
+server. The login itself may contain an &acute;@&acute;
+sign. Only cleartext authentication is currently
+supported.</p>
 
 <h2>BUGS
 <a name="BUGS"></a>
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">Report all bugs
+<p style="margin-left:6%; margin-top: 1em">Report all bugs
 to <b>3proxy@3proxy.org</b></p>
 
 <h2>SEE ALSO
@@ -210,7 +214,7 @@ to <b>3proxy@3proxy.org</b></p>
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">3proxy(8),
+<p style="margin-left:6%; margin-top: 1em">3proxy(8),
 proxy(8), pop3p(8), socks(8), tcppm(8), udppm(8),
 syslogd(8), <br>
 https://3proxy.org/</p>
@@ -220,7 +224,7 @@ https://3proxy.org/</p>
 </h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">3proxy is
+<p style="margin-left:6%; margin-top: 1em">3proxy is
 designed by Vladimir 3APA3A Dubrovin
 (<i>3proxy@3proxy.org</i>)</p>
 <hr>
