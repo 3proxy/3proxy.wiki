@@ -80,6 +80,7 @@ start gateway services:</p>
 [options] <b><br>
 socks</b> [options] <b><br>
 pop3p</b> [options] <b><br>
+smtpp</b> [options] <b><br>
 ftppr</b> [options] <b><br>
 admin</b> [options] <b><br>
 dnspr</b> [options] <b><br>
@@ -233,10 +234,12 @@ datasource,username,password (username and password are
 optional) <br>
 radius - use RADIUS for logging <br>
 LOGTYPE is one of: <br>
-M Monthly <br>
-W Weekly (starting from Sunday) <br>
-D Daily <br>
+c Minutely <br>
 H Hourly <br>
+D Daily <br>
+W Weekly (starting from Sunday) <br>
+M Monthly <br>
+Y Annually <br>
 if logfile is not specified logging goes to stdout. You can
 specify individual logging options for gateway by using -l
 option in gateway configuration. <br>
@@ -318,6 +321,15 @@ without waiting for connection to finish. It may be useful
 to prevent information about long-lasting downloads on
 server shutdown.</p>
 
+
+<p style="margin-left:6%; margin-top: 1em"><b>delimchar</b>
+&lt;char&gt; <br>
+Sets the delimiter character used to separate username from
+hostname in proxy authentication strings (e.g. for FTP, POP3
+proxies). Default is &acute;@&acute;. For example, to use
+&acute;#&acute; instead: delimchar #. This allows usernames
+to contain the &acute;@&acute; character.</p>
+
 <p style="margin-left:6%; margin-top: 1em"><b>archiver</b>
 &lt;ext&gt; &lt;commandline&gt; <br>
 Archiver to use for log files. &lt;ext&gt; is file extension
@@ -349,6 +361,13 @@ DNS timeout for DNS request before requesting next server
 <br>
 CHAIN timeout for reading data from chained connection <br>
 default timeouts 1 5 30 60 180 1800 15 60 15 5</p>
+
+<p style="margin-left:6%; margin-top: 1em"><b>maxseg</b>
+&lt;value&gt; <br>
+Sets TCP maximum segment size (MSS) for outgoing
+connections. This can be used to work around path MTU
+discovery issues or to optimize traffic for specific network
+conditions.</p>
 
 <p style="margin-left:6%; margin-top: 1em"><b>radius</b>
 &lt;NAS_SECRET&gt;
@@ -382,6 +401,13 @@ Nameserver to use for name resolutions. If none specified
 system routines for name resolution is used. Optional port
 number may be specified. If optional /tcp is added to IP
 address, name resolution is performed over TCP.</p>
+
+
+<p style="margin-left:6%; margin-top: 1em"><b>authnserver</b>
+&lt;ipaddr&gt;[:port][/tcp] <br>
+Nameserver to use for DNS-based authentication (e.g. dnsname
+auth type). If not specified, nserver is used. The syntax is
+the same as for nserver.</p>
 
 <p style="margin-left:6%; margin-top: 1em"><b>nscache</b>
 &lt;cachesize&gt; <b>nscache6</b> &lt;cachesize&gt; <br>
@@ -553,12 +579,7 @@ Access lists are checked after user have requested any
 resource. If you want 3proxy to reject connections from
 specific addresses immediately without any conditions you
 should either bind proxy to appropriate interface only or to
-use ip filters. <b><br>
-redirect</b> is an alternative to <b>allow</b> with a
-built-in parent. It&acute;s equivalent to <b>allow</b>
-followed by <b>parent 1000 http &lt;ip&gt; &lt;port&gt;</b>
-It can be used for simple HTTP redirections without ACL
-logic.</p>
+use ip filters.</p>
 
 <p style="margin-left:6%; margin-top: 1em">Operation is one
 of: <br>
@@ -694,6 +715,12 @@ Changes the external address for a given connection to
 Optional username and password are used to authenticate on
 parent proxy. Username of &acute;*&acute; means username
 must be supplied by user.</p>
+
+
+<p style="margin-left:6%; margin-top: 1em"><b>parentretries</b>
+&lt;number&gt; <br>
+Number of retries to connect to parent proxy. Default is
+1.</p>
 
 <p style="margin-left:6%; margin-top: 1em"><b>nolog</b>
 &lt;n&gt; <br>
@@ -842,6 +869,7 @@ none (empty) - use system authentication <br>
 CL - password is cleartext <br>
 CR - password is crypt-style password <br>
 NT - password is NT password (in hex) <br>
+LM - password is LM password (in hex) <br>
 example: <br>
 users test1:CL:password1
 &quot;test2:CR:$1$lFDGlder$pLRb4cU2D7GAT58YQvY49.&quot; <br>
