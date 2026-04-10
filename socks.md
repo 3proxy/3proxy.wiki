@@ -5,7 +5,7 @@
 </head>
 <body>
 
-<h1 align="center">tlspr</h1>
+<h1 align="center">socks</h1>
 
 <a href="#NAME">NAME</a><br>
 <a href="#SYNOPSIS">SYNOPSIS</a><br>
@@ -24,20 +24,17 @@
 </h2>
 
 
-<p style="margin-left:6%; margin-top: 1em"><b>tlspr</b> -
-SNI proxy gateway service</p>
+<p style="margin-left:6%; margin-top: 1em"><b>socks</b> -
+SOCKS 4/4.5/5 gateway service</p>
 
 <h2>SYNOPSIS
 <a name="SYNOPSIS"></a>
 </h2>
 
 
-<p style="margin-left:6%; margin-top: 1em"><b>tlspr</b>
-[<b>-d</b>][<b>-a</b>] [<b>-l</b>[[<i>@</i>]<i>logfile</i>]]
-[<b>-p</b><i>listening_port</i>]
-[<b>-P</b><i>destination_port</i>]
-[<b>-c</b><i>tls_check_level</i>]
-[<b>-i</b><i>internal_ip</i>]
+<p style="margin-left:6%; margin-top: 1em"><b>socks</b>
+[<b>-d</b>] [<b>-l</b>[[<i>@</i>]<i>logfile</i>]]
+[<b>-p</b><i>port</i>] [<b>-i</b><i>internal_ip</i>]
 [<b>-e</b><i>external_ip</i>]</p>
 
 <h2>DESCRIPTION
@@ -45,11 +42,11 @@ SNI proxy gateway service</p>
 </h2>
 
 
-<p style="margin-left:6%; margin-top: 1em"><b>tlspr</b> is
-an SNI gateway service (destination host is taken from TLS
-handshake). The destination port must be specified via the
--P option (or it may be detected with the Transparent
-plugin).</p>
+<p style="margin-left:6%; margin-top: 1em"><b>socks</b> is
+SOCKS server. It supports SOCKSv4, SOCKSv4.5 (extension to
+v4 for server side name resolution) and SOCKSv5. SOCKSv5
+specification allows both outgoing and reverse TCP
+connections and UDP portmapping.</p>
 
 <h2>OPTIONS
 <a name="OPTIONS"></a>
@@ -117,9 +114,42 @@ authentication</p> </td></tr>
 
 
 <p style="margin-top: 1em">External address. IP address of
-the interface the proxy should initiate connections from. By
-default, the system will decide which address to use in
-accordance with the routing table.</p></td></tr>
+the interface the proxy should initiate connections from.
+External IP must be specified if you need incoming
+connections. By default, the system will decide which
+address to use in accordance with the routing table.</p></td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em"><b>-Ne</b></p></td>
+<td width="5%"></td>
+<td width="85%">
+
+
+<p style="margin-top: 1em">External NAT address 3proxy
+reports to client for CONNECT/BIND. This is external address
+of NAT between 3proxy and destination server. By default,
+the external address is reported. It&rsquo;s only useful in
+the case of IP-IP NAT and does not work with port
+translation.</p> </td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em"><b>-Ni</b></p></td>
+<td width="5%"></td>
+<td width="85%">
+
+
+<p style="margin-top: 1em">Internal NAT address 3proxy
+reports to client for UDPASSOC. This is external address of
+the NAT between 3proxy and the client, client uses to
+connect to 3proxy. By default, the internal address is
+reported. It&rsquo;s only useful in the case of IP-IP NAT
+and does not work with port translation.</p></td></tr>
 <tr valign="top" align="left">
 <td width="6%"></td>
 <td width="4%">
@@ -138,69 +168,13 @@ interface are accepted. It&acute;s usually unsafe.</p></td></tr>
 <td width="4%">
 
 
-<p style="margin-top: 1em"><b>-a</b></p></td>
-<td width="5%"></td>
-<td width="85%">
-
-
-<p style="margin-top: 1em">Anonymous. Hide information
-about client.</p></td></tr>
-<tr valign="top" align="left">
-<td width="6%"></td>
-<td width="4%">
-
-
-<p style="margin-top: 1em"><b>-a1</b></p></td>
-<td width="5%"></td>
-<td width="85%">
-
-
-<p style="margin-top: 1em">Anonymous. Show fake information
-about client.</p></td></tr>
-<tr valign="top" align="left">
-<td width="6%"></td>
-<td width="4%">
-
-
 <p style="margin-top: 1em"><b>-p</b></p></td>
 <td width="5%"></td>
 <td width="85%">
 
 
-<p style="margin-top: 1em">listening_port. Port proxy
-listens for incoming connections. Default is 1443.</p></td></tr>
-<tr valign="top" align="left">
-<td width="6%"></td>
-<td width="4%">
-
-
-<p style="margin-top: 1em"><b>-P</b></p></td>
-<td width="5%"></td>
-<td width="85%">
-
-
-<p style="margin-top: 1em">destination_port. Port to
-establish outgoing connections. Required unless the
-Transparent plugin is used, because the TLS handshake does
-not contain port information. Default is 443.</p></td></tr>
-<tr valign="top" align="left">
-<td width="6%"></td>
-<td width="4%">
-
-
-<p style="margin-top: 1em"><b>-c</b></p></td>
-<td width="5%"></td>
-<td width="85%">
-
-
-<p style="margin-top: 1em">TLS_CHECK_LEVEL. 0 (default) -
-allow non-TLS traffic to pass, 1 - require TLS, only check
-client HELLO packet, 2 - require TLS, check both client and
-server HELLO, 3 - require TLS, check that the server sends a
-certificate (not compatible with TLS 1.3), 4 - require
-mutual TLS, check that the server sends a certificate
-request and the client sends a certificate (not compatible
-with TLS 1.3)</p></td></tr>
+<p style="margin-top: 1em">Port. Port proxy listens for
+incoming connections. Default is 1080.</p></td></tr>
 <tr valign="top" align="left">
 <td width="6%"></td>
 <td width="4%">
@@ -213,7 +187,7 @@ with TLS 1.3)</p></td></tr>
 
 <p style="margin-top: 1em">Log. By default logging is to
 stdout. If <i>logfile</i> is specified logging is to file.
-Under Unix, if &acute;<i>@</i>&acute; precedes
+Under Unix, if &acute;<i>@</i>&acute; preceeds
 <i>logfile</i>, syslog is used for logging.</p></td></tr>
 <tr valign="top" align="left">
 <td width="6%"></td>
@@ -236,10 +210,14 @@ You may want to try something like -S8192 if you experience
 
 
 <p style="margin-left:6%; margin-top: 1em">You should use a
-client with TLS support or configure a router to redirect
-TLS traffic to the proxy (transparent proxy). Configure the
-client to connect to <i>internal_ip</i> and <i>port</i>. If
-you need to limit clients, use <b>3proxy</b>(8) instead.</p>
+client with SOCKS support or use some socksification support
+(for example <i>SocksCAP</i> or <i>FreeCAP</i>). Configure
+client to use <i>internal_ip</i> and <i>port</i>. SOCKS
+allows you to use almost any application protocol without
+limitation. This implementation also allows you to open
+privileged ports on the server (if socks has sufficient
+privileges). If you need to control access, use
+<b>3proxy</b>(8) instead.</p>
 
 <h2>BUGS
 <a name="BUGS"></a>
@@ -255,8 +233,8 @@ to <b>3proxy@3proxy.org</b></p>
 
 
 <p style="margin-left:6%; margin-top: 1em">3proxy(8),
-ftppr(8), proxy(8), socks(8), pop3p(8), smtpp(8), tcppm(8),
-udppm(8), syslogd(8), <br>
+proxy(8), ftppr(8), pop3p(8), tcppm(8), udppm(8),
+syslogd(8), <br>
 https://3proxy.org/</p>
 
 <h2>AUTHORS
