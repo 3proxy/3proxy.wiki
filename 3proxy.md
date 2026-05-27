@@ -15,7 +15,6 @@
 <a href="#FILES">FILES</a><br>
 <a href="#BUGS">BUGS</a><br>
 <a href="#SEE ALSO">SEE ALSO</a><br>
-<a href="#TRIVIA">TRIVIA</a><br>
 <a href="#AUTHORS">AUTHORS</a><br>
 
 <hr>
@@ -195,18 +194,10 @@ to <b>3proxy@3proxy.org</b></p>
 </h2>
 
 
-<p style="margin-left:6%; margin-top: 1em">3proxy.cfg(3),
+<p style="margin-left:6%; margin-top: 1em">3proxy.cfg(5),
 proxy(8), ftppr(8), socks(8), pop3p(8), tcppm(8), udppm(8),
 kill(1), syslogd(8), <br>
 https://3proxy.org/</p>
-
-<h2>TRIVIA
-<a name="TRIVIA"></a>
-</h2>
-
-
-<p style="margin-left:6%; margin-top: 1em">3APA3A is
-pronounced as ``zaraza&acute;&acute;.</p>
 
 <h2>AUTHORS
 <a name="AUTHORS"></a>
@@ -214,8 +205,7 @@ pronounced as ``zaraza&acute;&acute;.</p>
 
 
 <p style="margin-left:6%; margin-top: 1em">3proxy is
-designed by Vladimir 3APA3A Dubrovin
-(<i>3proxy@3proxy.org</i>)</p>
+designed by Vladimir Dubrovin &lt;vlad@3proxy.org&gt;</p>
 <hr>
 </body>
 </html>
