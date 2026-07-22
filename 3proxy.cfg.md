@@ -87,6 +87,7 @@ start gateway services:</p>
 [options] <b><br>
 socks</b> [options] <b><br>
 pop3p</b> [options] <b><br>
+imapp</b> [options] <b><br>
 smtpp</b> [options] <b><br>
 ftppr</b> [options] <b><br>
 admin</b> [options] <b><br>
@@ -104,6 +105,7 @@ handshake), may be used to redirect any TLS-based traffic
 auto</b> Proxy with protocol autoselection between proxy /
 socks / tlspr <b><br>
 pop3p</b> POP3 proxy (default port 110) <b><br>
+imapp</b> IMAPv4 proxy (default port 143) <b><br>
 smtpp</b> SMTP proxy (default port 25) <b><br>
 ftppr</b> FTP proxy (default port 21) <b><br>
 admin</b> Web interface (default port 80) <b><br>
@@ -220,8 +222,8 @@ information reported) <b><br>
 -a2</b> (for proxy) generate Via: and X-Forwarded-For:
 instead of Forwarded: <br>
 Also, all options mentioned for <b>proxy</b>(8)
-<b>socks</b>(8) <b>pop3p</b>(8) <b>tcppm</b>(8)
-<b>udppm</b>(8) <b>ftppr</b>(8) <br>
+<b>socks</b>(8) <b>pop3p</b>(8) <b>imapp</b>(8)
+<b>tcppm</b>(8) <b>udppm</b>(8) <b>ftppr</b>(8) <br>
 are also supported. <br>
 Portmapping services listen at SRCPORT and connect to
 DSTADDR:DSTPORT HTTP and SOCKS proxies are standard. <br>
@@ -552,8 +554,7 @@ username ignored. <br>
 Appropriate for most cases <b><br>
 useronly</b> - authentication by username without checking
 for any password with authorization by ACLs. Useful for e.g.
-SOCKSv4 proxy and icqpr (icqpr set UIN / AOL screen name as
-a username) <b><br>
+SOCKSv4 proxy. <b><br>
 dnsname</b> - authentication by DNS hostname with
 authorization by ACLs. The DNS hostname is resolved via a
 PTR (reverse) record and validated (the resolved name must
@@ -564,6 +565,12 @@ strong</b> - username/password authentication required. It
 will work with SOCKSv5, FTP, POP3 and HTTP proxy. <b><br>
 cache</b> - cached authentication, may be used with
 &acute;authcache&acute;. <b><br>
+cacheacl</b> - cached authentication, same as <b>cache</b>
+but the ACL authorization result is also cached and not
+re-evaluated on each request. Faster than <b>cache</b>, but
+ACL changes do not take effect for cached users until the
+cache entry expires. Use <b>cache</b> if ACLs may change
+during the cache lifetime. <b><br>
 radius</b> - authentication with RADIUS. <br>
 Plugins may add additional authentication types.</p>
 
@@ -598,10 +605,20 @@ user,password</b> - both username and password are checked
 against cached ones. <b><br>
 limit</b> - limit user to use only one ip, &acute;ip&acute;
 and &acute;user&acute; are required <b><br>
-ack</b> - only use cached auth if user access service with
+acl</b> - only use cached auth if user access service with
 same ACL <b><br>
-ext</b> - cache external IP <br>
-Use auth type <b>cache</b> for cached authentication</p>
+ext</b> - cache external IP <b><br>
+dstaddr</b> - cache by destination IP address <b><br>
+dstport</b> - cache by destination port <b><br>
+dsthost</b> - cache by destination hostname <b><br>
+dstoper</b> - cache by destination operation (e.g. HTTP
+method) <b><br>
+srvaddr</b> - cache by service (listener) address <b><br>
+srvport</b> - cache by service (listener) port <br>
+Multiple types can be combined (e.g.
+<b>ip,user,dstaddr,dstport</b>). <br>
+Use auth type <b>cache</b> (or <b>cacheacl</b>) for cached
+authentication</p>
 
 <p style="margin-left:6%; margin-top: 1em"><b>allow</b>
 <i>&lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt;
@@ -746,8 +763,14 @@ ha</b> send HAProxy PROXY protocol v1 header to parent
 proxy. Must be the last in the proxy chain. Useful for
 passing client IP information to the parent proxy. Example:
 parent 1000 ha <br>
-Use &quot;+&quot; proxy only with <b>fakeresolve</b>
-option</p>
+Use &quot;+&quot; proxy only with <b>fakeresolve</b> option
+<br>
+Any parent type above can be suffixed with <b>s</b> (e.g.
+<b>https</b>, <b>tcps</b>, <b>socks5s</b>, <b>connect+s</b>)
+to establish a TLS-encrypted connection to the parent proxy.
+Requires SSL/TLS support (WITH_SSL) and is used with
+<b>ssl_client_mode 3</b>, which only handshakes TLS for
+<b>s</b>-suffixed parents.</p>
 
 <p style="margin-left:6%; margin-top: 1em">IP and port are
 ip addres and port of parent proxy server. If IP is zero, ip
@@ -758,8 +781,9 @@ special case of local redirection, it works only with
 <b>socks</b> proxy. In case of local redirection request is
 redirected to different service, <b>ftp</b> locally
 redirects to <b>ftppr pop3</b> locally redirects to <b>pop3p
-http</b> locally redirects to <b>proxy admin</b> locally
-redirects to the admin -s service. <br>
+imap</b> locally redirects to <b>imapp http</b> locally
+redirects to <b>proxy admin</b> locally redirects to the
+admin -s service. <br>
 Unix domain sockets can be used instead of IP address with
 the syntax <i>unix:/path/to/socket</i> (e.g., parent 1000
 socks5 unix:/var/run/parent.sock 1080). On Linux, abstract
@@ -946,12 +970,16 @@ The rest of parameters is identical to
 pwtype is one of: <br>
 none (empty) - use system authentication <b><br>
 CL</b> - password is cleartext <b><br>
-CR</b> - password is crypt-style password <b><br>
+CR</b> - password is crypt-style password. <b>$1$</b> prefix
+uses MD5-crypt (requires OpenSSL), <b>$3$</b> prefix uses
+BLAKE2b-crypt (always available, see <b>3proxy_crypt</b>(8))
+<b><br>
 NT</b> - password is NT password (in hex) <br>
 example: <br>
 users test1:CL:password1
 &quot;test2:CR:$1$lFDGlder$pLRb4cU2D7GAT58YQvY49.&quot; <br>
 users test3:NT:BD7DFBF29A93F93C63CB84790DA00E63 <br>
+users &quot;test4:CR:$3$salt$G47yV9w....&quot; <br>
 Note: double quotes are required because the password
 contains a $ sign.</p>
 
@@ -1268,7 +1296,8 @@ to <b>3proxy@3proxy.org</b></p>
 
 
 <p style="margin-left:6%; margin-top: 1em">3proxy(8),
-proxy(8), ftppr(8), socks(8), pop3p(8), tcppm(8), udppm(8),
+3proxy_crypt(8), proxy(8), ftppr(8), socks(8), pop3p(8),
+imapp(8), smtpp(8), tlspr(8), tcppm(8), udppm(8),
 syslogd(8), <br>
 https://3proxy.org/</p>
 
