@@ -4,62 +4,62 @@
  <ul>
  <li><A HREF="#COMPILE">Compilation</a>
  <ul>
-  <li><A HREF="#MSVC">How to compile 3proxy with Visual C++</a>
-  <li><A HREF="#CMAKE">How to compile 3proxy with CMake</a>
-  <li><A HREF="#GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</a>
+ <li><A HREF="#MSVC">How to compile 3proxy with Visual C++</a>
+ <li><A HREF="#CMAKE">How to compile 3proxy with CMake</a>
+ <li><A HREF="#GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</a>
  </ul>
  <li><A HREF="#INSTALL">Proxy server installation and removal</a>
  <ul>
-  <li><A HREF="#INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</a>
-  <li><A HREF="#INSTUNIX">How to install/remove 3proxy under Unix/Linux</a>
-  <li><A HREF="#INSTMACOS">How to install/remove 3proxy under macOS</a>
-  <li><A HREF="#INSTDOCKER">How to use 3proxy with Docker</a>
+ <li><A HREF="#INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</a>
+ <li><A HREF="#INSTUNIX">How to install/remove 3proxy under Unix/Linux</a>
+ <li><A HREF="#INSTMACOS">How to install/remove 3proxy under macOS</a>
+ <li><A HREF="#INSTDOCKER">How to use 3proxy with Docker</a>
  </ul>
  <li><A HREF="#SERVER">Server configuration</a>
  <ul>
-  <li><a href="#NOTHING">How to make 3proxy start</a></li>
-    <li><a href="#LIMITS">How to make limitations (access, bandwidth, traffic, connections) work</a></li>
-    <li><a href="#SERVICE">How to make 3proxy run as a service</a></li>
-    <li><a href="#INTEXT">How to understand internal and external</a></li>
-    <li><a href="#ODBC">How to make ODBC logging work?</a></li>
-    <li><a href="#IPV6">How to make IPv6 work</a></li>
-    <li><a href="#CRASH">How to fix 3proxy crashes</a></li>
-    <li><A HREF="#SAMPLE">Where to find a configuration example</a>
-  <li><A HREF="#LOGGING">How to set up logging</a>
-  <li><A HREF="#LOGFORMAT">How to set up logging format</a>
-  <li><A HREF="#LOGANALIZERS">How to use log analyzers with 3proxy</a>
-  <li><A HREF="#LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>
-  <li><a href="#BIND">How to bind a service to a specific interface or port</a>
-  <li><a href="#NAMES">How to resolve names through a parent proxy</a></li>
-  <li><a href="#ISFTP">How to set up an FTP proxy</a></li>
-  <li><a href="#TLSPR">How to set up an SNI proxy (tlspr)</a></li>
-  <li><a href="#DNSPR">How to set up a DNS proxy (dnspr)</a></li>
-  <li><a href="#SSLPLUGIN">How to set up TLS/SSL (https proxy, mTLS)</a></li>
-  <li><a href="#CERTIFICATES">How to create CA and certificates for SSL</a></li>
-  <li><a href="#PCRE">How to use PCRE filtering (regular expressions)</a></li>
-  <li><A HREF="#AUTH">How to limit service access</a>
-  <li><A HREF="#USERS">How to create a user list</a>
-  <li><A HREF="#ACL">How to limit user access to resources</a>
-  <li><A HREF="#REDIR">How to manage redirections</a>
-  <li><a href="#SOCKSREDIR">How to manage local redirections</a>
-  <li><A HREF="#ROUNDROBIN">How to balance traffic between multiple external channels?</a>
-  <li><A HREF="#CHAIN">How to manage proxy chains</a>
-  <li><A HREF="#BANDLIM">How to limit bandwidth</a>
-  <li><A HREF="#TRAFLIM">How to limit traffic amount</a>
-  <li><a href="#TRAF">How to fix incorrect traffic accounting</a>
-  <li><A HREF="#NETLIST">How to build network lists</a>
-  <li><a href="#NSCACHING">How to configure name resolution and DNS caching</a>
-  <li><a href="#IPV6">How to use IPv6</a>
-  <li><a href="#CONNBACK">How to use connect back</a>
-  <li><a href="#HAPROXY">How to use HAProxy PROXY protocol</a>
-  <li><a href="#MAXSEG">How to set TCP maximum segment size (MSS)</a>
+ <li><a href="#NOTHING">How to make 3proxy start</a></li>
+ <li><a href="#LIMITS">How to make limitations (access, bandwidth, traffic, connections) work</a></li>
+ <li><a href="#SERVICE">How to make 3proxy run as a service</a></li>
+ <li><a href="#INTEXT">How to understand internal and external</a></li>
+ <li><a href="#ODBC">How to make ODBC logging work?</a></li>
+ <li><a href="#IPV6">How to make IPv6 work</a></li>
+ <li><a href="#CRASH">How to fix 3proxy crashes</a></li>
+ <li><A HREF="#SAMPLE">Where to find a configuration example</a>
+ <li><A HREF="#LOGGING">How to set up logging</a>
+ <li><A HREF="#LOGFORMAT">How to set up logging format</a>
+ <li><A HREF="#LOGANALIZERS">How to use log analyzers with 3proxy</a>
+ <li><A HREF="#LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>
+ <li><a href="#BIND">How to bind a service to a specific interface or port</a>
+ <li><a href="#NAMES">How to resolve names through a parent proxy</a></li>
+ <li><a href="#ISFTP">How to set up an FTP proxy</a></li>
+ <li><a href="#TLSPR">How to set up an SNI proxy (tlspr)</a></li>
+ <li><a href="#DNSPR">How to set up a DNS proxy (dnspr)</a></li>
+ <li><a href="#SSLPLUGIN">How to set up TLS/SSL (https proxy, mTLS)</a></li>
+ <li><a href="#CERTIFICATES">How to create CA and certificates for SSL</a></li>
+ <li><a href="#PCRE">How to use PCRE filtering (regular expressions)</a></li>
+ <li><A HREF="#AUTH">How to limit service access</a>
+ <li><A HREF="#USERS">How to create a user list</a>
+ <li><A HREF="#ACL">How to limit user access to resources</a>
+ <li><A HREF="#REDIR">How to manage redirections</a>
+ <li><a href="#SOCKSREDIR">How to manage local redirections</a>
+ <li><A HREF="#ROUNDROBIN">How to balance traffic between multiple external channels?</a>
+ <li><A HREF="#CHAIN">How to manage proxy chains</a>
+ <li><A HREF="#BANDLIM">How to limit bandwidth</a>
+ <li><A HREF="#TRAFLIM">How to limit traffic amount</a>
+ <li><a href="#TRAF">How to fix incorrect traffic accounting</a>
+ <li><A HREF="#NETLIST">How to build network lists</a>
+ <li><a href="#NSCACHING">How to configure name resolution and DNS caching</a>
+ <li><a href="#IPV6">How to use IPv6</a>
+ <li><a href="#CONNBACK">How to use connect back</a>
+ <li><a href="#HAPROXY">How to use HAProxy PROXY protocol</a>
+ <li><a href="#MAXSEG">How to set TCP maximum segment size (MSS)</a>
  </ul>
  <li><A HREF="#CLIENT">Client configuration</a>
  <li><A HREF="#ADMIN">Administering and information analysis</a>
  <ul>
-  <li><A HREF="#NEWVERSION">How to obtain the latest 3proxy version</a>
-  <li><A HREF="#NTSERVICE">How to control the 3proxy service under Windows NT/2000/XP</a>
-  <li><A HREF="#ERRORS">Log error codes reference</a>
+ <li><A HREF="#NEWVERSION">How to obtain the latest 3proxy version</a>
+ <li><A HREF="#NTSERVICE">How to control the 3proxy service under Windows NT/2000/XP</a>
+ <li><A HREF="#ERRORS">Log error codes reference</a>
  </ul>
  <li><A HREF="#QUEST">How to ask a question not in How To?</a>
  </ul>
@@ -69,7 +69,7 @@
  <li><A NAME="COMPILE">Compilation</a>
 <p>
  <ul>
-  <li><A NAME="MSVC">How to compile 3proxy with Visual C++</a>
+ <li><A NAME="MSVC">How to compile 3proxy with Visual C++</a>
 <p>
 Extract source code files from 3proxy.tgz (with WinZip or another utility) or use git.
 
@@ -78,7 +78,7 @@ nmake /f Makefile.msvc
 </pre>
 Binaries will be placed in the <code>bin/</code> directory.
 </p>
-  <li><A NAME="CMAKE">How to compile 3proxy with CMake</a>
+ <li><A NAME="CMAKE">How to compile 3proxy with CMake</a>
 <p>
 CMake provides a cross-platform build system. It works on Windows (MSVC, MinGW), Linux, macOS, and BSD.
 <br>Basic build steps:
@@ -100,7 +100,7 @@ cmake -D3PROXY_USE_OPENSSL=ON -D3PROXY_USE_PCRE2=ON ..
 Available options: 3PROXY_USE_OPENSSL, 3PROXY_USE_PCRE2, 3PROXY_USE_PAM, 3PROXY_USE_ODBC.
 <br>Binaries will be placed in the <code>build/bin/</code> directory.
 </p>
-  <li><A NAME="GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</a></li>
+ <li><A NAME="GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</a></li>
 <p>
 For Linux, use:
 <pre>
@@ -124,7 +124,7 @@ and add the ODBC library to the linker variable.
  <li><A NAME="INSTALL">Proxy server installation and removal</a>
 <p>
  <ul>
-  <li><A NAME="INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</a>
+ <li><A NAME="INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</a>
 <p>
 Unpack 3proxy.zip to any directory, for example
 c:\Program Files\3proxy. If needed, create a directory for storing log files,
@@ -148,7 +148,7 @@ C:\Program Files\3proxy>3proxy.exe --remove
 </pre>
 Now you can simply remove the 3proxy installation directory.
 </p>
-  <li><A NAME="INSTUNIX">How to install/remove 3proxy under Unix/Linux</a>
+ <li><A NAME="INSTUNIX">How to install/remove 3proxy under Unix/Linux</a>
 <p>
 <b>Using Makefile:</b>
 <br>Compile 3proxy (see <A HREF="#COMPILE">Compilation</a>) then run:
@@ -186,7 +186,7 @@ sudo systemctl enable 3proxy
 sudo systemctl start 3proxy
 </pre>
 </p>
-  <li><A NAME="INSTMACOS">How to install/remove 3proxy under macOS</a>
+ <li><A NAME="INSTMACOS">How to install/remove 3proxy under macOS</a>
 <p>
 <b>Using CMake (recommended):</b>
 <pre>
@@ -231,7 +231,7 @@ sudo launchctl unload /Library/LaunchDaemons/org.3proxy.3proxy.plist
 The service runs as user <code>proxy</code> (created during installation).
 Configuration file: <code>/etc/3proxy/3proxy.cfg</code>
 </p>
-  <li><A NAME="INSTDOCKER">How to use 3proxy with Docker</a>
+ <li><A NAME="INSTDOCKER">How to use 3proxy with Docker</a>
 <p>
 <b>Using pre-built images from GitHub Container Registry:</b>
 <pre>
@@ -267,13 +267,13 @@ For non-chroot execution, mount config to <code>/etc/3proxy</code>.
  <li><A NAME="SERVER">Server configuration</a>
 <p>
  <ul>
-  <li><a name="NOTHING">How to make 3proxy start</a>
+ <li><a name="NOTHING">How to make 3proxy start</a>
 <p>A valid configuration file is required.
 
-    <li><a name="LIMITS">How to make limitations (access, bandwidth, traffic, connections) work</a>
+ <li><a name="LIMITS">How to make limitations (access, bandwidth, traffic, connections) work</a>
 <p> The most probable reasons for non-working limitations: 'auth none' or no auth is used. For any ACL-based feature, one of 'iponly', 'nbname', or 'strong' auth is required. The sequence of commands may be invalid. Commands are executed one-by-one, and 'proxy', 'tcppm', 'socks', or another service commands must follow a valid configuration. An invalid sequence of ACLs. The first matching ACL is used (except for internal redirections, see below). If an ACL contains at least one record, the last record is assumed to be 'deny *'.
 
-    <li><a name="SERVICE">How to make 3proxy run as a service</a>
+ <li><a name="SERVICE">How to make 3proxy run as a service</a>
 <p>Possible reasons for 3proxy starting manually but failing to start as a service:
 <ul>
 <li>there are relative paths in the configuration file for included files,
@@ -302,7 +302,7 @@ border host with 2 (or more) connections: e.g., LAN and WAN with different IPs
      LAN connection +-------------+ Internet connection
 LAN <-------------->| 3proxy host |<-------------------> INTERNET
                    ^+-------------+^
-            |               |
+                   |               |
               Internal IP       External IP
 </pre>
 If 3proxy is used on a host with a single connection, both internal and
@@ -325,30 +325,30 @@ an external address is required, create a script to determine the current extern
 IP and save it to a file, and use external "$path_to_file" with the "monitor" command
 to automatically reload the configuration on address change.
 
-    <li><a name="ODBC">How to make ODBC logging work?</a>
+ <li><a name="ODBC">How to make ODBC logging work?</a>
 <p>
 Check that you are using a system DSN.
 Check that the SQL request is valid.
 The best way to check is to use file or stdout logging, get the SQL request from the log file or console, and execute this request manually.
 Under Unix, you may also want to adjust the 'stacksize' parameter.
 
-    <li><a name="IPV6">How to make IPv6 work</a>
+ <li><a name="IPV6">How to make IPv6 work</a>
 <p> The proxy cannot access a destination directly over IPv6 if the client requests an IPv4 address.
 To access an IPv6 destination, either an IPv6 address or a hostname must be used in the request.
 The best solution is to enable the option to resolve hostnames via the proxy on the client side.
 
-    <li><a name="CRASH">How to fix 3proxy crashes</a>
+ <li><a name="CRASH">How to fix 3proxy crashes</a>
 <p> The default stacksize may be insufficient if some non-default plugins
-  are used (e.g., PAM and ODBC on Linux) or if compiled on some platforms with
-  invalid system-defined values (a few versions of FreeBSD on amd64).
-  The problem can be resolved with the 'stacksize' command or '-S' option starting with 3proxy 0.8.4.
+ are used (e.g., PAM and ODBC on Linux) or if compiled on some platforms with
+ invalid system-defined values (a few versions of FreeBSD on amd64).
+ The problem can be resolved with the 'stacksize' command or '-S' option starting with 3proxy 0.8.4.
 
 
-  <li><A NAME="SAMPLE">Where to find a configuration example</a>
+ <li><A NAME="SAMPLE">Where to find a configuration example</a>
 <p>
 A server configuration example, 3proxy.cfg.sample, is included in every 3proxy distribution.
 </p>
-  <li><A NAME="LOGGING">How to set up logging</a>
+ <li><A NAME="LOGGING">How to set up logging</a>
 <p>
 3proxy can log to stdout, a file, an ODBC datasource, or
 syslog (Unix/Linux/Cygwin only). To use ODBC under Unix/Linux, you must
@@ -416,7 +416,7 @@ sets the rotation type. LOGTYPE may be:
  Examples are located in
  3proxy.cfg.sample
 </p>
-  <li><A NAME="LOGFORMAT">How to set up logging format</a>
+ <li><A NAME="LOGFORMAT">How to set up logging format</a>
 <p>
  Since version 0.3, the log format may be set with the "logformat" command.
  The first symbol of the log format specifies the format of the date and time and
@@ -449,10 +449,10 @@ sets the rotation type. LOGTYPE may be:
 <li>  %O - bytes sent to the target
 <li>  %n - hostname from the request
 <li>  %h - hops before the target (if redirection or chaining is used);
-  see <A HREF="#CHAIN">How to use chains and parent proxies</a>)
+ see <A HREF="#CHAIN">How to use chains and parent proxies</a>)
 <li>  %T - service-specific text (for example, the requested URL). %X-YT,
-  where X and Y are positive numbers, only displays fields
-  (space-delimited) X to Y of the text. An example is %1-2T.
+ where X and Y are positive numbers, only displays fields
+ (space-delimited) X to Y of the text. An example is %1-2T.
  </ul>
  Example:
 <pre>
@@ -472,7 +472,7 @@ logformat "-\'+_GINSERT INTO proxystat  VALUES (%t, '%c', '%U', %I)"</pre>
 <br>(no line breaks)
 <br>-\'+_ instructs to replace characters \ and ' with _
 </p>
-  <li><A NAME="LOGANALIZERS">How to use log analyzers with 3proxy</a>
+ <li><A NAME="LOGANALIZERS">How to use log analyzers with 3proxy</a>
 <p>
 Just make the format of 3proxy logs compatible with a format supported by your
 favorite log analyzer. Examples of compatible logformats are:
@@ -515,7 +515,7 @@ or a more compatible format without the error code:
 <p><font face="courier">
 &quot;-&quot;&quot;+_L%C - %U [%d/%o/%Y:%H:%M:%S %z] &quot;&quot;%T&quot;&quot; 200 %I&quot;
 </p>
-  <li><A NAME="LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>
+ <li><A NAME="LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>
 <p>
 3proxy is distributed in 2 variants: as a set of standalone modules (proxy,
 socks, pop3p, tcppm, udppm) and as a universal proxy server. These services are
@@ -552,7 +552,7 @@ except socks, which is started with port 3129.
 All logs are in the file /var/log/3proxy.log (with daily date modification and
 rotation). The 30 most recent files are stored.
 </p>
-  <li><A NAME="BIND">How to bind a service to a specific interface and port?</a>
+ <li><A NAME="BIND">How to bind a service to a specific interface and port?</a>
 <p>
 The -i option specifies the internal interface; -p specifies the listening port. No spaces are
 allowed. To bind the 'proxy' service to port 8080 on interfaces 192.168.1.1
@@ -562,30 +562,30 @@ proxy -p8080 -i192.168.1.1
 proxy -p8080 -i192.168.2.1
 </pre>
 </p>
-  <li><a name="NAMES">How to resolve names through a parent proxy</a></li>
-  <p>
-  <i>A:</i> Use one of proxy, connect+, socks4+, or socks5+ as the parent type. 3proxy
-  itself still performs name resolution; it's required, e.g., for ACL matching.
-  So, if no name resolution must be performed by 3proxy itself, add the command
+ <li><a name="NAMES">How to resolve names through a parent proxy</a></li>
+ <p>
+ <i>A:</i> Use one of proxy, connect+, socks4+, or socks5+ as the parent type. 3proxy
+ itself still performs name resolution; it's required, e.g., for ACL matching.
+ So, if no name resolution must be performed by 3proxy itself, add the command
   <pre>
   fakeresolve</pre>
-  This command resolves any name to the 127.0.0.2 address.
-  </p>
-  <li><a name="ISFTP"><i>How to set up an FTP proxy</i></a></li>
-  <p>
-  There is FTP over HTTP (what is called FTP proxy in browsers) and FTP over FTP
-  (what is called FTP proxy in file managers and FTP clients). For browsers, there is no need to start an additional
-  proxy service; 'proxy' supports FTP over HTTP. Configure the 'proxy' port as an FTP proxy. For FTP clients and file
-  managers, use ftppr. The FTP proxy supports both active and passive mode with the client but always uses passive mode with FTP servers.
-  </p>
-  <li><a name="TLSPR"><i>How to set up an SNI proxy (tlspr)</i></a></li>
-  <p>
-    An SNI proxy can be used to transparently redirect any TLS traffic with an external router or via local redirection rules. It can also be used
-    to extract hostnames from TLS to use in ACLs in combination with SOCKS or HTTP(s) proxy and/or the Transparent plugin. It can also be used to require TLS or mTLS between services. The TLS handshake contains no
-    port information; if tlspr is used as a standalone service, the destination port may be either detected with the Transparent plugin or configured with the -P option (default 443).
-    Note: tlspr does not support user authentication (there are no credentials in the TLS handshake to authenticate against); use ACLs by IP or a parent proxy with authentication if access control is required.
-  </p><p>
-    <b>Options:</b>
+ This command resolves any name to the 127.0.0.2 address.
+ </p>
+ <li><a name="ISFTP"><i>How to set up an FTP proxy</i></a></li>
+ <p>
+ There is FTP over HTTP (what is called FTP proxy in browsers) and FTP over FTP
+ (what is called FTP proxy in file managers and FTP clients). For browsers, there is no need to start an additional
+ proxy service; 'proxy' supports FTP over HTTP. Configure the 'proxy' port as an FTP proxy. For FTP clients and file
+ managers, use ftppr. The FTP proxy supports both active and passive mode with the client but always uses passive mode with FTP servers.
+ </p>
+ <li><a name="TLSPR"><i>How to set up an SNI proxy (tlspr)</i></a></li>
+ <p>
+ An SNI proxy can be used to transparently redirect any TLS traffic with an external router or via local redirection rules. It can also be used
+ to extract hostnames from TLS to use in ACLs in combination with SOCKS or HTTP(s) proxy and/or the Transparent plugin. It can also be used to require TLS or mTLS between services. The TLS handshake contains no
+ port information; if tlspr is used as a standalone service, the destination port may be either detected with the Transparent plugin or configured with the -P option (default 443).
+ Note: tlspr does not support user authentication (there are no credentials in the TLS handshake to authenticate against); use ACLs by IP or a parent proxy with authentication if access control is required.
+ </p><p>
+ <b>Options:</b>
 </p><pre>
 -P &lt;port&gt;  - destination port (default: 443)
 -c &lt;level&gt; - TLS check level:
@@ -685,8 +685,8 @@ deny * * blocked.example.com
 allow *
 proxy
 </pre>
-  </p>
-  <li><a name="DNSPR"><i>How to set up a DNS proxy (dnspr)</i></a></li>
+ </p>
+ <li><a name="DNSPR"><i>How to set up a DNS proxy (dnspr)</i></a></li>
 <p>
 dnspr is a DNS forwarding service. It answers queries from the 3proxy name cache (including static nsrecord
 entries), forwards other queries to the resolvers configured with nserver, and caches the results if
@@ -726,8 +726,8 @@ nscache 65536
 nscache6 65536
 dnspr -p53 -F10.0.0.1
 </pre>
-  </p>
-  <li><a name="SSLPLUGIN"><i>How to set up TLS/SSL (https proxy, mTLS)</i></a>
+ </p>
+ <li><a name="SSLPLUGIN"><i>How to set up TLS/SSL (https proxy, mTLS)</i></a>
 <p>
 Since version 0.9.7, SSL/TLS support is built into 3proxy when compiled with OpenSSL
 (WITH_SSL). Previously available as SSLPlugin, the functionality is now integrated
@@ -820,7 +820,7 @@ ssl_nocli
 <p>
 This creates an HTTPS proxy (ssl_serv) that accepts TLS connections from clients. For parent proxy connections, user1's traffic goes through an https parent with TLS encryption (secure type), while user2's traffic goes through a regular socks5 parent without TLS. Secure parent types include: tcps, https, connects, connect+s, socks4s, socks5s, socks4+s, socks5+s, pop3s, smtps, ftps.
 </p>
-  <li><a name="CERTIFICATES"><i>How to create CA and certificates for SSL</i></a>
+ <li><a name="CERTIFICATES"><i>How to create CA and certificates for SSL</i></a>
 <p>
 <b>Creating a Certificate Authority (CA):</b>
 <br>For MITM or mTLS, you need a CA. Generate a CA private key and certificate:
@@ -935,7 +935,7 @@ openssl x509 -req -in client.csr -CA ca.crt -CAkey ca.key \
 openssl pkcs12 -export -out client.p12 -passout pass: \
     -inkey client.key -in client.crt -certfile ca.crt
 </pre>
-  <li><a name="PCRE"><i>How to use PCRE filtering (regular expressions)</i></a>
+ <li><a name="PCRE"><i>How to use PCRE filtering (regular expressions)</i></a>
 <p>
 Since version 0.9.7, PCRE (Perl Compatible Regular Expressions) filtering is built into
 3proxy when compiled with PCRE2 support (WITH_PCRE). Previously available as PCREPlugin,
@@ -994,7 +994,7 @@ pcre_extend deny * 192.168.0.1/16
 <b>Note:</b> Regular expressions don't require authentication and cannot replace
 authentication and/or allow/deny ACLs.
 </p>
-  <li><A NAME="AUTH">How to limit service access</a>
+ <li><A NAME="AUTH">How to limit service access</a>
 <p>
 First, always specify the internal interface to accept incoming connections with the
 'internal' configuration command or '-i' service command. (See
@@ -1073,13 +1073,13 @@ proxy -n
 </p>
 Please note that caching affects security. Never use caching for access to
 critical resources, such as web administration.
-  <p>authcache can be used to bind a user's sessions to an IP with the 'limit' option. With
+ <p>authcache can be used to bind a user's sessions to an IP with the 'limit' option. With
   <pre>
   authcache ip,user,pass,limit 120
   auth cache strong</pre>
-  the user will not be able to use more than a single IP during the cache time (120 sec).
-  </p>
-  <li><A NAME="USERS">How to create a user list</a>
+ the user will not be able to use more than a single IP during the cache time (120 sec).
+ </p>
+ <li><A NAME="USERS">How to create a user list</a>
 <p>
 The user list is created with the 'users' command.
 <pre>
@@ -1118,7 +1118,7 @@ It's possible to create NT and crypt passwords with the 3proxy_crypt utility inc
 in the distribution.
 <br>The user list is system-wide. To manage user access to a specific service, use ACLs.
 </p>
-  <li><A NAME="ACL">How to limit user access to resources</a>
+ <li><A NAME="ACL">How to limit user access to resources</a>
 <p>
 The commands allow, deny, and flush are used to manage ACLs:
 <p><font face="courier">
@@ -1139,18 +1139,18 @@ add 'deny *' to the end of the list.
 <ul>
  <li>&lt;userlist&gt; - comma-delimited list of users
  <li>&lt;sourcelist&gt; - comma-delimited list of source (client) networks.
-  Networks can be defined as a single IP address or in CIDR form
-  xxx.yyy.zzz.mmm/l, where l is the length of the network mask
-  (a number of non-zero bits). 192.168.1.0/24
-  means a network with a 255.255.255.0 mask.
+ Networks can be defined as a single IP address or in CIDR form
+ xxx.yyy.zzz.mmm/l, where l is the length of the network mask
+ (a number of non-zero bits). 192.168.1.0/24
+ means a network with a 255.255.255.0 mask.
  <li>&lt;targetlist&gt; - comma-delimited list of target (server) networks.
-  In 3proxy 0.6 and above, it's allowed to use hostnames with wildmasks
-  in the targetlist. A wildmask may only appear at the beginning or at the
-  end of the hostname, e.g.,
-  192.168.0.0/16,www.example.com,*wrongsite.com,*wrongcontent*.
+ In 3proxy 0.6 and above, it's allowed to use hostnames with wildmasks
+ in the targetlist. A wildmask may only appear at the beginning or at the
+ end of the hostname, e.g.,
+ 192.168.0.0/16,www.example.com,*wrongsite.com,*wrongcontent*.
  <li>&lt;targetportlist&gt; - comma-delimited list of ports.
-  It's possible to define port ranges with -, e.g., 80,1024-65535
-  means port 80 and all unprivileged ports.
+ It's possible to define port ranges with -, e.g., 80,1024-65535
+ means port 80 and all unprivileged ports.
  <li>&lt;commandlist&gt; - the list of allowed actions:
 <br>  CONNECT - establish an outgoing TCP connection, e.g., POP3 or SOCKSv5
 <br>  BIND - allow an incoming TCP connection (SOCKSv5)
@@ -1172,13 +1172,13 @@ add 'deny *' to the end of the list.
 <p>
  <li>&lt;weekdays&gt; - weekday numbers or periods (0 or 7 means Sunday, 1 is Monday, 1-5 means Monday through Friday).
  <li>&lt;timeperiodlist&gt; - a list of time periods in HH:MM:SS-HH:MM:SS format. For example,
-  00:00:00-08:00:00,17:00:00-24:00:00 lists non-working hours.
+ 00:00:00-08:00:00,17:00:00-24:00:00 lists non-working hours.
 
 </ul>
 * in an ACL means &quot;any&quot;.
 Usage examples can be found in 3proxy.cfg.sample.
 </p>
-  <li><A NAME="REDIR">How to manage redirections</a>
+ <li><A NAME="REDIR">How to manage redirections</a>
 <p>
 Redirections are useful to, e.g., forward requests from specific clients
 to different servers or proxy servers. Additionally, redirections are useful
@@ -1219,7 +1219,7 @@ no need to run these services explicitly. Local redirections are useful if
 you want to see and control via ACLs protocol-specific parameters, e.g.,
 filenames requested through FTP while clients are using SOCKS.
 </p>
-    <li><a name="SOCKSREDIR">How to manage local redirections</a>
+ <li><a name="SOCKSREDIR">How to manage local redirections</a>
 <p>
 <p><i>Q: What is it for?</i></p>
 A: To have control based on the request and to have URLs and other protocol-specific parameters logged.
@@ -1273,7 +1273,7 @@ allow *
 &#35;requests
 </pre>
 
-  <li><A NAME="ROUNDROBIN">How to balance traffic between multiple external channels?</a>
+ <li><A NAME="ROUNDROBIN">How to balance traffic between multiple external channels?</a>
 <p>
 The proxy itself doesn't manage network-level routing. The only way to control
 the outgoing channel is to select the external interface. It's possible to make
@@ -1302,7 +1302,7 @@ for Windows:
 If you don't have a second address yet, just add it. Under Linux/Unix, it's better
 to use source routing.
 </p>
-  <li><A NAME="CHAIN">How to manage proxy chains</a>
+ <li><A NAME="CHAIN">How to manage proxy chains</a>
 <p>
 The parent command may also be used to build proxy chains. In this case,
 multiple 'parent' commands are used for a single 'allow' rule with different
@@ -1338,7 +1338,7 @@ the second hop is 192.168.20.1, and the 3rd one is either 192.168.30.1 with a pr
 of 30% or 192.168.40.1 with a probability of 70%.
 </p>
 
-  <li><A NAME="BANDLIM">How to limit bandwidth</a>
+ <li><A NAME="BANDLIM">How to limit bandwidth</a>
 <p>
 3proxy supports bandwidth filters. Use the bandlimin/bandlimout and
 nobandlimin/nobandlimout commands to manage filters. 'in' means incoming and 'out' means outgoing traffic.
@@ -1368,7 +1368,7 @@ In this example:
 mail traffic from POP3 servers bypasses the pipe and has no bandwidth
 limitation.
 </p>
-  <li><A NAME="TRAFLIM">How to limit traffic amount</a>
+ <li><A NAME="TRAFLIM">How to limit traffic amount</a>
 <p>
 <p><font face="courier">
 counter &lt;filename&gt; &lt;type&gt; &lt;reportpath&gt;
@@ -1387,118 +1387,118 @@ The reportpath specifies the location of text reports; the type parameter of the
 command controls how often text reports are created. The amount is the amount of
 allowed traffic in megabytes (MB). nocountin allows you to set exclusions.
 </p>
-  <li><a name="TRAF"><i>How to fix incorrect traffic accounting</i></a>
+ <li><a name="TRAF"><i>How to fix incorrect traffic accounting</i></a>
 
-  <p>3proxy accounts for protocol-level traffic. Providers count channel- or IP-level traffic with network and transport headers. In addition, 3proxy does not count DNS resolutions, pings, floods, scans, etc. This accounts for approximately a 10% difference. That is why you should have a 15% reserve if you use 3proxy to limit your traffic. If the difference with your provider is significantly above 10%, you should look for traffic bypassing the proxy server, for example connections through NAT, traffic originating from the host with the proxy installed, traffic from server applications, etc.
-  <li><a name="NSCACHING"><i>How to configure name resolution and DNS caching</i></a>
-  <p>
-  For name resolution and caching, use the commands nserver, nscache / nscache6, and nsrecord.
+ <p>3proxy accounts for protocol-level traffic. Providers count channel- or IP-level traffic with network and transport headers. In addition, 3proxy does not count DNS resolutions, pings, floods, scans, etc. This accounts for approximately a 10% difference. That is why you should have a 15% reserve if you use 3proxy to limit your traffic. If the difference with your provider is significantly above 10%, you should look for traffic bypassing the proxy server, for example connections through NAT, traffic originating from the host with the proxy installed, traffic from server applications, etc.
+ <li><a name="NSCACHING"><i>How to configure name resolution and DNS caching</i></a>
+ <p>
+ For name resolution and caching, use the commands nserver, nscache / nscache6, and nsrecord.
   <pre>
   nserver 192.168.1.2
   nserver 192.168.1.3:5353/tcp</pre>
-  sets DNS resolvers. 192.168.1.3 will be used via TCP/5353 (instead of default UDP/53)
-  only if 192.168.1.2 fails. Up to 5 nservers may be specified.
-  If no nserver is configured, default system name resolution functions are used.
+ sets DNS resolvers. 192.168.1.3 will be used via TCP/5353 (instead of default UDP/53)
+ only if 192.168.1.2 fails. Up to 5 nservers may be specified.
+ If no nserver is configured, default system name resolution functions are used.
   <pre>
   nscache 65535
   nscache6 65535</pre>
-  sets name cache size for IPv4 and IPv6. The name cache must be large enough, if present.
-  The name cache is only used if nserver is configured.
+ sets name cache size for IPv4 and IPv6. The name cache must be large enough, if present.
+ The name cache is only used if nserver is configured.
   <pre>
   nsrecord server.mycompany.example.com 192.168.1.1
   nsrecord www.porno.com 127.0.0.2
   ...
   deny * * 127.0.0.2</pre>
-  adds static nsrecords. Also, static nsrecords are used for dnspr, unless the -s option is specified.
-  Since version 0.8, a parent proxy may be configured for dnspr.
+ adds static nsrecords. Also, static nsrecords are used for dnspr, unless the -s option is specified.
+ Since version 0.8, a parent proxy may be configured for dnspr.
 </p>
-  <li><a name="IPV6"><i>How to use IPv6</i></a>
-  <p>
-  IPv6 is supported since version 0.8. Please note that some proxy protocols, e.g., SOCKSv4,
-  do not support IPv6. SOCKSv5 supports IPv6 with a special request type (which must be
-  implemented by the client).
-  <br>
-  3proxy supports proxying from IPv4 and IPv6 networks to IPv4,
-  IPv6, and mixed networks. An IPv6 address may be used in
-  internal, external, and parent commands, ACLs, -i and -e options, etc.
-  The external command and -e options may be given twice for each service—once with an IPv4
-  and once with an IPv6 address. internal can be given only once; to bind to all IPv4 and
-  IPv6 addresses, use [0:0:0:0:0:0:0:0] or [::].
-  <br>
-  Any service may be configured with -4, -46, -64, or -6 options to specify the desired
-  priority for name-to-IPv4/IPv6 address resolution (IPv4 only, IPv4 priority,
-  IPv6 priority, IPv6 only).
-  </p> 
-  <li><a name="CONNBACK"><i>How to use connect back</i></a>
-  <p>
-  For example, a user needs access from an external network to a proxy server located
-  on the host 192.168.1.2. This host cannot be accessed from the external network,
-  but it has access to the external network with an external address 1.1.1.1.
-  Also, the user has access to the host 2.2.2.2 (IP address may be dynamic) with
-  hostname host.dyndns.example.org via the external network. The user needs 2 instances
-  of 3proxy, the first one on the host 192.168.1.2 with the config
+ <li><a name="IPV6"><i>How to use IPv6</i></a>
+ <p>
+ IPv6 is supported since version 0.8. Please note that some proxy protocols, e.g., SOCKSv4,
+ do not support IPv6. SOCKSv5 supports IPv6 with a special request type (which must be
+ implemented by the client).
+ <br>
+ 3proxy supports proxying from IPv4 and IPv6 networks to IPv4,
+ IPv6, and mixed networks. An IPv6 address may be used in
+ internal, external, and parent commands, ACLs, -i and -e options, etc.
+ The external command and -e options may be given twice for each service—once with an IPv4
+ and once with an IPv6 address. internal can be given only once; to bind to all IPv4 and
+ IPv6 addresses, use [0:0:0:0:0:0:0:0] or [::].
+ <br>
+ Any service may be configured with -4, -46, -64, or -6 options to specify the desired
+ priority for name-to-IPv4/IPv6 address resolution (IPv4 only, IPv4 priority,
+ IPv6 priority, IPv6 only).
+ </p> 
+ <li><a name="CONNBACK"><i>How to use connect back</i></a>
+ <p>
+ For example, a user needs access from an external network to a proxy server located
+ on the host 192.168.1.2. This host cannot be accessed from the external network,
+ but it has access to the external network with an external address 1.1.1.1.
+ Also, the user has access to the host 2.2.2.2 (IP address may be dynamic) with
+ hostname host.dyndns.example.org via the external network. The user needs 2 instances
+ of 3proxy, the first one on the host 192.168.1.2 with the config
   <pre>
   users user:CL:password
   auth strong
   allow user
   proxy -rhost.dyndns.example.org:1234</pre>
-  and the second one on host.dyndns.example.org (2.2.2.2) with the config
+ and the second one on host.dyndns.example.org (2.2.2.2) with the config
   <pre>
   auth iponly
   allow * * 1.1.1.1
   tcppm -R0.0.0.0:1234 3128 1.1.1.1 3128</pre>
-  For browser settings, the proxy is host.dyndns.example.org:3128.
-  </p>
-  <li><a name="HAPROXY"><i>How to use HAProxy PROXY protocol</i></a>
-  <p>
-  3proxy supports HAProxy PROXY protocol v1 for both receiving and sending client
-  IP information. This is useful when 3proxy is behind a load balancer or when
-  passing client information to a parent proxy.
-  </p>
-  <p>
-  <b>Receiving PROXY protocol header:</b>
-  <br>Use the <code>-H</code> option to make 3proxy expect a PROXY protocol v1 header
-  on incoming connections. This allows 3proxy to receive the real client IP address
-  from HAProxy or another load balancer:
+ For browser settings, the proxy is host.dyndns.example.org:3128.
+ </p>
+ <li><a name="HAPROXY"><i>How to use HAProxy PROXY protocol</i></a>
+ <p>
+ 3proxy supports HAProxy PROXY protocol v1 for both receiving and sending client
+ IP information. This is useful when 3proxy is behind a load balancer or when
+ passing client information to a parent proxy.
+ </p>
+ <p>
+ <b>Receiving PROXY protocol header:</b>
+ <br>Use the <code>-H</code> option to make 3proxy expect a PROXY protocol v1 header
+ on incoming connections. This allows 3proxy to receive the real client IP address
+ from HAProxy or another load balancer:
   </p><pre>
 proxy -H -p3128
 socks -H -p1080
 </pre>
-  <p>
-  The PROXY protocol header must be sent before any protocol-specific data.
-  </p>
-  <p>
-  <b>Sending PROXY protocol header to parent proxy:</b>
-  <br>Use the <code>ha</code> parent type to send a PROXY protocol v1 header to
-  the parent proxy. Place <code>ha</code> before the parent that should receive
-  the header; after the header is sent, parent protocol negotiation continues:
+ <p>
+ The PROXY protocol header must be sent before any protocol-specific data.
+ </p>
+ <p>
+ <b>Sending PROXY protocol header to parent proxy:</b>
+ <br>Use the <code>ha</code> parent type to send a PROXY protocol v1 header to
+ the parent proxy. Place <code>ha</code> before the parent that should receive
+ the header; after the header is sent, parent protocol negotiation continues:
   </p><pre>
 allow *
 parent 1000 ha 0.0.0.0 0
 parent 1000 socks5 parent.example.com 1080
 proxy
 </pre>
-  <p>
-  This configuration connects to the SOCKS5 parent, sends the PROXY protocol
-  header with the original client IP, then performs SOCKS5 negotiation before
-  relaying the client payload. The parent should use <code>-H</code> to accept
-  the header (for example <code>socks -H</code>).
-  </p>
-  <li><a name="MAXSEG"><i>How to set TCP maximum segment size (MSS)</i></a>
-  <p>
-  Use the <code>maxseg</code> command to set the TCP maximum segment size (MSS)
-  for outgoing connections. This can be useful to work around path MTU discovery
-  issues or to optimize traffic for specific network conditions:
+ <p>
+ This configuration connects to the SOCKS5 parent, sends the PROXY protocol
+ header with the original client IP, then performs SOCKS5 negotiation before
+ relaying the client payload. The parent should use <code>-H</code> to accept
+ the header (for example <code>socks -H</code>).
+ </p>
+ <li><a name="MAXSEG"><i>How to set TCP maximum segment size (MSS)</i></a>
+ <p>
+ Use the <code>maxseg</code> command to set the TCP maximum segment size (MSS)
+ for outgoing connections. This can be useful to work around path MTU discovery
+ issues or to optimize traffic for specific network conditions:
   </p><pre>
 maxseg 1400
 proxy -p3128 -OcTCP_NODELAY,TCP_MAXSEG -OsTCP_NODELAY,TCP_MAXSEG
 </pre>
-  <p>
-  The value is specified in bytes. This setting uses the TCP_MAXSEG socket option
-  and may not be supported on all platforms. A typical use case is to reduce MSS
-  to avoid fragmentation in VPN tunnels or to work around MTU issues with certain
-  network paths.
-  </p>
+ <p>
+ The value is specified in bytes. This setting uses the TCP_MAXSEG socket option
+ and may not be supported on all platforms. A typical use case is to reduce MSS
+ to avoid fragmentation in VPN tunnels or to work around MTU issues with certain
+ network paths.
+ </p>
  </ul>
 
 <hr>
@@ -1508,7 +1508,7 @@ proxy -p3128 -OcTCP_NODELAY,TCP_MAXSEG -OsTCP_NODELAY,TCP_MAXSEG
  <li><A NAME="ADMIN">Administering and information analysis</a>
 <p>
  <ul>
-  <li><A NAME="NEWVERSION">How to obtain latest 3proxy version</a>
+ <li><A NAME="NEWVERSION">How to obtain latest 3proxy version</a>
 <p>
 The latest version of 3proxy may be obtained
 <A HREF="https://3proxy.org/">here</a>.
@@ -1516,7 +1516,7 @@ A new version may have changes and incompatibilities with the previous one in fi
 formats or commands. Please read the CHANGELOG file and other documentation
 before installing a new version.
 </p>
-  <li><A NAME="NTSERVICE">How to control 3proxy service under Windows NT/2000/XP</a>
+ <li><A NAME="NTSERVICE">How to control 3proxy service under Windows NT/2000/XP</a>
 <p>
 If installed as a system service, 3proxy understands Windows service commands
 for START, STOP, PAUSE, and RESUME. If the service is PAUSEd, no new connections
@@ -1532,65 +1532,65 @@ You can control the 3proxy service via "Services" administration or via the "net
  net continue 3proxy
 </pre>
 </p>
-  <li><A NAME="ERRORS">Log error codes reference</a>
+ <li><A NAME="ERRORS">Log error codes reference</a>
 <p>
  <ul>
-  <li>0 - Operation successfully completed (connection
-   was closed by one of the peers)
-  <li>1-9 - AUTHENTICATION ERRORS
-  <li>1 - Access denied by ACL (deny)
-  <li>2 - Redirection (should not appear)
-  <li>3 - No ACL found, denied by default
-  <li>4 - auth=strong and no username in request
-  <li>5 - auth=strong and no matching username in configuration
-  <li>6 - User found, wrong password (cleartext)
-  <li>7 - User found, wrong password (crypt)
-  <li>8 - User found, wrong password (NT)
-  <li>9 - Redirection data not found (should not appear)
-  <li>10 - Traffic limit exceeded
-  <li>11-19 - CONNECTION ERRORS
-  <li>11 - failed to create socket()
-  <li>12 - failed to bind()
-  <li>13 - failed to connect()
-  <li>14 - failed to getpeername()
-  <li>20-29 - COMMON ERRORS
-  <li>21 - memory allocation failed
-  <li>30-39 - CONNECT PROXY REDIRECTION ERRORS
-  <li>31 - failed to request HTTP CONNECT proxy
-  <li>32 - CONNECT proxy connection timed out or wrong reply
-  <li>33 - CONNECT proxy fails to establish connection
-  <li>34 - CONNECT proxy timed out or closed connection
-  <li>40-49 - SOCKS4 PROXY REDIRECTION ERRORS
-  <li>50-69 - SOCKS5 PROXY REDIRECTION ERRORS
-  <li>70-79 PARENT PROXY CONNECTION ERRORS (identical to 1x)
-  <li>90-99 - established connection errors
+ <li>0 - Operation successfully completed (connection
+ was closed by one of the peers)
+ <li>1-9 - AUTHENTICATION ERRORS
+ <li>1 - Access denied by ACL (deny)
+ <li>2 - Redirection (should not appear)
+ <li>3 - No ACL found, denied by default
+ <li>4 - auth=strong and no username in request
+ <li>5 - auth=strong and no matching username in configuration
+ <li>6 - User found, wrong password (cleartext)
+ <li>7 - User found, wrong password (crypt)
+ <li>8 - User found, wrong password (NT)
+ <li>9 - Redirection data not found (should not appear)
+ <li>10 - Traffic limit exceeded
+ <li>11-19 - CONNECTION ERRORS
+ <li>11 - failed to create socket()
+ <li>12 - failed to bind()
+ <li>13 - failed to connect()
+ <li>14 - failed to getpeername()
+ <li>20-29 - COMMON ERRORS
+ <li>21 - memory allocation failed
+ <li>30-39 - CONNECT PROXY REDIRECTION ERRORS
+ <li>31 - failed to request HTTP CONNECT proxy
+ <li>32 - CONNECT proxy connection timed out or wrong reply
+ <li>33 - CONNECT proxy fails to establish connection
+ <li>34 - CONNECT proxy timed out or closed connection
+ <li>40-49 - SOCKS4 PROXY REDIRECTION ERRORS
+ <li>50-69 - SOCKS5 PROXY REDIRECTION ERRORS
+ <li>70-79 PARENT PROXY CONNECTION ERRORS (identical to 1x)
+ <li>90-99 - established connection errors
 <li>since 0.9
-    <li>90 - unexpected system error (should not happen)
-    <li>91 - unexpected poll error (should not happen)
-    <li>92 - connection terminated by timeout (see timeouts)
-    <li>93 - connection terminated by ratelimit-related timeout or due to errors limit
-    <li>94 - connection termination by server or client with unsent data
-    <li>95 - dirty connection termination by client (or networking issue)
-    <li>96 - dirty connection termination by server (or networking issue)
-    <li>97 - dirty connection termination by both client and server (probably networking issue)
+ <li>90 - unexpected system error (should not happen)
+ <li>91 - unexpected poll error (should not happen)
+ <li>92 - connection terminated by timeout (see timeouts)
+ <li>93 - connection terminated by ratelimit-related timeout or due to errors limit
+ <li>94 - connection termination by server or client with unsent data
+ <li>95 - dirty connection termination by client (or networking issue)
+ <li>96 - dirty connection termination by server (or networking issue)
+ <li>97 - dirty connection termination by both client and server (probably networking issue)
 <li>prior to 0.9:
-  <li>90 - socket error or connection broken
-  <li>91 - TCP/IP common failure
-  <li>92 - connection timed out
-  <li>93 - error on reading data from server
-  <li>94 - error on reading data from client
-  <li>95 - timeout from bandlimin/bandlimout limitations
-  <li>96 - error on sending data to client
-  <li>97 - error on sending data to server
-  <li>98 - server data limit (should not appear)
-  <li>99 - client data limit (should not appear)
-  <li>100 - HOST NOT FOUND
-  <li>200-299 - UDP portmapper specific bugs
-  <li>300-399 - TCP portmapper specific bugs
-  <li>400-499 - SOCKS proxy specific bugs
-  <li>500-599 - HTTP proxy specific bugs
-  <li>600-699 - POP3 proxy specific bugs
-  <li>999 - NOT IMPLEMENTED
+ <li>90 - socket error or connection broken
+ <li>91 - TCP/IP common failure
+ <li>92 - connection timed out
+ <li>93 - error on reading data from server
+ <li>94 - error on reading data from client
+ <li>95 - timeout from bandlimin/bandlimout limitations
+ <li>96 - error on sending data to client
+ <li>97 - error on sending data to server
+ <li>98 - server data limit (should not appear)
+ <li>99 - client data limit (should not appear)
+ <li>100 - HOST NOT FOUND
+ <li>200-299 - UDP portmapper specific bugs
+ <li>300-399 - TCP portmapper specific bugs
+ <li>400-499 - SOCKS proxy specific bugs
+ <li>500-599 - HTTP proxy specific bugs
+ <li>600-699 - POP3 proxy specific bugs
+ <li>999 - NOT IMPLEMENTED
  </ul>
 </p>
  </ul>
