@@ -2,21 +2,21 @@
  <li>3APA3A 3proxy Tiny Proxy Server HowTo
  <br>Under construction, very incomplete
  <ul>
-	<li><A HREF="#COMPILE">Compilation</A>
-	<ul>
-		<li><A HREF="#MSVC">How to compile 3proxy with Visual C++</A>
-		<li><A HREF="#CMAKE">How to compile 3proxy with CMake</A>
-		<li><A HREF="#GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</A>
-	</ul>
-	<li><A HREF="#INSTALL">Proxy server installation and removal</A>
-	<ul>
-		<li><A HREF="#INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</A>
-		<li><A HREF="#INSTUNIX">How to install/remove 3proxy under Unix/Linux</A>
-		<li><A HREF="#INSTMACOS">How to install/remove 3proxy under macOS</A>
-		<li><A HREF="#INSTDOCKER">How to use 3proxy with Docker</A>
-	</ul>
-	<li><A HREF="#SERVER">Server configuration</A>
-	<ul>
+ <li><A HREF="#COMPILE">Compilation</a>
+ <ul>
+  <li><A HREF="#MSVC">How to compile 3proxy with Visual C++</a>
+  <li><A HREF="#CMAKE">How to compile 3proxy with CMake</a>
+  <li><A HREF="#GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</a>
+ </ul>
+ <li><A HREF="#INSTALL">Proxy server installation and removal</a>
+ <ul>
+  <li><A HREF="#INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</a>
+  <li><A HREF="#INSTUNIX">How to install/remove 3proxy under Unix/Linux</a>
+  <li><A HREF="#INSTMACOS">How to install/remove 3proxy under macOS</a>
+  <li><A HREF="#INSTDOCKER">How to use 3proxy with Docker</a>
+ </ul>
+ <li><A HREF="#SERVER">Server configuration</a>
+ <ul>
   <li><a href="#NOTHING">How to make 3proxy start</a></li>
     <li><a href="#LIMITS">How to make limitations (access, bandwidth, traffic, connections) work</a></li>
     <li><a href="#SERVICE">How to make 3proxy run as a service</a></li>
@@ -24,52 +24,52 @@
     <li><a href="#ODBC">How to make ODBC logging work?</a></li>
     <li><a href="#IPV6">How to make IPv6 work</a></li>
     <li><a href="#CRASH">How to fix 3proxy crashes</a></li>
-  		<li><A HREF="#SAMPLE">Where to find a configuration example</A>
-		<li><A HREF="#LOGGING">How to set up logging</A>
-		<li><A HREF="#LOGFORMAT">How to set up logging format</A>
-		<li><A HREF="#LOGANALIZERS">How to use log analyzers with 3proxy</A>
-		<li><A HREF="#LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</A>
-		<li><a href="#BIND">How to bind a service to a specific interface or port</a>
-		<li><a href="#NAMES">How to resolve names through a parent proxy</a></li>
-		<li><a href="#ISFTP">How to set up an FTP proxy</a></li>
-		<li><a href="#TLSPR">How to set up an SNI proxy (tlspr)</a></li>
-		<li><a href="#DNSPR">How to set up a DNS proxy (dnspr)</a></li>
-		<li><a href="#SSLPLUGIN">How to set up TLS/SSL (https proxy, mTLS)</a></li>
-		<li><a href="#CERTIFICATES">How to create CA and certificates for SSL</a></li>
-		<li><a href="#PCRE">How to use PCRE filtering (regular expressions)</a></li>
-		<li><A HREF="#AUTH">How to limit service access</A>
-		<li><A HREF="#USERS">How to create a user list</A>
-		<li><A HREF="#ACL">How to limit user access to resources</A>
-		<li><A HREF="#REDIR">How to manage redirections</A>
-		<li><a href="#SOCKSREDIR">How to manage local redirections</a>
-		<li><A HREF="#ROUNDROBIN">How to balance traffic between multiple external channels?</A>
-		<li><A HREF="#CHAIN">How to manage proxy chains</A>
-		<li><A HREF="#BANDLIM">How to limit bandwidth</A>
-		<li><A HREF="#TRAFLIM">How to limit traffic amount</A>
-		<li><a href="#TRAF">How to fix incorrect traffic accounting</a>
-		<li><A HREF="#NETLIST">How to build network lists</A>
-		<li><a href="#NSCACHING">How to configure name resolution and DNS caching</a>
-		<li><a href="#IPV6">How to use IPv6</a>
-		<li><a href="#CONNBACK">How to use connect back</a>
-		<li><a href="#HAPROXY">How to use HAProxy PROXY protocol</a>
-		<li><a href="#MAXSEG">How to set TCP maximum segment size (MSS)</a>
-	</ul>
-	<li><A HREF="#CLIENT">Client configuration</A>
-	<li><A HREF="#ADMIN">Administering and information analysis</A>
-	<ul>
-		<li><A HREF="#NEWVERSION">How to obtain the latest 3proxy version</A>
-		<li><A HREF="#NTSERVICE">How to control the 3proxy service under Windows NT/2000/XP</A>
-		<li><A HREF="#ERRORS">Log error codes reference</A>
-	</ul>
-	<li><A HREF="#QUEST">How to ask a question not in How To?</A>
+    <li><A HREF="#SAMPLE">Where to find a configuration example</a>
+  <li><A HREF="#LOGGING">How to set up logging</a>
+  <li><A HREF="#LOGFORMAT">How to set up logging format</a>
+  <li><A HREF="#LOGANALIZERS">How to use log analyzers with 3proxy</a>
+  <li><A HREF="#LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>
+  <li><a href="#BIND">How to bind a service to a specific interface or port</a>
+  <li><a href="#NAMES">How to resolve names through a parent proxy</a></li>
+  <li><a href="#ISFTP">How to set up an FTP proxy</a></li>
+  <li><a href="#TLSPR">How to set up an SNI proxy (tlspr)</a></li>
+  <li><a href="#DNSPR">How to set up a DNS proxy (dnspr)</a></li>
+  <li><a href="#SSLPLUGIN">How to set up TLS/SSL (https proxy, mTLS)</a></li>
+  <li><a href="#CERTIFICATES">How to create CA and certificates for SSL</a></li>
+  <li><a href="#PCRE">How to use PCRE filtering (regular expressions)</a></li>
+  <li><A HREF="#AUTH">How to limit service access</a>
+  <li><A HREF="#USERS">How to create a user list</a>
+  <li><A HREF="#ACL">How to limit user access to resources</a>
+  <li><A HREF="#REDIR">How to manage redirections</a>
+  <li><a href="#SOCKSREDIR">How to manage local redirections</a>
+  <li><A HREF="#ROUNDROBIN">How to balance traffic between multiple external channels?</a>
+  <li><A HREF="#CHAIN">How to manage proxy chains</a>
+  <li><A HREF="#BANDLIM">How to limit bandwidth</a>
+  <li><A HREF="#TRAFLIM">How to limit traffic amount</a>
+  <li><a href="#TRAF">How to fix incorrect traffic accounting</a>
+  <li><A HREF="#NETLIST">How to build network lists</a>
+  <li><a href="#NSCACHING">How to configure name resolution and DNS caching</a>
+  <li><a href="#IPV6">How to use IPv6</a>
+  <li><a href="#CONNBACK">How to use connect back</a>
+  <li><a href="#HAPROXY">How to use HAProxy PROXY protocol</a>
+  <li><a href="#MAXSEG">How to set TCP maximum segment size (MSS)</a>
+ </ul>
+ <li><A HREF="#CLIENT">Client configuration</a>
+ <li><A HREF="#ADMIN">Administering and information analysis</a>
+ <ul>
+  <li><A HREF="#NEWVERSION">How to obtain the latest 3proxy version</a>
+  <li><A HREF="#NTSERVICE">How to control the 3proxy service under Windows NT/2000/XP</a>
+  <li><A HREF="#ERRORS">Log error codes reference</a>
+ </ul>
+ <li><A HREF="#QUEST">How to ask a question not in How To?</a>
  </ul>
 <br>
  <ul>
 <hr>
-	<li><A NAME="COMPILE">Compilation</A>
+ <li><A NAME="COMPILE">Compilation</a>
 <p>
-	<ul>
-		<li><A NAME="MSVC">How to compile 3proxy with Visual C++</A>
+ <ul>
+  <li><A NAME="MSVC">How to compile 3proxy with Visual C++</a>
 <p>
 Extract source code files from 3proxy.tgz (with WinZip or another utility) or use git.
 
@@ -78,7 +78,7 @@ nmake /f Makefile.msvc
 </pre>
 Binaries will be placed in the <code>bin/</code> directory.
 </p>
-		<li><A NAME="CMAKE">How to compile 3proxy with CMake</A>
+  <li><A NAME="CMAKE">How to compile 3proxy with CMake</a>
 <p>
 CMake provides a cross-platform build system. It works on Windows (MSVC, MinGW), Linux, macOS, and BSD.
 <br>Basic build steps:
@@ -100,7 +100,7 @@ cmake -D3PROXY_USE_OPENSSL=ON -D3PROXY_USE_PCRE2=ON ..
 Available options: 3PROXY_USE_OPENSSL, 3PROXY_USE_PCRE2, 3PROXY_USE_PAM, 3PROXY_USE_ODBC.
 <br>Binaries will be placed in the <code>build/bin/</code> directory.
 </p>
-		<li><A NAME="GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</A></li>
+  <li><A NAME="GCCUNIX">How to compile 3proxy with GCC under Unix/Linux</a></li>
 <p>
 For Linux, use:
 <pre>
@@ -119,16 +119,16 @@ sure to use GNU make; sometimes it's called gmake instead of make.
 and add the ODBC library to the linker variable.
 <br>Binaries will be placed in the <code>bin/</code> directory.
 </p>
-	</ul>
+ </ul>
 <hr>
-	<li><A NAME="INSTALL">Proxy server installation and removal</A>
+ <li><A NAME="INSTALL">Proxy server installation and removal</a>
 <p>
-	<ul>
-		<li><A NAME="INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</A>
+ <ul>
+  <li><A NAME="INSTNT">How to install/remove 3proxy under Windows NT/2000/XP</a>
 <p>
 Unpack 3proxy.zip to any directory, for example
 c:\Program Files\3proxy. If needed, create a directory for storing log files,
-ODBC sources, etc. Create 3proxy.cfg in the 3proxy installation directory (see <A HREF="#SERVER">Server configuration</A>).
+ODBC sources, etc. Create 3proxy.cfg in the 3proxy installation directory (see <A HREF="#SERVER">Server configuration</a>).
 Now, start a command prompt (cmd.exe).
 Change to the 3proxy installation directory and run 3proxy.exe --install:
 <pre>
@@ -148,10 +148,10 @@ C:\Program Files\3proxy>3proxy.exe --remove
 </pre>
 Now you can simply remove the 3proxy installation directory.
 </p>
-		<li><A NAME="INSTUNIX">How to install/remove 3proxy under Unix/Linux</A>
+  <li><A NAME="INSTUNIX">How to install/remove 3proxy under Unix/Linux</a>
 <p>
 <b>Using Makefile:</b>
-<br>Compile 3proxy (see <A HREF="#COMPILE">Compilation</A>) then run:
+<br>Compile 3proxy (see <A HREF="#COMPILE">Compilation</a>) then run:
 <pre>
 sudo make install
 </pre>
@@ -186,7 +186,7 @@ sudo systemctl enable 3proxy
 sudo systemctl start 3proxy
 </pre>
 </p>
-		<li><A NAME="INSTMACOS">How to install/remove 3proxy under macOS</A>
+  <li><A NAME="INSTMACOS">How to install/remove 3proxy under macOS</a>
 <p>
 <b>Using CMake (recommended):</b>
 <pre>
@@ -216,22 +216,22 @@ This installs binaries to <code>/usr/local/3proxy/bin/</code> and configuration 
 <b>Service management with launchd:</b>
 <br>After installation via cmake, the service can be managed with launchctl:
 <pre>
-# Load and start the service
+&#35; Load and start the service
 sudo launchctl load /Library/LaunchDaemons/org.3proxy.3proxy.plist
 
-# Stop the service
+&#35; Stop the service
 sudo launchctl stop org.3proxy.3proxy
 
-# Start the service
+&#35; Start the service
 sudo launchctl start org.3proxy.3proxy
 
-# Unload and disable the service
+&#35; Unload and disable the service
 sudo launchctl unload /Library/LaunchDaemons/org.3proxy.3proxy.plist
 </pre>
 The service runs as user <code>proxy</code> (created during installation).
 Configuration file: <code>/etc/3proxy/3proxy.cfg</code>
 </p>
-		<li><A NAME="INSTDOCKER">How to use 3proxy with Docker</A>
+  <li><A NAME="INSTDOCKER">How to use 3proxy with Docker</a>
 <p>
 <b>Using pre-built images from GitHub Container Registry:</b>
 <pre>
@@ -262,11 +262,11 @@ The configuration file must be placed at <code>/path/to/config/3proxy.cfg</code>
 By default, 3proxy runs in chroot environment with uid/gid 65535. Use <code>nserver</code> in config for DNS resolution in chroot.
 For non-chroot execution, mount config to <code>/etc/3proxy</code>.
 </p>
-	</ul>
+ </ul>
 <hr>
-	<li><A NAME="SERVER">Server configuration</A>
+ <li><A NAME="SERVER">Server configuration</a>
 <p>
-	<ul>
+ <ul>
   <li><a name="NOTHING">How to make 3proxy start</a>
 <p>A valid configuration file is required.
 
@@ -293,7 +293,7 @@ location as 3proxy.exe). For an alternative configuration file location, use
 
 </ul>
 
-<p><A NAME="INTEXT">How to understand internal and external</A>
+<p><A NAME="INTEXT">How to understand internal and external</a>
 <p>
 Both internal and external IPs are IPs of the host running 3proxy itself.
 This configuration option is useful in situations where 3proxy is running on a
@@ -302,7 +302,7 @@ border host with 2 (or more) connections: e.g., LAN and WAN with different IPs
      LAN connection +-------------+ Internet connection
 LAN <-------------->| 3proxy host |<-------------------> INTERNET
                    ^+-------------+^
-	           |               |
+            |               |
               Internal IP       External IP
 </pre>
 If 3proxy is used on a host with a single connection, both internal and
@@ -344,15 +344,15 @@ The best solution is to enable the option to resolve hostnames via the proxy on 
   The problem can be resolved with the 'stacksize' command or '-S' option starting with 3proxy 0.8.4.
 
 
-		<li><A NAME="SAMPLE">Where to find a configuration example</A>
+  <li><A NAME="SAMPLE">Where to find a configuration example</a>
 <p>
 A server configuration example, 3proxy.cfg.sample, is included in every 3proxy distribution.
 </p>
-		<li><A NAME="LOGGING">How to set up logging</A>
+  <li><A NAME="LOGGING">How to set up logging</a>
 <p>
 3proxy can log to stdout, a file, an ODBC datasource, or
 syslog (Unix/Linux/Cygwin only). To use ODBC under Unix/Linux, you must
-compile 3proxy with Unix ODBC libraries; see <A HREF="#COMPILE">Compilation</A>.
+compile 3proxy with Unix ODBC libraries; see <A HREF="#COMPILE">Compilation</a>.
 You can control logging from 3proxy.cfg for all services, or you can control
 logging for an individual service. For example,
 /usr/local/sbin/socks -l/var/log/socks.log starts a SOCKS proxy with logging to a file.
@@ -360,119 +360,119 @@ For the universal proxy (3proxy), log file rotation and archiving are supported.
 The log type is defined with the "log" configuration file command or with the
 -l switch on individual service invocation. log or -l with no argument is stdout logging.
 <pre>
-	log filename
+ log filename
 </pre>
 and
 <pre>
-	-lfilename
+ -lfilename
 </pre>
 specify a filename for logging.
 <pre>
-	log @ident
+ log @ident
 </pre>
 and
 <pre>
-	-l@ident
+ -l@ident
 </pre>
 specify an ident for syslog logging. If the filename within the "log" command contains
 '%' characters, it is processed as a format specifier (see "logformat"). E.g.,
 log c:\3proxy\logs\%y%m%d.log D creates a file like c:\3proxy\logs\060729.log;
 the date is generated based on local time.
 <pre>
-	log &connstring
+ log &connstring;
 </pre>
 
 specifies an ODBC connection string; connstring is in the format
 datasource,username,password (the last two are optional if the
 datasource does not require or already has authentication information).
 Also, you must specify logformat to build the SQL query to insert a record into
-the log; see <A HREF="#LOGFORMAT">How to set up logging format</A>
+the log; see <A HREF="#LOGFORMAT">How to set up logging format</a>
 </p>
 <p>
 Rotation and archiving may be set up with log, rotate, and archiver commands.
 <pre>
-	log filename LOGTYPE
+ log filename LOGTYPE
 </pre>
 sets the rotation type. LOGTYPE may be:
 <ul>
-	<li>M, monthly
-	<li>W, weekly
-	<li>D, daily
-	<li>H, hourly
-	<li>C, minutely
+ <li>M, monthly
+ <li>W, weekly
+ <li>D, daily
+ <li>H, hourly
+ <li>C, minutely
 </ul>
 <pre>
-	rotate NUMBER
+ rotate NUMBER
 </pre>
-	specifies the number of files in rotation (i.e., how many files to keep).
+ specifies the number of files in rotation (i.e., how many files to keep).
 <pre>
-	archiver EXT COMMAND PARAMETERS
+ archiver EXT COMMAND PARAMETERS
 </pre>
-	Sets an external archiver. EXT is the extension of archived files
-	(for example, zip, gz, Z, rar, etc.). COMMAND and PARAMETERS are the command
-	to execute and its command-line parameters. The original file is not deleted by
-	3proxy; this work is left for the archiver.
-	You can pass the original filename to the archiver with the %F macro and the archive filename with %A.
-	Examples are located in
-	3proxy.cfg.sample
+ Sets an external archiver. EXT is the extension of archived files
+ (for example, zip, gz, Z, rar, etc.). COMMAND and PARAMETERS are the command
+ to execute and its command-line parameters. The original file is not deleted by
+ 3proxy; this work is left for the archiver.
+ You can pass the original filename to the archiver with the %F macro and the archive filename with %A.
+ Examples are located in
+ 3proxy.cfg.sample
 </p>
-		<li><A NAME="LOGFORMAT">How to set up logging format</A>
+  <li><A NAME="LOGFORMAT">How to set up logging format</a>
 <p>
-	Since version 0.3, the log format may be set with the "logformat" command.
-	The first symbol of the log format specifies the format of the date and time and
-	should be L (LOCAL) or G (GMT - Greenwich Meridian Time). The format
-	string may contain some macro substitutions:
-	<ul>
-<li>	 %y - Year (2 digits)
-<li>	 %Y - Year (4 digits)
-<li>	 %m - Month (2 digits)
-<li>	 %o - Month (3-letter abbreviation)
-<li>	 %d - Day (2 digits)
-<li>	 %H - Hour (2 digits)
-<li>	 %M - Minute (2 digits)
-<li>	 %S - Second (2 digits)
-<li>	 %t - Timestamp (seconds since January 1, 1970 00:00:00 GMT)
-<li>	 %. - Milliseconds
-<li>	 %z - Timezone in mail format (from GMT, '+' east, '-' west HHMM). For example, Moscow winter time is +0300.
-<li>	 %U - Username ('-' if unknown).
-<li>	 %N - Service name (PROXY, SOCKS, POP3P, etc.)
-<li>	 %p - Service port
-<li>	 %E - Error code (see <A HREF="#ERRORS">Log error codes reference</A>)
-<li>	 %C - client IP
-<li>	 %c - client port
-<li>	 %R - target IP
-<li>	 %r - target port
-<li>	 %e - external IP address used to establish the connection
-<li>	 %Q - requested IP
-<li>	 %q - requested port
-<li>	 %I - bytes received from the target
-<li>	 %O - bytes sent to the target
-<li>	 %n - hostname from the request
-<li>	 %h - hops before the target (if redirection or chaining is used);
-	 see <A HREF="#CHAIN">How to use chains and parent proxies</A>)
-<li>	 %T - service-specific text (for example, the requested URL). %X-YT,
-	 where X and Y are positive numbers, only displays fields
-	 (space-delimited) X to Y of the text. An example is %1-2T.
-	</ul>
-	Example:
+ Since version 0.3, the log format may be set with the "logformat" command.
+ The first symbol of the log format specifies the format of the date and time and
+ should be L (LOCAL) or G (GMT - Greenwich Meridian Time). The format
+ string may contain some macro substitutions:
+ <ul>
+<li>  %y - Year (2 digits)
+<li>  %Y - Year (4 digits)
+<li>  %m - Month (2 digits)
+<li>  %o - Month (3-letter abbreviation)
+<li>  %d - Day (2 digits)
+<li>  %H - Hour (2 digits)
+<li>  %M - Minute (2 digits)
+<li>  %S - Second (2 digits)
+<li>  %t - Timestamp (seconds since January 1, 1970 00:00:00 GMT)
+<li>  %. - Milliseconds
+<li>  %z - Timezone in mail format (from GMT, '+' east, '-' west HHMM). For example, Moscow winter time is +0300.
+<li>  %U - Username ('-' if unknown).
+<li>  %N - Service name (PROXY, SOCKS, POP3P, etc.)
+<li>  %p - Service port
+<li>  %E - Error code (see <A HREF="#ERRORS">Log error codes reference</a>)
+<li>  %C - client IP
+<li>  %c - client port
+<li>  %R - target IP
+<li>  %r - target port
+<li>  %e - external IP address used to establish the connection
+<li>  %Q - requested IP
+<li>  %q - requested port
+<li>  %I - bytes received from the target
+<li>  %O - bytes sent to the target
+<li>  %n - hostname from the request
+<li>  %h - hops before the target (if redirection or chaining is used);
+  see <A HREF="#CHAIN">How to use chains and parent proxies</a>)
+<li>  %T - service-specific text (for example, the requested URL). %X-YT,
+  where X and Y are positive numbers, only displays fields
+  (space-delimited) X to Y of the text. An example is %1-2T.
+ </ul>
+ Example:
 <pre>
 logformat "L%t.%. %N.%p %E %U %C:%c %R:%r %O %I %h %T"
 </pre>
-	generates something like
+ generates something like
 <p><font face="courier">
 1042454727.0296 SOCK4.1080 000 3APA3A 127.0.0.1:4739 195.122.226.28:4739 505 18735 1 GET http://3proxy.org/ HTTP/1.1
 </font>
 <br>(no line breaks)
 </p>
 <p>
-	If ODBC is used, logformat should specify the SQL command
-	to insert a record into the log, for example:
+ If ODBC is used, logformat should specify the SQL command
+ to insert a record into the log, for example:
 <p><pre>
 logformat "-\'+_GINSERT INTO proxystat  VALUES (%t, '%c', '%U', %I)"</pre>
 <br>(no line breaks)
 <br>-\'+_ instructs to replace characters \ and ' with _
 </p>
-		<li><A NAME="LOGANALIZERS">How to use log analyzers with 3proxy</A>
+  <li><A NAME="LOGANALIZERS">How to use log analyzers with 3proxy</a>
 <p>
 Just make the format of 3proxy logs compatible with a format supported by your
 favorite log analyzer. Examples of compatible logformats are:
@@ -488,24 +488,24 @@ or, a more compatible format without %D:
 </pre>
 ISA 2000 proxy WEBEXTD.LOG (fields are TAB-delimited):
 <pre>
-&quot;-	+ L%C	%U	Unknown	Y	%Y-%m-%d	%H:%M:%S
-	w3proxy	3PROXY	-	%n	%R	%r	%D
-	%O	%I	http	TCP	%1-1T	%2-2T	-	-
-	%E	-	-	-&quot;
+&quot;- + L%C %U Unknown Y %Y-%m-%d %H:%M:%S
+ w3proxy 3PROXY - %n %R %r %D
+ %O %I http TCP %1-1T %2-2T - -
+ %E - - -&quot;
 </pre>
 ISA 2004 proxy WEB.w3c (fields are TAB-delimited):
 <pre>
-&quot;-	+ L%C	%U	Unknown	%Y-%m-%d	%H:%M:%S
-	3PROXY	-	%n	%R	%r	%D	%O
-	%I	http	%1-1T	%2-2T	-	%E	-
-	-	Internal	External	0x0	Allowed&quot;
+&quot;- + L%C %U Unknown %Y-%m-%d %H:%M:%S
+ 3PROXY - %n %R %r %D %O
+ %I http %1-1T %2-2T - %E -
+ - Internal External 0x0 Allowed&quot;
 </pre>
 ISA 2000/2004 firewall FWSEXTD.log (fields are TAB-delimited):
 <pre>
-&quot;-	+ L%C	%U	unknown:0:0.0	N	%Y-%m-%d
-	%H:%M:%S	fwsrv	3PROXY	-	%n	%R	%r
-	%D	%O	%I	%r	TCP	Connect	-	-
-	-	%E	-	-	-	-	-&quot;
+&quot;- + L%C %U unknown:0:0.0 N %Y-%m-%d
+ %H:%M:%S fwsrv 3PROXY - %n %R %r
+ %D %O %I %r TCP Connect - -
+ - %E - - - - -&quot;
 </pre>
 HTTPD standard log (Apache and others):
 <p><font face="courier">
@@ -515,7 +515,7 @@ or a more compatible format without the error code:
 <p><font face="courier">
 &quot;-&quot;&quot;+_L%C - %U [%d/%o/%Y:%H:%M:%S %z] &quot;&quot;%T&quot;&quot; 200 %I&quot;
 </p>
-		<li><A NAME="LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</A>
+  <li><A NAME="LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>
 <p>
 3proxy is distributed in 2 variants: as a set of standalone modules (proxy,
 socks, pop3p, tcppm, udppm) and as a universal proxy server. These services are
@@ -552,7 +552,7 @@ except socks, which is started with port 3129.
 All logs are in the file /var/log/3proxy.log (with daily date modification and
 rotation). The 30 most recent files are stored.
 </p>
-		<li><A NAME="BIND">How to bind a service to a specific interface and port?</A>
+  <li><A NAME="BIND">How to bind a service to a specific interface and port?</a>
 <p>
 The -i option specifies the internal interface; -p specifies the listening port. No spaces are
 allowed. To bind the 'proxy' service to port 8080 on interfaces 192.168.1.1
@@ -606,17 +606,17 @@ tlspr supports both: for implicit TLS the destination host is taken from SNI and
 the -X option makes tlspr speak the plaintext protocol phase with the client (greeting, STARTTLS command) before
 upgrading both sides to TLS. Example:
 </p><pre>
-# https (implicit)
+&#35; https (implicit)
 tlspr -p443 -P443 -c1
-# imaps (implicit)
+&#35; imaps (implicit)
 tlspr -p993 -P993 -c1
-# submissions (implicit)
+&#35; submissions (implicit)
 tlspr -p465 -P465 -c1
-# imap STARTTLS (explicit)
+&#35; imap STARTTLS (explicit)
 tlspr -p143 -P143 -Ximap
-# submission STARTTLS (explicit)
+&#35; submission STARTTLS (explicit)
 tlspr -p587 -P587 -Xsmtp
-# pop3 STLS (explicit)
+&#35; pop3 STLS (explicit)
 tlspr -p110 -P110 -Xpop3
 </pre>
 <p>
@@ -705,15 +705,15 @@ nscache 65536
 nscache6 65536
 dnspr -p53
 
-# google
+&#35; google
 nsrecord smtp.gmail.com 10.0.0.1
 nsrecord imap.gmail.com 10.0.0.1
 nsrecord pop.gmail.com 10.0.0.1
-# mail.ru
+&#35; mail.ru
 nsrecord smtp.mail.ru 10.0.0.1
 nsrecord imap.mail.ru 10.0.0.1
 nsrecord pop.mail.ru 10.0.0.1
-# yandex.ru
+&#35; yandex.ru
 nsrecord smtp.yandex.ru 10.0.0.1
 nsrecord imap.yandex.ru 10.0.0.1
 nsrecord pop.yandex.ru 10.0.0.1
@@ -727,7 +727,7 @@ nscache6 65536
 dnspr -p53 -F10.0.0.1
 </pre>
   </p>
-		<li><a name="SSLPLUGIN"><i>How to set up TLS/SSL (https proxy, mTLS)</i></a>
+  <li><a name="SSLPLUGIN"><i>How to set up TLS/SSL (https proxy, mTLS)</i></a>
 <p>
 Since version 0.9.7, SSL/TLS support is built into 3proxy when compiled with OpenSSL
 (WITH_SSL). Previously available as SSLPlugin, the functionality is now integrated
@@ -820,15 +820,15 @@ ssl_nocli
 <p>
 This creates an HTTPS proxy (ssl_serv) that accepts TLS connections from clients. For parent proxy connections, user1's traffic goes through an https parent with TLS encryption (secure type), while user2's traffic goes through a regular socks5 parent without TLS. Secure parent types include: tcps, https, connects, connect+s, socks4s, socks5s, socks4+s, socks5+s, pop3s, smtps, ftps.
 </p>
-		<li><a name="CERTIFICATES"><i>How to create CA and certificates for SSL</i></a>
+  <li><a name="CERTIFICATES"><i>How to create CA and certificates for SSL</i></a>
 <p>
 <b>Creating a Certificate Authority (CA):</b>
 <br>For MITM or mTLS, you need a CA. Generate a CA private key and certificate:
 </p><pre>
-# Generate CA private key
+&#35; Generate CA private key
 openssl genrsa -out ca.key 4096
 
-# Generate CA certificate (valid for 10 years)
+&#35; Generate CA certificate (valid for 10 years)
 openssl req -x509 -new -nodes -key ca.key -sha256 -days 3650 \
     -subj "/C=US/ST=State/L=City/O=MyOrg/CN=My CA" \
     -out ca.crt
@@ -840,15 +840,15 @@ For MITM, import ca.crt into client browsers/OS as a trusted root CA.
 <b>Creating a server certificate for https:// proxy:</b>
 <br>The server certificate must have proper Subject Alternative Names (SAN):
 </p><pre>
-# Generate server private key
+&#35; Generate server private key
 openssl genrsa -out server.key 2048
 
-# Create a certificate signing request (CSR)
+&#35; Create a certificate signing request (CSR)
 openssl req -new -key server.key \
     -subj "/C=US/ST=State/L=City/O=MyOrg/CN=proxy.example.com" \
     -out server.csr
 
-# Create extensions file for SAN
+&#35; Create extensions file for SAN
 cat > server.ext << 'EOF'
 authorityKeyIdentifier=keyid,issuer
 basicConstraints=CA:FALSE
@@ -862,7 +862,7 @@ DNS.2 = proxy
 IP.1 = 192.168.1.100
 EOF
 
-# Sign the certificate with CA
+&#35; Sign the certificate with CA
 openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key \
     -CAcreateserial -out server.crt -days 365 -sha256 \
     -extfile server.ext
@@ -873,27 +873,27 @@ For a public https:// proxy, use a CA like Let's Encrypt instead of self-signed.
 <p>
 <b>Creating a client certificate for mTLS:</b>
 </p><pre>
-# Generate client private key
+&#35; Generate client private key
 openssl genrsa -out client1.key 2048
 
-# Create CSR
+&#35; Create CSR
 openssl req -new -key client1.key \
     -subj "/C=US/ST=State/L=City/O=MyOrg/CN=client1" \
     -out client1.csr
 
-# Create extensions file
+&#35; Create extensions file
 cat > client.ext << 'EOF'
 basicConstraints=CA:FALSE
 keyUsage = digitalSignature, nonRepudiation, keyEncipherment
 extendedKeyUsage = clientAuth
 EOF
 
-# Sign with CA
+&#35; Sign with CA
 openssl x509 -req -in client1.csr -CA ca.crt -CAkey ca.key \
     -CAcreateserial -out client1.crt -days 365 -sha256 \
     -extfile client.ext
 
-# Create PKCS#12 bundle for browser import
+&#35; Create PKCS&#35;12 bundle for browser import
 openssl pkcs12 -export -out client1.p12 \
     -inkey client1.key -in client1.crt -certfile ca.crt
 </pre>
@@ -903,15 +903,15 @@ Import client1.p12 into the client browser or OS certificate store.
 <p>
 <b>Quick setup script for development/testing:</b>
 </p><pre>
-#!/bin/sh
-# Creates CA, server, and client certificates for SSLPlugin testing
+&#35;!/bin/sh
+&#35; Creates CA, server, and client certificates for SSLPlugin testing
 
-# CA
+&#35; CA
 openssl genrsa -out ca.key 4096
 openssl req -x509 -new -nodes -key ca.key -sha256 -days 3650 \
     -subj "/CN=3proxy CA" -out ca.crt
 
-# Server
+&#35; Server
 openssl genrsa -out server.key 2048
 openssl req -new -key server.key -subj "/CN=localhost" -out server.csr
 cat > server.ext << 'EOF'
@@ -923,7 +923,7 @@ EOF
 openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key \
     -CAcreateserial -out server.crt -days 365 -sha256 -extfile server.ext
 
-# Client
+&#35; Client
 openssl genrsa -out client.key 2048
 openssl req -new -key client.key -subj "/CN=client" -out client.csr
 cat > client.ext << 'EOF'
@@ -935,7 +935,7 @@ openssl x509 -req -in client.csr -CA ca.crt -CAkey ca.key \
 openssl pkcs12 -export -out client.p12 -passout pass: \
     -inkey client.key -in client.crt -certfile ca.crt
 </pre>
-		<li><a name="PCRE"><i>How to use PCRE filtering (regular expressions)</i></a>
+  <li><a name="PCRE"><i>How to use PCRE filtering (regular expressions)</i></a>
 <p>
 Since version 0.9.7, PCRE (Perl Compatible Regular Expressions) filtering is built into
 3proxy when compiled with PCRE2 support (WITH_PCRE). Previously available as PCREPlugin,
@@ -980,13 +980,13 @@ matches the connection data.
 <p>
 <b>Examples:</b>
 </p><pre>
-# Block requests containing specific keywords for certain users
+&#35; Block requests containing specific keywords for certain users
 pcre request deny "porn|sex" user1,user2,user3 192.168.0.0/16
 
-# Block responses with specific content type
+&#35; Block responses with specific content type
 pcre srvheader deny "Content-type: application"
 
-# Replace content in both directions (censorship)
+&#35; Replace content in both directions (censorship)
 pcre_rewrite clidata,srvdata dunno "porn|sex|pussy" "***" baduser
 pcre_extend deny * 192.168.0.1/16
 </pre>
@@ -994,11 +994,11 @@ pcre_extend deny * 192.168.0.1/16
 <b>Note:</b> Regular expressions don't require authentication and cannot replace
 authentication and/or allow/deny ACLs.
 </p>
-		<li><A NAME="AUTH">How to limit service access</A>
+  <li><A NAME="AUTH">How to limit service access</a>
 <p>
 First, always specify the internal interface to accept incoming connections with the
 'internal' configuration command or '-i' service command. (See
-<A HREF="#LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</A>). If
+<A HREF="#LAUNCH">How to start any of the proxy services (HTTP, SOCKS, etc.)</a>). If
 no internal interface is specified, your proxy will act as an open proxy.
 <p>It's also important to specify the external interface to prevent access to the
 internal network with 'external' or -e.
@@ -1040,7 +1040,7 @@ socks
 
 It's possible to authorize access by client IP address, IP address or requested resource,
 target port, time, etc., after authentication.
-(See <A HREF="#ACL">How to limit resource access</A>).
+(See <A HREF="#ACL">How to limit resource access</a>).
 </p><p>Since version 0.6, double authentication is possible, e.g.:
 <pre>
 auth iponly strong
@@ -1079,7 +1079,7 @@ critical resources, such as web administration.
   auth cache strong</pre>
   the user will not be able to use more than a single IP during the cache time (120 sec).
   </p>
-		<li><A NAME="USERS">How to create a user list</A>
+  <li><A NAME="USERS">How to create a user list</a>
 <p>
 The user list is created with the 'users' command.
 <pre>
@@ -1097,10 +1097,10 @@ Please note the usage of quotation marks: they're required to escape the $ sign,
 which is otherwise used as a file inclusion macro.
 The following password types are available:
 <ul>
-	<li>No password type: use system authentication.
-	<li>CL - cleartext password
-	<li>CR - crypt password; only MD5 crypt passwords are supported
-	<li>NT - NT-hashed (MD4) passwords in hex, as used in pwdump or SAMBA
+ <li>No password type: use system authentication.
+ <li>CL - cleartext password
+ <li>CR - crypt password; only MD5 crypt passwords are supported
+ <li>NT - NT-hashed (MD4) passwords in hex, as used in pwdump or SAMBA
 </ul>
 NT and crypt passwords can be used to import accounts from Windows/SAMBA or
 Unix. For Windows, you can use the pwdump family of utilities.
@@ -1118,7 +1118,7 @@ It's possible to create NT and crypt passwords with the 3proxy_crypt utility inc
 in the distribution.
 <br>The user list is system-wide. To manage user access to a specific service, use ACLs.
 </p>
-		<li><A NAME="ACL">How to limit user access to resources</A>
+  <li><A NAME="ACL">How to limit user access to resources</a>
 <p>
 The commands allow, deny, and flush are used to manage ACLs:
 <p><font face="courier">
@@ -1130,55 +1130,55 @@ allow &lt;userlist&gt; &lt;sourcelist&gt; &lt;targetlist&gt; &lt;targetportlist&
 The 'flush' command is used to finish with the existing ACL and start a new one.
 It's required to have different ACLs for different services.
 'allow' is used to allow a connection, and 'deny' to deny a connection. The 'allow'
-command can be extended by the 'parent' command to manage redirections (see <A href="#REDIR">How to manage redirections</A>). If the ACL
+command can be extended by the 'parent' command to manage redirections (see <A href="#REDIR">How to manage redirections</a>). If the ACL
 is empty, it allows everything. If the ACL is not empty, the first matching ACL entry
 is searched for the user request, and the ACL action (allow or deny) is performed. If
 no matching record is found, the connection is denied, and the user will be asked to
 re-authenticate (prompted for username/password). To prevent this prompt,
 add 'deny *' to the end of the list.
 <ul>
-	<li>&lt;userlist&gt; - comma-delimited list of users
-	<li>&lt;sourcelist&gt; - comma-delimited list of source (client) networks.
-		Networks can be defined as a single IP address or in CIDR form
-		xxx.yyy.zzz.mmm/l, where l is the length of the network mask
-		(a number of non-zero bits). 192.168.1.0/24
-		means a network with a 255.255.255.0 mask.
-	<li>&lt;targetlist&gt; - comma-delimited list of target (server) networks.
-		In 3proxy 0.6 and above, it's allowed to use hostnames with wildmasks
-		in the targetlist. A wildmask may only appear at the beginning or at the
-		end of the hostname, e.g.,
-		192.168.0.0/16,www.example.com,*wrongsite.com,*wrongcontent*.
-	<li>&lt;targetportlist&gt; - comma-delimited list of ports.
-		It's possible to define port ranges with -, e.g., 80,1024-65535
-		means port 80 and all unprivileged ports.
-	<li>&lt;commandlist&gt; - the list of allowed actions:
-<br>		CONNECT	- establish an outgoing TCP connection, e.g., POP3 or SOCKSv5
-<br>		BIND - allow an incoming TCP connection (SOCKSv5)
-<br>		UDPASSOC - create a UDP association (SOCKSv5)
-<br>		ICMPASSOC - create an ICMP association (not implemented)
-<br>		HTTP_GET - HTTP GET request (HTTP proxy)
-<br>		HTTP_PUT - HTTP PUT request (HTTP proxy)
-<br>		HTTP_POST - HTTP POST request (HTTP proxy)
-<br>		HTTP_HEAD - HTTP HEAD request (HTTP proxy)
-<br>		HTTP_CONNECT - HTTP CONNECT, aka HTTPS request (HTTP proxy)
-<br>		HTTP_OTHER - another HTTP request (HTTP proxy)
-<br>		HTTP - any HTTP request except HTTP_CONNECT (HTTP proxy)
-<br>		HTTPS - alias for HTTP_CONNECT (HTTP proxy)
-<br>		FTP_GET - FTP get request (http, ftp proxy)
-<br>		FTP_PUT - FTP put request (ftp proxy)
-<br>		FTP_LIST - FTP list request (http, ftp proxy)
-<br>		FTP - any FTP request
-<br>		ADMIN - administration interface access
+ <li>&lt;userlist&gt; - comma-delimited list of users
+ <li>&lt;sourcelist&gt; - comma-delimited list of source (client) networks.
+  Networks can be defined as a single IP address or in CIDR form
+  xxx.yyy.zzz.mmm/l, where l is the length of the network mask
+  (a number of non-zero bits). 192.168.1.0/24
+  means a network with a 255.255.255.0 mask.
+ <li>&lt;targetlist&gt; - comma-delimited list of target (server) networks.
+  In 3proxy 0.6 and above, it's allowed to use hostnames with wildmasks
+  in the targetlist. A wildmask may only appear at the beginning or at the
+  end of the hostname, e.g.,
+  192.168.0.0/16,www.example.com,*wrongsite.com,*wrongcontent*.
+ <li>&lt;targetportlist&gt; - comma-delimited list of ports.
+  It's possible to define port ranges with -, e.g., 80,1024-65535
+  means port 80 and all unprivileged ports.
+ <li>&lt;commandlist&gt; - the list of allowed actions:
+<br>  CONNECT - establish an outgoing TCP connection, e.g., POP3 or SOCKSv5
+<br>  BIND - allow an incoming TCP connection (SOCKSv5)
+<br>  UDPASSOC - create a UDP association (SOCKSv5)
+<br>  ICMPASSOC - create an ICMP association (not implemented)
+<br>  HTTP_GET - HTTP GET request (HTTP proxy)
+<br>  HTTP_PUT - HTTP PUT request (HTTP proxy)
+<br>  HTTP_POST - HTTP POST request (HTTP proxy)
+<br>  HTTP_HEAD - HTTP HEAD request (HTTP proxy)
+<br>  HTTP_CONNECT - HTTP CONNECT, aka HTTPS request (HTTP proxy)
+<br>  HTTP_OTHER - another HTTP request (HTTP proxy)
+<br>  HTTP - any HTTP request except HTTP_CONNECT (HTTP proxy)
+<br>  HTTPS - alias for HTTP_CONNECT (HTTP proxy)
+<br>  FTP_GET - FTP get request (http, ftp proxy)
+<br>  FTP_PUT - FTP put request (ftp proxy)
+<br>  FTP_LIST - FTP list request (http, ftp proxy)
+<br>  FTP - any FTP request
+<br>  ADMIN - administration interface access
 <p>
-	<li>&lt;weekdays&gt; - weekday numbers or periods (0 or 7 means Sunday, 1 is Monday, 1-5 means Monday through Friday).
-	<li>&lt;timeperiodlist&gt; - a list of time periods in HH:MM:SS-HH:MM:SS format. For example,
-		00:00:00-08:00:00,17:00:00-24:00:00 lists non-working hours.
+ <li>&lt;weekdays&gt; - weekday numbers or periods (0 or 7 means Sunday, 1 is Monday, 1-5 means Monday through Friday).
+ <li>&lt;timeperiodlist&gt; - a list of time periods in HH:MM:SS-HH:MM:SS format. For example,
+  00:00:00-08:00:00,17:00:00-24:00:00 lists non-working hours.
 
 </ul>
 * in an ACL means &quot;any&quot;.
 Usage examples can be found in 3proxy.cfg.sample.
 </p>
-		<li><A NAME="REDIR">How to manage redirections</A>
+  <li><A NAME="REDIR">How to manage redirections</a>
 <p>
 Redirections are useful to, e.g., forward requests from specific clients
 to different servers or proxy servers. Additionally, redirections are useful
@@ -1237,22 +1237,22 @@ auth iponly
 allow * * * 80,8080-8088
 parent 1000 http 0.0.0.0 0
 allow * * * 80,8080-8088
-#redirect ports 80 and 8080-8088 to local HTTP proxy
-#Second allow is required, because ACLs are checked
-#twice: first time by socks and second by http proxy.
+&#35;redirect ports 80 and 8080-8088 to local HTTP proxy
+&#35;Second allow is required, because ACLs are checked
+&#35;twice: first time by socks and second by http proxy.
 
 allow * * * 21,2121
 parent 1000 ftp 0.0.0.0 0
 allow * * * 21,2121
-#redirect ports 21 and 2121 to local
-#ftp proxy
+&#35;redirect ports 21 and 2121 to local
+&#35;ftp proxy
 
 
 allow *
-#allow the rest of connections directly
+&#35;allow the rest of connections directly
 
 socks
-#now let the socks server start
+&#35;now let the socks server start
 </pre>
 
 <p><i>Q: How does it affect different ACL rules?</i></p>
@@ -1260,20 +1260,20 @@ A: After local redirections, rules are applied again to the protocol-level reque
 <pre>
 allow * * * 80,8080-8088
 parent 1000 http 0.0.0.0 0
-#redirect http traffic to internal proxy
+&#35;redirect http traffic to internal proxy
 
 allow * * $c:\3proxy\local.nets 80,8080-8088
-#allow direct access to local.nets networks
+&#35;allow direct access to local.nets networks
 allow * * * 80,8080-8088
 parent 1000 http proxy.3proxy.org 3128
-#use parent caching proxy for the rest of the networks
+&#35;use parent caching proxy for the rest of the networks
 
 allow *
-#allow direct connections for the rest of socks
-#requests
+&#35;allow direct connections for the rest of socks
+&#35;requests
 </pre>
 
-		<li><A NAME="ROUNDROBIN">How to balance traffic between multiple external channels?</A>
+  <li><A NAME="ROUNDROBIN">How to balance traffic between multiple external channels?</a>
 <p>
 The proxy itself doesn't manage network-level routing. The only way to control
 the outgoing channel is to select the external interface. It's possible to make
@@ -1302,7 +1302,7 @@ for Windows:
 If you don't have a second address yet, just add it. Under Linux/Unix, it's better
 to use source routing.
 </p>
-		<li><A NAME="CHAIN">How to manage proxy chains</A>
+  <li><A NAME="CHAIN">How to manage proxy chains</a>
 <p>
 The parent command may also be used to build proxy chains. In this case,
 multiple 'parent' commands are used for a single 'allow' rule with different
@@ -1338,7 +1338,7 @@ the second hop is 192.168.20.1, and the 3rd one is either 192.168.30.1 with a pr
 of 30% or 192.168.40.1 with a probability of 70%.
 </p>
 
-		<li><A NAME="BANDLIM">How to limit bandwidth</A>
+  <li><A NAME="BANDLIM">How to limit bandwidth</a>
 <p>
 3proxy supports bandwidth filters. Use the bandlimin/bandlimout and
 nobandlimin/nobandlimout commands to manage filters. 'in' means incoming and 'out' means outgoing traffic.
@@ -1368,7 +1368,7 @@ In this example:
 mail traffic from POP3 servers bypasses the pipe and has no bandwidth
 limitation.
 </p>
-		<li><A NAME="TRAFLIM">How to limit traffic amount</A>
+  <li><A NAME="TRAFLIM">How to limit traffic amount</a>
 <p>
 <p><font face="courier">
 counter &lt;filename&gt; &lt;type&gt; &lt;reportpath&gt;
@@ -1428,7 +1428,7 @@ allowed traffic in megabytes (MB). nocountin allows you to set exclusions.
   Any service may be configured with -4, -46, -64, or -6 options to specify the desired
   priority for name-to-IPv4/IPv6 address resolution (IPv4 only, IPv4 priority,
   IPv6 priority, IPv6 only).
-  </p>	
+  </p> 
   <li><a name="CONNBACK"><i>How to use connect back</i></a>
   <p>
   For example, a user needs access from an external network to a proxy server located
@@ -1499,24 +1499,24 @@ proxy -p3128 -OcTCP_NODELAY,TCP_MAXSEG -OsTCP_NODELAY,TCP_MAXSEG
   to avoid fragmentation in VPN tunnels or to work around MTU issues with certain
   network paths.
   </p>
-	</ul>
+ </ul>
 
 <hr>
-	<li><A NAME="CLIENT">Client configuration</A>
+ <li><A NAME="CLIENT">Client configuration</a>
 <p>
 <hr>
-	<li><A NAME="ADMIN">Administering and information analysis</A>
+ <li><A NAME="ADMIN">Administering and information analysis</a>
 <p>
-	<ul>
-		<li><A NAME="NEWVERSION">How to obtain latest 3proxy version</A>
+ <ul>
+  <li><A NAME="NEWVERSION">How to obtain latest 3proxy version</a>
 <p>
 The latest version of 3proxy may be obtained
-<A HREF="https://3proxy.org/">here</A>.
+<A HREF="https://3proxy.org/">here</a>.
 A new version may have changes and incompatibilities with the previous one in file
 formats or commands. Please read the CHANGELOG file and other documentation
 before installing a new version.
 </p>
-		<li><A NAME="NTSERVICE">How to control 3proxy service under Windows NT/2000/XP</A>
+  <li><A NAME="NTSERVICE">How to control 3proxy service under Windows NT/2000/XP</a>
 <p>
 If installed as a system service, 3proxy understands Windows service commands
 for START, STOP, PAUSE, and RESUME. If the service is PAUSEd, no new connections
@@ -1526,44 +1526,44 @@ completely if you have changed any configuration.
 
 You can control the 3proxy service via "Services" administration or via the "net" command:
 <pre>
-	net start 3proxy
-	net stop 3proxy
-	net pause 3proxy
-	net continue 3proxy
+ net start 3proxy
+ net stop 3proxy
+ net pause 3proxy
+ net continue 3proxy
 </pre>
 </p>
-		<li><A NAME="ERRORS">Log error codes reference</A>
+  <li><A NAME="ERRORS">Log error codes reference</a>
 <p>
-	<ul>
-		<li>0 - Operation successfully completed (connection
-			was closed by one of the peers)
-		<li>1-9 - AUTHENTICATION ERRORS
-		<li>1 - Access denied by ACL (deny)
-		<li>2 - Redirection (should not appear)
-		<li>3 - No ACL found, denied by default
-		<li>4 - auth=strong and no username in request
-		<li>5 - auth=strong and no matching username in configuration
-		<li>6 - User found, wrong password (cleartext)
-		<li>7 - User found, wrong password (crypt)
-		<li>8 - User found, wrong password (NT)
-		<li>9 - Redirection data not found (should not appear)
-		<li>10 - Traffic limit exceeded
-		<li>11-19 - CONNECTION ERRORS
-		<li>11 - failed to create socket()
-		<li>12 - failed to bind()
-		<li>13 - failed to connect()
-		<li>14 - failed to getpeername()
-		<li>20-29 - COMMON ERRORS
-		<li>21 - memory allocation failed
-		<li>30-39 - CONNECT PROXY REDIRECTION ERRORS
-		<li>31 - failed to request HTTP CONNECT proxy
-		<li>32 - CONNECT proxy connection timed out or wrong reply
-		<li>33 - CONNECT proxy fails to establish connection
-		<li>34 - CONNECT proxy timed out or closed connection
-		<li>40-49 - SOCKS4 PROXY REDIRECTION ERRORS
-		<li>50-69 - SOCKS5 PROXY REDIRECTION ERRORS
-		<li>70-79 PARENT PROXY CONNECTION ERRORS (identical to 1x)
-		<li>90-99 - established connection errors
+ <ul>
+  <li>0 - Operation successfully completed (connection
+   was closed by one of the peers)
+  <li>1-9 - AUTHENTICATION ERRORS
+  <li>1 - Access denied by ACL (deny)
+  <li>2 - Redirection (should not appear)
+  <li>3 - No ACL found, denied by default
+  <li>4 - auth=strong and no username in request
+  <li>5 - auth=strong and no matching username in configuration
+  <li>6 - User found, wrong password (cleartext)
+  <li>7 - User found, wrong password (crypt)
+  <li>8 - User found, wrong password (NT)
+  <li>9 - Redirection data not found (should not appear)
+  <li>10 - Traffic limit exceeded
+  <li>11-19 - CONNECTION ERRORS
+  <li>11 - failed to create socket()
+  <li>12 - failed to bind()
+  <li>13 - failed to connect()
+  <li>14 - failed to getpeername()
+  <li>20-29 - COMMON ERRORS
+  <li>21 - memory allocation failed
+  <li>30-39 - CONNECT PROXY REDIRECTION ERRORS
+  <li>31 - failed to request HTTP CONNECT proxy
+  <li>32 - CONNECT proxy connection timed out or wrong reply
+  <li>33 - CONNECT proxy fails to establish connection
+  <li>34 - CONNECT proxy timed out or closed connection
+  <li>40-49 - SOCKS4 PROXY REDIRECTION ERRORS
+  <li>50-69 - SOCKS5 PROXY REDIRECTION ERRORS
+  <li>70-79 PARENT PROXY CONNECTION ERRORS (identical to 1x)
+  <li>90-99 - established connection errors
 <li>since 0.9
     <li>90 - unexpected system error (should not happen)
     <li>91 - unexpected poll error (should not happen)
@@ -1574,31 +1574,31 @@ You can control the 3proxy service via "Services" administration or via the "net
     <li>96 - dirty connection termination by server (or networking issue)
     <li>97 - dirty connection termination by both client and server (probably networking issue)
 <li>prior to 0.9:
-		<li>90 - socket error or connection broken
-		<li>91 - TCP/IP common failure
-		<li>92 - connection timed out
-		<li>93 - error on reading data from server
-		<li>94 - error on reading data from client
-		<li>95 - timeout from bandlimin/bandlimout limitations
-		<li>96 - error on sending data to client
-		<li>97 - error on sending data to server
-		<li>98 - server data limit (should not appear)
-		<li>99 - client data limit (should not appear)
-		<li>100 - HOST NOT FOUND
-		<li>200-299 - UDP portmapper specific bugs
-		<li>300-399 - TCP portmapper specific bugs
-		<li>400-499 - SOCKS proxy specific bugs
-		<li>500-599 - HTTP proxy specific bugs
-		<li>600-699 - POP3 proxy specific bugs
-		<li>999 - NOT IMPLEMENTED
-	</ul>
+  <li>90 - socket error or connection broken
+  <li>91 - TCP/IP common failure
+  <li>92 - connection timed out
+  <li>93 - error on reading data from server
+  <li>94 - error on reading data from client
+  <li>95 - timeout from bandlimin/bandlimout limitations
+  <li>96 - error on sending data to client
+  <li>97 - error on sending data to server
+  <li>98 - server data limit (should not appear)
+  <li>99 - client data limit (should not appear)
+  <li>100 - HOST NOT FOUND
+  <li>200-299 - UDP portmapper specific bugs
+  <li>300-399 - TCP portmapper specific bugs
+  <li>400-499 - SOCKS proxy specific bugs
+  <li>500-599 - HTTP proxy specific bugs
+  <li>600-699 - POP3 proxy specific bugs
+  <li>999 - NOT IMPLEMENTED
+ </ul>
 </p>
-	</ul>
+ </ul>
 <hr>
-	<li><A NAME="QUEST">How to ask a question not in How To?</A>
+ <li><A NAME="QUEST">How to ask a question not in How To?</a>
 <p>
-	Ask it in <A HREF="https://github.com/z3APA3A/3proxy/issues">Github</A>.
-	Please read this document before asking a question.
+ Ask it in <A HREF="https://github.com/z3APA3A/3proxy/issues">Github</a>.
+ Please read this document before asking a question.
  </ul>
 
 </ul>

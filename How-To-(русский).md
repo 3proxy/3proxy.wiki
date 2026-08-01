@@ -210,16 +210,16 @@
   <b>Управление службой через launchd:</b>
   <br>После установки через cmake службой можно управлять с помощью launchctl:
   <pre>
-  # Загрузить и запустить службу
+  &#35; Загрузить и запустить службу
   sudo launchctl load /Library/LaunchDaemons/org.3proxy.3proxy.plist
 
-  # Остановить службу
+  &#35; Остановить службу
   sudo launchctl stop org.3proxy.3proxy
 
-  # Запустить службу
+  &#35; Запустить службу
   sudo launchctl start org.3proxy.3proxy
 
-  # Выгрузить и отключить службу
+  &#35; Выгрузить и отключить службу
   sudo launchctl unload /Library/LaunchDaemons/org.3proxy.3proxy.plist</pre>
   Служба запускается от имени пользователя <code>proxy</code> (создаётся при установке).
   Файл конфигурации: <code>/etc/3proxy/3proxy.cfg</code>
@@ -259,7 +259,7 @@
 <ul>
   <li><a name="NOTHING">Как заставить прокси работать</a></li>
   <p>
-	Для работы требуется корректный файл конфигурации. Если прокси не запускается, значит в конфигурации есть ошибка.
+ Для работы требуется корректный файл конфигурации. Если прокси не запускается, значит в конфигурации есть ошибка.
   </p>
   <li><a name="LIMITS">Как заставить работать ограничения (контроль доступа, ограничения ширины канала, счетчики и т.п.)</a></li>
   <p>
@@ -388,7 +388,7 @@
   -l@ident</pre>
   соответствуют ведению журнала через syslog с идентификатором ident.
   <pre>
-  log &connstring</pre>
+  log &connstring;</pre>
   соответствует ведению журнала через ODBC, connstring задается в формате
   datasource,username,password (последние два параметра опциональны, если
   datasource не требует или уже содержит сведения для авторизации). При этом
@@ -443,33 +443,33 @@
   время и даты, L - текущее локальное время, G - абсолютное время по
   Гринвичу. Строка формата может содержать следующие модификаторы:
   <ul>
-    <li>	 %y - Год (последние две цифры)
-    <li>	 %Y - Год (четырехзначный)
-    <li>	 %m - Номер месяца (01-12)
-    <li>	 %o - Трехбуквенная аббревиатура месяца
-    <li>	 %d - День (01-31)
-    <li>	 %H - Час (00-23)
-    <li>	 %M - Минута (00-59)
-    <li>	 %S - Секунда (00-59)
-    <li>	 %t - Временная метка (число секунд с 00:00:00 1 января 1970 г. по Гринвичу)
-    <li>	 %. - Миллисекунды
-    <li>	 %z - Временная зона в почтовом формате (от Гринвича, '+' восток, '-' запад ЧЧММ), например, Московское зимнее время +0300.
-    <li>	 %U - Имя пользователя ('-', если отсутствует).
-    <li>	 %N - Название прокси сервиса (PROXY, SOCKS, POP3P, и т.д.)
-    <li>	 %p - Порт прокси сервиса
-    <li>	 %E - Код ошибки (см. <a href="#ERRORS">Коды ошибок в журнале</a>)
-    <li>	 %C - IP клиента
-    <li>	 %c - Порт клиента
-    <li>	 %R - IP сервера (исходящего соединения по запросу клиента)
-    <li>	 %r - Порт сервера (исходящего соединения по запросу клиента)
-    <li>	 %Q – IP, запрошенный клиентом
-    <li>	 %q – Порт, запрошенный клиентом
-    <li>	 %I - Принято байт от сервера
-    <li>	 %O - Отправлено байт на сервер
-    <li>	 %n - Имя хоста из запроса
-    <li>	 %h - Число звеньев до конечного сервера (при использовании перенаправлений или чейнинга
+    <li>  %y - Год (последние две цифры)
+    <li>  %Y - Год (четырехзначный)
+    <li>  %m - Номер месяца (01-12)
+    <li>  %o - Трехбуквенная аббревиатура месяца
+    <li>  %d - День (01-31)
+    <li>  %H - Час (00-23)
+    <li>  %M - Минута (00-59)
+    <li>  %S - Секунда (00-59)
+    <li>  %t - Временная метка (число секунд с 00:00:00 1 января 1970 г. по Гринвичу)
+    <li>  %. - Миллисекунды
+    <li>  %z - Временная зона в почтовом формате (от Гринвича, '+' восток, '-' запад ЧЧММ), например, Московское зимнее время +0300.
+    <li>  %U - Имя пользователя ('-', если отсутствует).
+    <li>  %N - Название прокси сервиса (PROXY, SOCKS, POP3P, и т.д.)
+    <li>  %p - Порт прокси сервиса
+    <li>  %E - Код ошибки (см. <a href="#ERRORS">Коды ошибок в журнале</a>)
+    <li>  %C - IP клиента
+    <li>  %c - Порт клиента
+    <li>  %R - IP сервера (исходящего соединения по запросу клиента)
+    <li>  %r - Порт сервера (исходящего соединения по запросу клиента)
+    <li>  %Q – IP, запрошенный клиентом
+    <li>  %q – Порт, запрошенный клиентом
+    <li>  %I - Принято байт от сервера
+    <li>  %O - Отправлено байт на сервер
+    <li>  %n - Имя хоста из запроса
+    <li>  %h - Число звеньев до конечного сервера (при использовании перенаправлений или чейнинга
     см. <a href="#CHAIN">Как составлять цепочки прокси</a>)
-    <li>	 %T – Текст, специфичный для прокси сервиса (например, запрошенный URL).
+    <li>  %T – Текст, специфичный для прокси сервиса (например, запрошенный URL).
     Можно использовать %X-YT, где X и Y положительные числа, тогда
     отображаются только поля с X по Y текста. Поля считаются разделенными
     пробельным символом.
@@ -503,22 +503,22 @@
   DIRECT/%R application/unknown&quot;</pre>
   Формат ISA 2000 proxy WEBEXTD.LOG (поля разделены табуляцией):
   <pre>
-  &quot;-	+ L%C	%U	Unknown	Y	%Y-%m-%d	%H:%M:%S
-  w3proxy	3PROXY	-	%n	%R	%r	%D
-  %O	%I	http	TCP	%1-1T	%2-2T	-	-
-  %E	-	-	-&quot;</pre>
+  &quot;- + L%C %U Unknown Y %Y-%m-%d %H:%M:%S
+  w3proxy 3PROXY - %n %R %r %D
+  %O %I http TCP %1-1T %2-2T - -
+  %E - - -&quot;</pre>
   Формат ISA 2004 proxy WEB.w3c (поля разделены табуляцией):
   <pre>
-  &quot;-	+ L%C	%U	Unknown	%Y-%m-%d	%H:%M:%S
-  3PROXY	-	%n	%R	%r	%D	%O
-  %I	http	%1-1T	%2-2T	-	%E	-
-  -	Internal	External	0x0	Allowed&quot;</pre>
+  &quot;- + L%C %U Unknown %Y-%m-%d %H:%M:%S
+  3PROXY - %n %R %r %D %O
+  %I http %1-1T %2-2T - %E -
+  - Internal External 0x0 Allowed&quot;</pre>
   Формат ISA 2000/2004 firewall FWSEXTD.log (поля разделены табуляцией):
   <pre>
-  &quot;-	+ L%C	%U	unknown:0:0.0	N	%Y-%m-%d
-  %H:%M:%S	fwsrv	3PROXY	-	%n	%R	%r
-  %D	%O	%I	%r	TCP	Connect	-	-
-  -	%E	-	-	-	-	-&quot;</pre>
+  &quot;- + L%C %U unknown:0:0.0 N %Y-%m-%d
+  %H:%M:%S fwsrv 3PROXY - %n %R %r
+  %D %O %I %r TCP Connect - -
+  - %E - - - - -&quot;</pre>
   Стандартный лог HTTPD (Apache и другие):
   <pre>
   &quot;-&quot;&quot;+_L%C - %U [%d/%o/%Y:%H:%M:%S %z] &quot;&quot;%T&quot;&quot; %E %I&quot;</pre>
@@ -614,17 +614,17 @@ tlspr поддерживает оба варианта: для implicit TLS хо
 опция -X заставляет tlspr говорить с клиентом на plaintext-фазе протокола (приветствие, команда STARTTLS) перед
 поднятием TLS с обеих сторон. Пример:
 </p><pre>
-# https (implicit)
+&#35; https (implicit)
 tlspr -p443 -P443 -c1
-# imaps (implicit)
+&#35; imaps (implicit)
 tlspr -p993 -P993 -c1
-# submissions (implicit)
+&#35; submissions (implicit)
 tlspr -p465 -P465 -c1
-# imap STARTTLS (explicit)
+&#35; imap STARTTLS (explicit)
 tlspr -p143 -P143 -Ximap
-# submission STARTTLS (explicit)
+&#35; submission STARTTLS (explicit)
 tlspr -p587 -P587 -Xsmtp
-# pop3 STLS (explicit)
+&#35; pop3 STLS (explicit)
 tlspr -p110 -P110 -Xpop3
 </pre>
 <p>
@@ -714,15 +714,15 @@ nscache 65536
 nscache6 65536
 dnspr -p53
 
-# google
+&#35; google
 nsrecord smtp.gmail.com 10.0.0.1
 nsrecord imap.gmail.com 10.0.0.1
 nsrecord pop.gmail.com 10.0.0.1
-# mail.ru
+&#35; mail.ru
 nsrecord smtp.mail.ru 10.0.0.1
 nsrecord imap.mail.ru 10.0.0.1
 nsrecord pop.mail.ru 10.0.0.1
-# yandex.ru
+&#35; yandex.ru
 nsrecord smtp.yandex.ru 10.0.0.1
 nsrecord imap.yandex.ru 10.0.0.1
 nsrecord pop.yandex.ru 10.0.0.1
@@ -835,10 +835,10 @@ ssl_nocli
 <b>Создание удостоверяющего центра (CA):</b>
 <br>Для MITM или mTLS требуется CA. Сгенерируйте закрытый ключ CA и сертификат:
 </p><pre>
-# Генерация закрытого ключа CA
+&#35; Генерация закрытого ключа CA
 openssl genrsa -out ca.key 4096
 
-# Генерация сертификата CA (действителен 10 лет)
+&#35; Генерация сертификата CA (действителен 10 лет)
 openssl req -x509 -new -nodes -key ca.key -sha256 -days 3650 \
     -subj "/C=RU/ST=Region/L=City/O=MyOrg/CN=My CA" \
     -out ca.crt
@@ -850,15 +850,15 @@ openssl req -x509 -new -nodes -key ca.key -sha256 -days 3650 \
 <b>Создание серверного сертификата для https:// прокси:</b>
 <br>Серверный сертификат должен иметь правильные альтернативные имена (SAN):
 </p><pre>
-# Генерация закрытого ключа сервера
+&#35; Генерация закрытого ключа сервера
 openssl genrsa -out server.key 2048
 
-# Создание запроса на подпись сертификата (CSR)
+&#35; Создание запроса на подпись сертификата (CSR)
 openssl req -new -key server.key \
     -subj "/C=RU/ST=Region/L=City/O=MyOrg/CN=proxy.example.com" \
     -out server.csr
 
-# Создание файла расширений для SAN
+&#35; Создание файла расширений для SAN
 cat > server.ext << 'EOF'
 authorityKeyIdentifier=keyid,issuer
 basicConstraints=CA:FALSE
@@ -872,7 +872,7 @@ DNS.2 = proxy
 IP.1 = 192.168.1.100
 EOF
 
-# Подписание сертификата CA
+&#35; Подписание сертификата CA
 openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key \
     -CAcreateserial -out server.crt -days 365 -sha256 \
     -extfile server.ext
@@ -883,27 +883,27 @@ openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key \
 <p>
 <b>Создание клиентского сертификата для mTLS:</b>
 </p><pre>
-# Генерация закрытого ключа клиента
+&#35; Генерация закрытого ключа клиента
 openssl genrsa -out client1.key 2048
 
-# Создание CSR
+&#35; Создание CSR
 openssl req -new -key client1.key \
     -subj "/C=RU/ST=Region/L=City/O=MyOrg/CN=client1" \
     -out client1.csr
 
-# Создание файла расширений
+&#35; Создание файла расширений
 cat > client.ext << 'EOF'
 basicConstraints=CA:FALSE
 keyUsage = digitalSignature, nonRepudiation, keyEncipherment
 extendedKeyUsage = clientAuth
 EOF
 
-# Подписание CA
+&#35; Подписание CA
 openssl x509 -req -in client1.csr -CA ca.crt -CAkey ca.key \
     -CAcreateserial -out client1.crt -days 365 -sha256 \
     -extfile client.ext
 
-# Создание PKCS#12 для импорта в браузер
+&#35; Создание PKCS&#35;12 для импорта в браузер
 openssl pkcs12 -export -out client1.p12 \
     -inkey client1.key -in client1.crt -certfile ca.crt
 </pre>
@@ -913,15 +913,15 @@ openssl pkcs12 -export -out client1.p12 \
 <p>
 <b>Скрипт быстрой настройки для разработки/тестирования:</b>
 </p><pre>
-#!/bin/sh
-# Создаёт CA, серверный и клиентский сертификаты для тестирования SSLPlugin
+&#35;!/bin/sh
+&#35; Создаёт CA, серверный и клиентский сертификаты для тестирования SSLPlugin
 
-# CA
+&#35; CA
 openssl genrsa -out ca.key 4096
 openssl req -x509 -new -nodes -key ca.key -sha256 -days 3650 \
     -subj "/CN=3proxy CA" -out ca.crt
 
-# Сервер
+&#35; Сервер
 openssl genrsa -out server.key 2048
 openssl req -new -key server.key -subj "/CN=localhost" -out server.csr
 cat > server.ext << 'EOF'
@@ -933,7 +933,7 @@ EOF
 openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key \
     -CAcreateserial -out server.crt -days 365 -sha256 -extfile server.ext
 
-# Клиент
+&#35; Клиент
 openssl genrsa -out client.key 2048
 openssl req -new -key client.key -subj "/CN=client" -out client.csr
 cat > client.ext << 'EOF'
@@ -991,13 +991,13 @@ IP назначения, порты и т.д.), аналогичный кома�
 <p>
 <b>Примеры:</b>
 </p><pre>
-# Блокировать запросы с определёнными ключевыми словами для некоторых пользователей
+&#35; Блокировать запросы с определёнными ключевыми словами для некоторых пользователей
 pcre request deny "porn|sex" user1,user2,user3 192.168.0.0/16
 
-# Блокировать ответы с определённым content-type
+&#35; Блокировать ответы с определённым content-type
 pcre srvheader deny "Content-type: application"
 
-# Замена содержимого в обоих направлениях (цензура)
+&#35; Замена содержимого в обоих направлениях (цензура)
 pcre_rewrite clidata,srvdata dunno "porn|sex|pussy" "***" baduser
 pcre_extend deny * 192.168.0.1/16
 </pre>
@@ -1162,23 +1162,23 @@ pcre_extend deny * 192.168.0.1/16
     <li>&lt;targetportlist&gt; - список портов назначения через запятую.
     можно задать диапазон портов через -, например, 80,1024-65535
     <li>&lt;commandlist&gt; - список команд, через запятую, для которых применяется правило:
-    <br>		CONNECT	- установить исходящее TCP соединение (например, SOCKSv4/5, POP3 proxy, и т.д.)
-    <br>		BIND - разрешить входящее TCP соединение (SOCKSv5)
-    <br>		UDPASSOC - создать UDP-ассоциацию (SOCKSv5)
-    <br>		ICMPASSOC - создать ICMP-ассоциацию (не реализовано)
-    <br>		HTTP_GET - HTTP GET запрос (HTTP proxy)
-    <br>		HTTP_PUT - HTTP PUT запрос (HTTP proxy)
-    <br>		HTTP_POST - HTTP POST запрос (HTTP proxy)
-    <br>		HTTP_HEAD - HTTP HEAD запрос (HTTP proxy)
-    <br>		HTTP_CONNECT - HTTP CONNECT запрос (HTTP proxy)
-    <br>		HTTP_OTHER - другой HTTP запрос (HTTP proxy)
-    <br>		HTTP - соответствует любому HTTP запросу кроме HTTP_CONNECT (HTTP proxy)
-    <br>		HTTPS - тоже, что HTTP_CONNECT (HTTP proxy)
-    <br>		FTP_GET - FTP get запрос
-    <br>		FTP_PUT - FTP put запрос
-    <br>		FTP_LIST - FTP list запрос
-    <br>		FTP - соответствует любому FTP запросу
-    <br>		ADMIN - доступ к интерфейсу администрирования
+    <br>  CONNECT - установить исходящее TCP соединение (например, SOCKSv4/5, POP3 proxy, и т.д.)
+    <br>  BIND - разрешить входящее TCP соединение (SOCKSv5)
+    <br>  UDPASSOC - создать UDP-ассоциацию (SOCKSv5)
+    <br>  ICMPASSOC - создать ICMP-ассоциацию (не реализовано)
+    <br>  HTTP_GET - HTTP GET запрос (HTTP proxy)
+    <br>  HTTP_PUT - HTTP PUT запрос (HTTP proxy)
+    <br>  HTTP_POST - HTTP POST запрос (HTTP proxy)
+    <br>  HTTP_HEAD - HTTP HEAD запрос (HTTP proxy)
+    <br>  HTTP_CONNECT - HTTP CONNECT запрос (HTTP proxy)
+    <br>  HTTP_OTHER - другой HTTP запрос (HTTP proxy)
+    <br>  HTTP - соответствует любому HTTP запросу кроме HTTP_CONNECT (HTTP proxy)
+    <br>  HTTPS - тоже, что HTTP_CONNECT (HTTP proxy)
+    <br>  FTP_GET - FTP get запрос
+    <br>  FTP_PUT - FTP put запрос
+    <br>  FTP_LIST - FTP list запрос
+    <br>  FTP - соответствует любому FTP запросу
+    <br>  ADMIN - доступ к интерфейсу администрирования
     <li>&lt;weekdays&gt; задает список дней недели, 1 соответствует
     понедельнику, 0 или 7 - воскресенье. 1-5 означает с понедельника
     по пятницу (включительно). 1,3,5 задает нечетные дни недели.
@@ -1268,16 +1268,16 @@ pcre_extend deny * 192.168.0.1/16
   allow * * * 80,8080-8088
   parent 1000 http 0.0.0.0 0
   allow * * * 80,8080-8088
-  #перенаправить соединения по портам 80 и 8080-8088 в локальный
-  #http прокси. Вторая команда allow необходима, т.к. контроль доступа
-  #осуществляется 2 раза - на уровне socks и на уровне HTTP прокси
+  &#35;перенаправить соединения по портам 80 и 8080-8088 в локальный
+  &#35;http прокси. Вторая команда allow необходима, т.к. контроль доступа
+  &#35;осуществляется 2 раза - на уровне socks и на уровне HTTP прокси
   allow * * * 21,2121
   parent 1000 ftp 0.0.0.0 0
   allow * * * 21,2121
-  #перенаправить соединения по портам 21 и 2121 в локальный
-  #ftp прокси
+  &#35;перенаправить соединения по портам 21 и 2121 в локальный
+  &#35;ftp прокси
   allow *
-  #пустить все соединения напрямую
+  &#35;пустить все соединения напрямую
   socks</pre>
   </p>
   <li><a name="REDIINTER"><i>Q: Как взаимодействует с другими правилами в ACL?</i></a></li>
@@ -1292,14 +1292,14 @@ pcre_extend deny * 192.168.0.1/16
   <pre>
   allow * * * 80,8080-8088
   parent 1000 http 0.0.0.0 0
-  #перенаправить во внутренний прокси
+  &#35;перенаправить во внутренний прокси
   allow * * $c:\3proxy\local.nets 80,8080-8088
-  #разрешить прямой web-доступ к сетям из local.nets
+  &#35;разрешить прямой web-доступ к сетям из local.nets
   allow * * * 80,8080-8088
   parent 1000 http proxy.3proxy.ru 3128
-  #все остальные веб-запросы перенаправить на внешний прокси-сервер
+  &#35;все остальные веб-запросы перенаправить на внешний прокси-сервер
   allow *
-  #разрешить socks-запросы по другим портам</pre>
+  &#35;разрешить socks-запросы по другим портам</pre>
   </p>
 </ul>
   <li><a name="ROUNDROBIN"><i>Как организовать балансировку между несоклькими каналами</i></a>
@@ -1488,7 +1488,7 @@ pcre_extend deny * 192.168.0.1/16
   <br>
   Кроме того, для каждого сервиса могут быть даны опции -4, -46, -64, -6 которые
   задают приоритет разрешения имен в адреса IPv4 и IPv6 (только IPv4, приоритет IPv4, приоритет IPv6, только IPv6).
-  </p>	
+  </p> 
   <li><a name="CONNBACK"><i>Как использовать connect back</i></a>
   <p>
   Например, пользователю нужен доступ к прокси-серверу, который расположен
@@ -1628,9 +1628,9 @@ proxy -p3128 -OcTCP_NODELAY,TCP_MAXSEG -OsTCP_NODELAY,TCP_MAXSEG
   Допустим, нам необходимо подключиться ко внешнему FTP серверу со следующими
   параметрами:
   <pre>
-  Адрес:		ftp.security.nnov.ru
-  Username:	ftpuser
-  Password:	********</pre>
+  Адрес:  ftp.security.nnov.ru
+  Username: ftpuser
+  Password: ********</pre>
   <p>Работа с клиентом, не поддерживающим FTP прокси - в качестве адреса FTP
   сервера указывается адрес прокси (например, proxy.security.nnov.ru), в качестве
   имени пользователя ftpuser@ftp.security.nnov.ru. Если для доступа к службе
@@ -1656,14 +1656,14 @@ proxy -p3128 -OcTCP_NODELAY,TCP_MAXSEG -OsTCP_NODELAY,TCP_MAXSEG
   <p>
   Предположим, у вас есть следующие настройки для получения почты:
   <pre>
-  POP3 server:	pop3.security.nnov.ru
-  Login:		user
-  Password:	********</pre>
+  POP3 server: pop3.security.nnov.ru
+  Login:  user
+  Password: ********</pre>
   В настройках почтовой программы следует указать:
   <pre>
-  POP3 server:	(адрес прокси-сервера)
-  Login:		user@pop3.security.nnov.ru
-  Password:	********</pre>
+  POP3 server: (адрес прокси-сервера)
+  Login:  user@pop3.security.nnov.ru
+  Password: ********</pre>
   <p>
   Имя пользователя может само по себе содержать знак '@'. Если в примере выше
   имя пользователя user@security.nnov.ru, то имя пользвоателя для доступа к
@@ -1688,13 +1688,13 @@ proxy -p3128 -OcTCP_NODELAY,TCP_MAXSEG -OsTCP_NODELAY,TCP_MAXSEG
   серверного порта и каждого клиента. Например, если есть один сервер с портами
   2115 и 2116 и три клиента, то нужно создать 6 разных маппингов, например
   <pre>
-	udppm 12115 server 2115
-	udppm 12115 server 2115
-	udppm 22115 server 2115
-	udppm 32115 server 2115
-	udppm 12116 server 2116
-	udppm 22116 server 2116
-	udppm 32116 server 2116</pre>
+ udppm 12115 server 2115
+ udppm 12115 server 2115
+ udppm 22115 server 2115
+ udppm 32115 server 2115
+ udppm 12116 server 2116
+ udppm 22116 server 2116
+ udppm 32116 server 2116</pre>
   В игровом клиенте адрес и порт с маппингом следует указывать вместо адреса
   и порта сервера.
   </p>

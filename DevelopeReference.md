@@ -97,9 +97,9 @@
 <pre><code>struct symbol symbols;</code></pre>
         <p>"symbols" is a kind of name/value export table, made as a list. It can be used by plugins to exchange information and functions between plugins, e.g. to export functions from one plugin to another, where pluginlink is useless, because it's static. It's quite simple:</p>
 <pre><code>struct symbol {
-	struct symbol *next;
-	char * name;
-	void * value;
+ struct symbol *next;
+ char * name;
+ void * value;
 };</code></pre>
         <p><code>name</code> – is a name of function or structure</p>
         <p><code>value</code> – is it's value.</p>
@@ -115,11 +115,11 @@
           <li>Adding configuration command processor with struct command structure
             <p>A list of configuration file command, available from 3proxy.cfg is extendable. Each command is defined by <code>struct commands</code>:</p>
 <pre><code>struct commands {
-	struct commands *next;
-	char * command;
-	int (* handler)(int argc, unsigned char ** argv);
-	int minargs;
-	int maxargs;
+ struct commands *next;
+ char * command;
+ int (* handler)(int argc, unsigned char ** argv);
+ int minargs;
+ int maxargs;
 };</code></pre>
             <p><code>struct commands *next</code> - next element in list</p>
             <p><code>char * command</code> – command name</p>
@@ -145,10 +145,10 @@ pluginslink-&gt;commandhandlers-&gt;next = &amp;mycommand;</code></pre>
             <p>3proxy supports authentication and authorization. Authentication process determines user account (for example by username and password), authorization checks, if user account has a right to access given resource and optionally establishes a connection, if required.</p>
             <p>'auth' command combines both authentication and authorization method. It's extandable with struct auth list:</p>
 <pre><code>struct auth {
-	struct auth *next;
-	AUTHFUNC authenticate;
-	AUTHFUNC authorize;
-	char * desc;
+ struct auth *next;
+ AUTHFUNC authenticate;
+ AUTHFUNC authorize;
+ char * desc;
 };</code></pre>
             <p><code>char * desc</code> – name of authentication/authorization method</p>
             <p><code>authenticate</code> – name of authentication function</p>
@@ -174,11 +174,11 @@ pluginlink-&gt;authfuncs-&gt;next = &amp;myauth;</code></pre>
 <pre><code>typedef enum {NONE, MINUTELY, HOURLY, DAILY, WEEKLY, MONTHLY, ANNUALLY, NEVER} ROTATION;
 
 struct schedule {
-	struct schedule *next;
-	ROTATION type;
-	void *data;
-	int (*function)(void *);
-	time_t start_time;
+ struct schedule *next;
+ ROTATION type;
+ void *data;
+ int (*function)(void *);
+ time_t start_time;
 };</code></pre>
             <p><code>int (*function)(void *)</code> – scheduled function</p>
             <p><code>void *data</code> – this pointer will be passed as an argument to scheduled functions</p>
@@ -202,31 +202,31 @@ myschedule.next = *pluginlink-&gt;schedule;
           <li>Filters API
             <p>3proxy has filters API, you can use, to process client request and data flowing through proxy. It should be noted, that currently 3proxy doesn't provide filters with any useful data conversion, so, it's filter's task to find data in data flow. In case filter modifies some data, it's filter's task again to assure that everything's fine. If you know some filtering API like MILTER, you will find 3proxy filters very same.</p>
 <pre><code>typedef enum {
-	PASS,
-	CONTINUE,
-	HANDLED,
-	REJECT,
-	REMOVE
+ PASS,
+ CONTINUE,
+ HANDLED,
+ REJECT,
+ REMOVE
 } FILTER_ACTION;
 
-typedef void*		 FILTER_OPEN(void * idata, struct srvparam * param);
-typedef FILTER_ACTION	 FILTER_CLIENT(void *fo, struct clientparam * param, void** fc);
-typedef FILTER_ACTION	 FILTER_BUFFER(void *fc, struct clientparam * param, unsigned char ** buf_p, int * bufsize_p, int offset, int * length_p);
-typedef void		 FILTER_CLOSE(void *fo);
+typedef void*   FILTER_OPEN(void * idata, struct srvparam * param);
+typedef FILTER_ACTION  FILTER_CLIENT(void *fo, struct clientparam * param, void** fc);
+typedef FILTER_ACTION  FILTER_BUFFER(void *fc, struct clientparam * param, unsigned char ** buf_p, int * bufsize_p, int offset, int * length_p);
+typedef void   FILTER_CLOSE(void *fo);
 
 struct filter {
-	struct filter * next;
-	char * instance;
-	void * data;
-	FILTER_OPEN *filter_open;
-	FILTER_CLIENT *filter_client;
-	FILTER_BUFFER *filter_request;
-	FILTER_BUFFER *filter_header_cli;
-	FILTER_BUFFER *filter_header_srv;
-	FILTER_BUFFER *filter_data_cli;
-	FILTER_BUFFER *filter_data_srv;
-	FILTER_CLOSE *filter_clear;
-	FILTER_CLOSE *filter_close;
+ struct filter * next;
+ char * instance;
+ void * data;
+ FILTER_OPEN *filter_open;
+ FILTER_CLIENT *filter_client;
+ FILTER_BUFFER *filter_request;
+ FILTER_BUFFER *filter_header_cli;
+ FILTER_BUFFER *filter_header_srv;
+ FILTER_BUFFER *filter_data_cli;
+ FILTER_BUFFER *filter_data_srv;
+ FILTER_CLOSE *filter_clear;
+ FILTER_CLOSE *filter_close;
 };</code></pre>
             <p><code>char * instance</code> – is some instance identifier. You can use it to find required filter in the list. 3proxy itself doesn't use this field.</p>
             <p><code>void * data</code> – this parameter is passed to filter_open function. The rest are filtering functions. Section 1 explains where and then each filter is called. data should not be NULL.</p>
